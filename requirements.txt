@@ -1,3 +1,10 @@
 ir_datasets
 pandas
 jupyter
+# eligibility (Partner 2)
+torch
+transformers
+accelerate
+scikit-learn
+requests
+pytest
