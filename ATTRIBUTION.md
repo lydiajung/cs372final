@@ -17,7 +17,7 @@
 - `data/extraction_gold.csv`: age, sex and conditions for 15 TREC CT 2021 patient notes, **labeled by hand by the eligibility owner** (not AI-generated). Used to score the extraction prompts.
 
 ## Libraries
-`ir_datasets`, `pandas`, `torch`, `transformers`, `accelerate`, `scikit-learn`, `requests`, `pytest`, `peft` (LoRA), `matplotlib`.
+`ir_datasets`, `pandas`, `torch`, `transformers`, `accelerate`, `scikit-learn`, `requests`, `pytest`, `peft` (LoRA), `matplotlib`, `gradio` (web demo).
 
 ## AI development tools
 
@@ -36,6 +36,10 @@ Tool: **Claude Code (Claude Opus 5.5)**, used as a pair programmer.
 | `src/eligibility/lora.py` | LoRA SFT: example encoding with prompt-masked loss, padding collate, LoRA model setup, hand-written training loop (gradient accumulation, clipping, warm-up + cosine schedule, early stopping), validation metrics, training-curve plot | — |
 | `src/eligibility/run_lora.py` | Patient-level 2021 train/validation split, training run, evaluation on the 2022 test pairs | — |
 | `src/eligibility/error_analysis.py` | Confusion-matrix figure for the three main methods and export of all LoRA errors for manual review | — |
+| `src/eligibility/end_to_end.py` | End-to-end evaluation: re-ranks the retrieval partner's top-20 by expected gain 2·P(eligible)+P(excluded), 2×2 ablation, metrics via the partner's `evaluate_run` | — |
+| `src/app/pipeline.py` | Demo pipeline: retrieval → LoRA eligibility scoring → re-ranking, patient summary (schema extraction), CoT explanation | — |
+| `src/app/app.py` | Gradio user interface for the demo | — |
+| `tests/test_app.py` | Pipeline tests with fake retriever and scorer | — |
 | `src/eligibility/few_shot.py` | Few-shot example selection from TREC 2021, few-shot prompt, chain-of-thought prompt and two-step CoT scorer | — |
 | `src/eligibility/extraction.py` | Three extraction prompt designs, JSON parsing/normalization, condition matching and scoring | — |
 | `src/eligibility/run_extraction.py` | Labeling-sheet generator and prompt-design comparison runner | — |

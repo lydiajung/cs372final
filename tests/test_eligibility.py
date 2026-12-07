@@ -206,3 +206,23 @@ def test_history_can_be_rebuilt_from_a_training_log():
     h = history_from_log(log)
     assert [r["step"] for r in h] == [15, 30]
     assert h[0]["val_accuracy"] == 0.456 and h[1]["lr"] == 1.9e-04 and h[1]["minutes"] == 6.5
+
+
+# --- end-to-end re-ranking ---
+
+def test_rerank_by_expected_gain_puts_likely_eligible_first():
+    from src.eligibility.end_to_end import rerank_by_eligibility
+    scored = pd.DataFrame({"topic_id": ["1"] * 3, "nct_id": ["A", "B", "C"], "score": [3, 2, 1], "rank": [1, 2, 3],
+                           "p_eligible": [0.1, 0.8, 0.3], "p_excluded": [0.1, 0.1, 0.6], "p_not_relevant": [0.8, 0.1, 0.1]})
+    out = rerank_by_eligibility(scored)
+    # expected gains: A = 0.3, B = 1.7, C = 1.2
+    assert out.sort_values("rank")["nct_id"].tolist() == ["B", "C", "A"]
+
+
+def test_metrics_table_eligible_only_ignores_excluded():
+    from src.eligibility.end_to_end import metrics_table
+    qrels = pd.DataFrame({"topic_id": ["1", "1"], "nct_id": ["A", "B"], "label": [1, 2]})
+    run = pd.DataFrame({"topic_id": ["1", "1"], "nct_id": ["A", "B"], "score": [2, 1], "rank": [1, 2]})
+    t = metrics_table({"r": run}, qrels, k=1)
+    assert t.loc["r", "P@1"] == 1.0              # A is relevant (excluded counts) ...
+    assert t.loc["r", "eligible P@1"] == 0.0     # ... but not eligible
