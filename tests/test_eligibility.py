@@ -195,3 +195,14 @@ def test_encode_example_masks_the_prompt_and_trains_only_on_the_label():
     batch = make_collate_fn(tok.eos_token_id)([ex, short])
     assert batch["input_ids"].shape == batch["labels"].shape == batch["attention_mask"].shape
     assert batch["attention_mask"][1].sum().item() == len(short["input_ids"])   # padding is masked
+
+
+def test_history_can_be_rebuilt_from_a_training_log():
+    from src.eligibility.lora import history_from_log
+    log = ("Training: 1200 examples ...\n"
+           "  step 15/150  train_loss 1.234  val_loss 0.987  val_acc 0.456  lr 1.99e-04  (3.2 min)\n"
+           "some other line\n"
+           "  step 30/150  train_loss 0.800  val_loss 0.900  val_acc 0.500  lr 1.90e-04  (6.5 min)\n")
+    h = history_from_log(log)
+    assert [r["step"] for r in h] == [15, 30]
+    assert h[0]["val_accuracy"] == 0.456 and h[1]["lr"] == 1.9e-04 and h[1]["minutes"] == 6.5

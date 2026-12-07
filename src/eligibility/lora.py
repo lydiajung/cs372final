@@ -27,12 +27,20 @@ from __future__ import annotations
 
 import contextlib
 import math
+import re
 import random
 import time
 from pathlib import Path
 
+import os
+
 import torch
 from torch.utils.data import DataLoader
+
+# transformers >= 5 downloads optional "hub kernels" (faster GPU routines) by
+# default. On the course GPU machines that download fails and the package is
+# optional, so we switch the feature off before any model is loaded.
+os.environ.setdefault("USE_HUB_KERNELS", "NO")
 
 from .zero_shot import LABEL_OPTIONS, build_messages
 
@@ -255,6 +263,10 @@ def train(model, tokenizer, train_examples: list[dict], val_examples: list[dict]
                       f"val_loss {val_loss:.3f}  val_acc {val_acc:.3f}  lr {record['lr']:.2e}  "
                       f"({record['minutes']:.1f} min)")
 
+                # Save the history after every evaluation, so a cut-off run keeps it.
+                import pandas as pd
+                pd.DataFrame(history).to_csv(out_dir / "training_history.csv", index=False)
+
                 # Early stopping: save the best adapter; stop if val loss stops improving.
                 if val_loss < best_val:
                     best_val, evals_without_improvement = val_loss, 0
@@ -270,6 +282,18 @@ def train(model, tokenizer, train_examples: list[dict], val_examples: list[dict]
             break
     print(f"Best validation loss {best_val:.3f}; adapter saved to {out_dir}")
     return history
+
+
+_STEP_LINE = re.compile(r"step (\d+)/\d+\s+train_loss ([\d.]+)\s+val_loss ([\d.]+)\s+"
+                        r"val_acc ([\d.]+)\s+lr ([\d.e+-]+)\s+\(([\d.]+) min\)")
+
+
+def history_from_log(text: str) -> list[dict]:
+    """Recover the training history from the printed 'step ...' lines of a log,
+    for runs that were cut off before training_history.csv was written."""
+    return [{"step": int(m[1]), "train_loss": float(m[2]), "val_loss": float(m[3]),
+             "val_accuracy": float(m[4]), "lr": float(m[5]), "minutes": float(m[6])}
+            for m in _STEP_LINE.finditer(text)]
 
 
 def plot_history(history: list[dict], path: Path) -> None:

@@ -19,6 +19,7 @@ import argparse
 import gc
 import json
 import random
+from pathlib import Path
 
 import pandas as pd
 import torch
@@ -27,7 +28,7 @@ from .calibration import argmax_label, calibrate, fit_prior
 from .data import PROJECT_ROOT, DATA_DIR, load_eval_set, load_qrels, load_topics, load_trials, sample_pairs
 from .evaluate import compute_metrics, format_metrics, majority_baseline
 from .llm import LocalLLM, pick_device
-from .lora import encode_example, load_lora_model, plot_history, train
+from .lora import encode_example, history_from_log, load_lora_model, plot_history, train
 from .run_label_scoring import probs_of, score_pairs
 from .zero_shot import LabelScorer
 
@@ -68,6 +69,11 @@ def main():
     parser.add_argument("--seed", type=int, default=0)
     parser.add_argument("--source", default="api", choices=["api", "ir_datasets"])
     parser.add_argument("--run-name", default=None, help="folder name under models/ (default: lora_<model>_r<r>_lr<lr>)")
+    parser.add_argument("--eval-only", action="store_true",
+                        help="skip training; evaluate the adapter already saved in models/<run-name> "
+                             "(e.g. after the session ran out of time mid-training)")
+    parser.add_argument("--from-log", default=None,
+                        help="with --eval-only: rebuild training_history.csv and the curves from this log file")
     args = parser.parse_args()
 
     device = pick_device()
@@ -86,6 +92,23 @@ def main():
     print("Loading trials (the first run fetches ~1500 trials from the API; this takes a while)...")
     trials = load_trials(pd.concat([train_pairs, val_pairs])["nct_id"], source=args.source)
 
+    if args.eval_only:
+        if not (out_dir / "adapter_config.json").exists():
+            raise SystemExit(f"No saved adapter in {out_dir}; train first.")
+        print(f"Evaluation only: using the adapter saved in {out_dir}")
+        if args.from_log:
+            history = history_from_log(Path(args.from_log).read_text())
+            print(f"Rebuilt {len(history)} evaluation points from {args.from_log}")
+            pd.DataFrame(history).to_csv(out_dir / "training_history.csv", index=False)
+            plot_history(history, out_dir / "training_curves.png")
+    else:
+        train_and_save(args, out_dir, device, topics, trials, train_pairs, val_pairs)
+
+    evaluate(args, out_dir, run_name, topics, trials, val_pairs, qrels)
+
+
+def train_and_save(args, out_dir, device, topics, trials, train_pairs, val_pairs):
+    """Steps 2-3: build the LoRA model, encode the data, train, save curves."""
     # 2. Model and encoded examples.
     model = load_lora_model(args.model, args.r, args.alpha, args.lora_dropout, device)
     from transformers import AutoTokenizer
@@ -108,7 +131,9 @@ def main():
     if device == "cuda":
         torch.cuda.empty_cache()
 
-    # 4. Evaluate the fine-tuned model exactly like every earlier iteration.
+
+def evaluate(args, out_dir, run_name, topics, trials, val_pairs, qrels):
+    """Step 4: score the 2022 test pairs with the fine-tuned model, like every earlier iteration."""
     scorer = LabelScorer(LocalLLM(args.model, adapter_path=str(out_dir)))
     val = score_pairs(scorer, topics, val_pairs[val_pairs["nct_id"].isin(trials)].reset_index(drop=True),
                       trials, name="2021 validation")

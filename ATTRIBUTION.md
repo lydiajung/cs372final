@@ -10,6 +10,9 @@
 ## Methods from published work
 - **Contextual calibration**: Zhao, Wallace, Feng, Klein and Singh, *Calibrate Before Use: Improving Few-Shot Performance of Language Models*, ICML 2021. Our `src/eligibility/calibration.py` follows its idea of dividing out a model's label prior, but estimates the prior from real 2021 development pairs instead of a content-free input.
 
+- **Chain-of-thought prompting**: Wei et al., *Chain-of-Thought Prompting Elicits Reasoning in Large Language Models*, NeurIPS 2022. Our CoT prompt (`src/eligibility/few_shot.py`) follows the idea of asking for step-by-step reasoning before the answer.
+- **LoRA**: Hu et al., *LoRA: Low-Rank Adaptation of Large Language Models*, ICLR 2022, via the Hugging Face `peft` library.
+
 ## Hand-labeled data
 - `data/extraction_gold.csv`: age, sex and conditions for 15 TREC CT 2021 patient notes, **labeled by hand by the eligibility owner** (not AI-generated). Used to score the extraction prompts.
 

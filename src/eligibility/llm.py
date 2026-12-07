@@ -15,8 +15,15 @@ Usage:
 
 from __future__ import annotations
 
+import os
+
 import torch
 from transformers import AutoModelForCausalLM, AutoTokenizer
+
+# transformers >= 5 downloads optional "hub kernels" (faster GPU routines) by
+# default. On the course GPU machines that download fails and the package is
+# optional, so we switch the feature off before any model is loaded.
+os.environ.setdefault("USE_HUB_KERNELS", "NO")
 
 # Small enough for a laptop (~1 GB). On a GPU, try "Qwen/Qwen2.5-1.5B-Instruct"
 # or "Qwen/Qwen2.5-3B-Instruct" for better quality.
