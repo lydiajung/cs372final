@@ -226,3 +226,10 @@ def test_metrics_table_eligible_only_ignores_excluded():
     t = metrics_table({"r": run}, qrels, k=1)
     assert t.loc["r", "P@1"] == 1.0              # A is relevant (excluded counts) ...
     assert t.loc["r", "eligible P@1"] == 0.0     # ... but not eligible
+
+
+def test_oracle_rerank_orders_by_true_label():
+    from src.eligibility.end_to_end import oracle_rerank
+    cands = pd.DataFrame({"topic_id": ["1"] * 3, "nct_id": ["A", "B", "C"], "score": [3, 2, 1], "rank": [1, 2, 3]})
+    qrels = pd.DataFrame({"topic_id": ["1", "1"], "nct_id": ["B", "C"], "label": [1, 2]})
+    assert oracle_rerank(cands, qrels)["nct_id"].tolist() == ["C", "B", "A"]   # A unjudged = 0

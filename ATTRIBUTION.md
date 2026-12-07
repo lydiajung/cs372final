@@ -36,7 +36,7 @@ Tool: **Claude Code (Claude Opus 5.5)**, used as a pair programmer.
 | `src/eligibility/lora.py` | LoRA SFT: example encoding with prompt-masked loss, padding collate, LoRA model setup, hand-written training loop (gradient accumulation, clipping, warm-up + cosine schedule, early stopping), validation metrics, training-curve plot | — |
 | `src/eligibility/run_lora.py` | Patient-level 2021 train/validation split, training run, evaluation on the 2022 test pairs | — |
 | `src/eligibility/error_analysis.py` | Confusion-matrix figure for the three main methods and export of all LoRA errors for manual review | — |
-| `src/eligibility/end_to_end.py` | End-to-end evaluation: re-ranks the retrieval partner's top-20 by expected gain 2·P(eligible)+P(excluded), 2×2 ablation, metrics via the partner's `evaluate_run` | — |
+| `src/eligibility/end_to_end.py` | End-to-end evaluation: re-ranks the retrieval partner's top-20 by expected gain 2·P(eligible)+P(excluded), 2×2 ablation, oracle upper bound, metrics via the partner's `evaluate_run` | — |
 | `src/app/pipeline.py` | Demo pipeline: retrieval → LoRA eligibility scoring → re-ranking, patient summary (schema extraction), CoT explanation | — |
 | `src/app/app.py` | Gradio user interface for the demo | — |
 | `tests/test_app.py` | Pipeline tests with fake retriever and scorer | — |
@@ -45,6 +45,7 @@ Tool: **Claude Code (Claude Opus 5.5)**, used as a pair programmer.
 | `src/eligibility/run_extraction.py` | Labeling-sheet generator and prompt-design comparison runner | — |
 | `tests/test_eligibility.py` | Unit tests for parser, prompt, sampling, metrics, calibration, extraction | — |
 | `docs/eligibility_iterations.md` | First draft of the improvement log from our experiment results | — |
+| `docs/end_to_end.md` | First draft of the end-to-end write-up from our results | — |
 | `docs/error_analysis.md` | First draft of the error analysis: error counts, grouping of failure causes from reading the wrong cases, proposed fixes | *To do: eligibility owner checks the grouped examples against `lora_errors_for_review.csv`* |
 | `docs/extraction_prompts.md` | First draft of the extraction write-up from our results and error analysis | Labels corrected by hand after the analysis (topics 46, 52, 54) |
 

@@ -14,6 +14,9 @@ pair with the eligibility model, and re-rank by the *expected TREC gain*
 Sorting by expected gain maximizes the expected nDCG (the TREC gains are 2/1/0),
 so it is the natural way to use the eligibility probabilities for ranking.
 
+The "oracle" rows re-rank the same top K with the true labels: the best any
+eligibility model could do, so we can say how much of the possible gain we get.
+
 The 2x2 ablation compares {hybrid retrieval, + cross-encoder reranker} x
 {without, with eligibility re-ranking}. Metrics come from the retrieval
 partner's src/retrieval/metrics.evaluate_run, so numbers match theirs:
@@ -68,6 +71,16 @@ def rerank_by_eligibility(scored: pd.DataFrame) -> pd.DataFrame:
     return df
 
 
+def oracle_rerank(candidates: pd.DataFrame, qrels: pd.DataFrame) -> pd.DataFrame:
+    """Upper bound: re-rank the same top k with the *true* labels (perfect eligibility model)."""
+    gain = qrels.set_index(["topic_id", "nct_id"])["label"]
+    df = candidates.copy()
+    df["true_gain"] = [gain.get(key, 0) for key in zip(df["topic_id"], df["nct_id"])]
+    df = df.sort_values(["topic_id", "true_gain", "rank"], ascending=[True, False, True])
+    df["rank"] = df.groupby("topic_id").cumcount() + 1
+    return df
+
+
 def metrics_table(runs: dict[str, pd.DataFrame], qrels: pd.DataFrame, k: int = 10) -> pd.DataFrame:
     """Mean over topics of nDCG@k and P@k, with all labels and with eligible-only labels."""
     eligible_only = qrels.assign(label=(qrels["label"] == 2).astype(int))
@@ -113,6 +126,7 @@ def main():
     for name, df in scored.items():
         systems[name] = df                                       # original retrieval order (top k)
         systems[f"{name} + eligibility"] = rerank_by_eligibility(df)
+        systems[f"{name} + oracle (true labels)"] = oracle_rerank(df, qrels)
     table = metrics_table(systems, qrels)
     print(f"\nEnd-to-end results, TREC CT 2022 ({qrels['topic_id'].nunique()} patients; "
           f"eligibility re-ranks each system's top {args.k}):")
