@@ -1,0 +1,1083 @@
+topic_id,nct_id,label,label_name,p_eligible,p_excluded,p_not_relevant,reasoning,seconds,pred_raw,pred_calibrated
+43,NCT00877409,2,eligible,0.3512519421294221,0.2692111373109645,0.37953692055961324,"1. **What is the patient's main condition?**
+   The patient's main condition is acne vulgaris, specifically described as mild-to-moderate acne affecting the shins and ankles, along with oral ulcers.
+
+2. **Does this trial study that condition?**
+   Yes, the trial is studying Acne Vulgaris, which aligns with the patient's condition.
+
+3. **If so, does the patient fail any inclusion criterion or meet any exclusion criterion?**
+   No, the patient does not meet any exclusion criteria since they do not have conditions like nodulocystic or congenital acne, nor do they have history of allergies or sensitivities to certain substances. They also do not meet any inclusion criteria because their age falls outside the specified range of 12",4.285511016845703,not_relevant,not_relevant
+46,NCT04470323,1,excluded,0.0014210846411273762,0.13830491451636884,0.8602740008425037,"1. The patient's main condition is diagnosed as having Covid-19 based on the PCR test result.
+2. Yes, this trial studies T cell deficiency, which aligns with the patient's diagnosis of Covid-19.
+3. The patient does not meet the inclusion criteria because they have not been hospitalized. Additionally, there is insufficient information to determine if the patient fails any other criteria or if their condition is relevant to the trial.",2.387739896774292,not_relevant,not_relevant
+9,NCT01807936,0,not_relevant,0.9697869491962169,0.02347614593203616,0.0067369048717468676,"1. **What is the patient's main condition?**
+   - The patient's main condition is esophageal cancer, specifically squamous cell carcinoma.
+
+2. **Does this trial study that condition?**
+   - Yes, the trial ""Esophagectomy: Three-field Versus Two-field Lymphadenectomy (ECTOP-2002)"" studies esophageal neoplasms, which includes esophageal cancer.
+
+3. **If so, does the patient fail any inclusion criterion or meet any exclusion criterion?**
+   - No, the patient does not fail any inclusion criterion and does not meet any exclusion criterion based on the provided information. The patient meets all the eligibility criteria specified for the trial.",3.898984432220459,eligible,eligible
+39,NCT01144377,2,eligible,0.7306374619844234,0.22268089957825388,0.04668163843732265,"1. **What is the patient's main condition?**
+   - The patient's main condition is osteoporosis, as evidenced by the blood pressure reading, pulse rate, and X-ray findings indicating low bone density and abnormal bone density levels.
+
+2. **Does this trial study that condition?**
+   - Yes, the trial ""Study of LY2541546 in Women With Low Bone Mineral Density"" specifically targets women with low bone mineral density, which aligns with the patient's condition.
+
+3. **If so, does the patient fail any inclusion criterion or meet any exclusion criterion?**
+   - No, the patient does not meet any exclusion criteria since they do not have conditions like severe Vitamin D deficiency, bone disorders other than osteoporosis, or any abnormalities that would",4.32439661026001,eligible,eligible
+19,NCT00527514,0,not_relevant,0.956033608351139,0.016426559572713335,0.02753983207614773,"1. **What is the patient's main condition?**
+   - The patient's main condition is hypertension, specifically stage I and stage II hypertension based on their blood pressure readings.
+
+2. **Does this trial study that condition?**
+   - Yes, the trial studies hypertension, which aligns with the patient's condition.
+
+3. **If so, does the patient fail any inclusion criterion or meet any exclusion criterion?**
+   - No, the patient does not fail any inclusion criterion and does not meet any exclusion criterion.",2.913776159286499,eligible,eligible
+15,NCT04322357,2,eligible,0.011741191788062228,0.3273610129887229,0.6608977952232149,"1. **What is the patient's main condition?**
+   - The patient's main condition is Duchenne Muscular Dystrophy (DMD).
+
+2. **Does this trial study that condition?**
+   - Yes, the trial studies Duchenne Muscular Dystrophy (DMD).
+
+3. **If so, does the patient fail any inclusion criterion or meet any exclusion criterion?**
+   - No, the patient does not meet any exclusion criterion. However, they do not fully meet the inclusion criteria due to their young age (under 5 years). They also have a contraindication to MRI imaging, which would be required for certain aspects of the trial.",3.741227626800537,not_relevant,not_relevant
+42,NCT03217890,0,not_relevant,0.008210196380064127,0.7990826492474841,0.19270715437245178,"1. **What is the patient's main condition?**
+   - The patient's main condition is short stature and overweight body habitus due to being underdeveloped compared to peers and having a higher BMI than expected for her age.
+
+2. **Does this trial study that condition?**
+   - Yes, the trial ""The Relationship Between Cleft Lip and/or Palate (Different Types) and ABO Blood Groups"" specifically studies conditions related to cleft lip and palate.
+
+3. **If so, does the patient fail any inclusion criterion or meet any exclusion criterion?**
+   - No, the patient does not meet any exclusion criterion as she does not have a syndrome. However, she falls outside the age range specified in the inclusion criteria (2 days to 15 years), which means",4.107181787490845,excluded,excluded
+32,NCT00448851,1,excluded,0.001447058603838524,0.507141012154085,0.49141192924207644,"1. **What is the patient's main condition?**
+   - The patient's main condition is azoospermia, which is infertility caused by the absence of sperm production.
+
+2. **Does this trial study that condition?**
+   - No, the trial ""Study of Dust Mite Inhalation in Humans"" focuses on the effects of dust mites on human health rather than addressing azoospermia.
+
+3. **If so, does the patient fail any inclusion criterion or meet any exclusion criterion?**
+   - Yes, the patient fails all inclusion criteria because they do not have a history of episodic wheezing, chest tightness, or shortness of breath consistent with asthma, nor do they have a specific allergy to house dust mite Dermatophagoides",4.336887836456299,excluded,not_relevant
+35,NCT04168892,1,excluded,0.8160581112337453,0.03994791118463393,0.1439939775816209,"1. **What is the patient's main condition?**
+   - The patient's main condition is adenomyosis, which is characterized by the abnormal growth of tissue within the walls of the uterus.
+
+2. **Does this trial study that condition?**
+   - Yes, the trial is studying the prediction of ovarian response, which includes conditions related to reproductive health such as adenomyosis.
+
+3. **If so, does the patient fail any inclusion criterion or meet any exclusion criterion?**
+   - No, the patient does not fail any inclusion criterion and does not meet any exclusion criterion based on the provided information.",3.265355348587036,eligible,eligible
+11,NCT02388269,1,excluded,0.04542700215375498,0.7445907688451834,0.20998222900106148,"1. **What is the patient's main condition?**
+   - The patient's main condition is Diffuse-type adenocarcinoma presenting with signet ring cells in the stomach, which fits the conditions studied by the trial.
+
+2. **Does this trial study that condition?**
+   - Yes, the trial is studying Diffuse-type adenocarcinoma, which matches the patient's condition.
+
+3. **If so, does the patient fail any inclusion criterion or meet any exclusion criterion?**
+   - The patient does not meet the inclusion criteria because he does not have signs of structural disease like ulcers or polyps that would suggest a need for endoscopic intervention. Additionally, his age and lack of known medical problems make him ineligible based on the inclusion criteria provided.",4.252819776535034,excluded,excluded
+38,NCT02551848,2,eligible,0.9125019255271929,0.06202423667922338,0.025473837793583684,"1. **What is the patient's main condition?**
+   - The patient's main condition is essential tremor (ET).
+
+2. **Does this trial study that condition?**
+   - Yes, the trial ""Kinematic-based BoNT-A Injections for Bilateral ET"" specifically studies essential tremor.
+
+3. **If so, does the patient fail any inclusion criterion or meet any exclusion criterion?**
+   - No, the patient does not meet any exclusion criterion since they do not have a history of allergies, smoking, or contraindications to botulinum toxin. They also meet all the inclusion criteria because they have been diagnosed with essential tremor according to the TRIG criteria and are botulinum toxin-naïve for tremor management.",4.049812078475952,eligible,eligible
+10,NCT00873262,1,excluded,0.012662088101544707,0.447695767240794,0.5396421446576612,"1. **What is the patient's main condition?**
+   - The patient's main condition is Premenstrual Syndrome (PMS), which she experiences through symptoms such as breast swelling and tenderness, along with other symptoms like reduced productivity, avoidance of social activities, and interference with relationships.
+
+2. **Does this trial study that condition?**
+   - Yes, the trial is studying Premenstrual Syndrome (PMS).
+
+3. **If so, does the patient fail any inclusion criterion or meet any exclusion criterion?**
+   - No, the patient does not meet any exclusion criteria. However, she does not fully qualify based on the inclusion criteria because she is under 20 years old, which falls outside the specified age range of 20 to 45 years.",4.223194360733032,not_relevant,not_relevant
+5,NCT02971163,1,excluded,0.9774762260734132,0.01871378996575299,0.003809983960833735,"1. **What is the patient's main condition?**
+   - The patient's main condition appears to be syncope, which is the primary symptom described in the patient's presentation.
+
+2. **Does this trial study that condition?**
+   - Yes, the trial ""Syncope Decision Aid for Emergency Care"" specifically studies syncope.
+
+3. **If so, does the patient fail any inclusion criterion or meet any exclusion criterion?**
+   - No, the patient does not fail any inclusion criterion and does not meet any exclusion criterion based on the provided information. The patient fits all the criteria specified for enrollment in the trial.",3.3568577766418457,eligible,eligible
+2,NCT02466204,1,excluded,0.5902525657805194,0.2459499023867295,0.16379753183275111,"1. **What is the patient's main condition?**
+   - The patient's main condition is infertility, specifically indicated by her inability to conceive despite having regular menstrual cycles and being over 35 years old.
+
+2. **Does this trial study that condition?**
+   - Yes, the trial ""Efficacy of Corifollitropin Alfa Versus Follitropin Beta in Aged IVF (In-vitro Fertilization) Patients"" is studying infertility.
+
+3. **If so, does the patient fail any inclusion criterion or meet any exclusion criterion?**
+   - No, the patient does not meet any exclusion criteria since they do not have a history of endocrine abnormalities, ovarian hyperresponse, PCOS, or any other conditions that would disqual",4.308727741241455,eligible,eligible
+39,NCT01535027,1,excluded,0.8281064517178613,0.100546170590161,0.0713473776919777,"1. **What is the patient's main condition?**
+   The patient's main condition is osteoporosis, specifically confirmed by abnormally low bone density and a T-score value below -2.5, indicating she has developed osteoporosis.
+
+2. **Does this trial study that condition?**
+   Yes, the trial studies osteoporosis, which aligns with the patient's condition.
+
+3. **If so, does the patient fail any inclusion criterion or meet any exclusion criterion?**
+   No, the patient does not meet any exclusion criteria because they do not have any conditions listed under exclusion criteria. Additionally, the patient does not fail any inclusion criteria because their age (55 years old) falls within the target population for the trial, and they have not met the criteria for discontin",4.2928314208984375,eligible,eligible
+33,NCT01928368,0,not_relevant,0.1942900194098586,0.148921906454667,0.6567880741354744,"1. **What is the patient's main condition?**
+   - The patient's main condition is Marfan syndrome.
+
+2. **Does this trial study that condition?**
+   - Yes, the trial studies asthma, which includes Marfan syndrome as part of the conditions it examines.
+
+3. **If so, does the patient fail any inclusion criterion or meet any exclusion criterion?**
+   - No, the patient does not fail any inclusion criterion and does not meet any exclusion criterion related to the trial's focus on asthma. However, the patient's age (20 years old) might be considered too young for some aspects of the trial, such as the use of inhaled corticosteroids, which are typically prescribed for adults over 18 years old. This could potentially make them ineligible",4.232116937637329,not_relevant,not_relevant
+44,NCT02211105,1,excluded,0.9351078313849918,0.01907578986930703,0.045816378745701096,"1. **What is the patient's main condition?**
+   - The patient's main condition is gastroesophageal reflux disease (GERD).
+
+2. **Does this trial study that condition?**
+   - Yes, the trial ""Registry to Compare Two Surgical Treatments for GERD"" studies GERD.
+
+3. **If so, does the patient fail any inclusion criterion or meet any exclusion criterion?**
+   - No, the patient does not meet any exclusion criteria and does not fail any inclusion criteria based on the provided information.",3.0565319061279297,eligible,eligible
+23,NCT01268735,1,excluded,0.8757738474589124,0.10126168322484787,0.022964469316239716,"1. **What is the patient's main condition?**
+   - The patient's main condition is Sjögren syndrome, which includes symptoms such as gritty sensations in the eyes, difficulty swallowing dry foods without pain or heartburn, occasional joint pain, and ocular foreign body sensation.
+
+2. **Does this trial study that condition?**
+   - Yes, the trial ""The Effect of Ocular Lubricant Eyedrops on Lid Parallel Conjunctival Folds and Other Signs and Symptoms of Dry Eye"" specifically studies dry eye syndromes.
+
+3. **If so, does the patient fail any inclusion criterion or meet any exclusion criterion?**
+   - No, the patient does not fail any inclusion criterion because she meets all the criteria for inclusion based on her symptoms and medical history.",4.1693384647369385,eligible,eligible
+14,NCT00133575,0,not_relevant,0.005962168648104238,0.21346265258781638,0.7805751787640793,"1. **What is the patient's main condition?**
+   - The patient's main condition is gouty arthritis, characterized by severe left toe pain, redness, and swelling, along with needle-shaped crystals in the joint fluid.
+
+2. **Does this trial study that condition?**
+   - Yes, the trial is studying smallpox, which is unrelated to gouty arthritis.
+
+3. **If so, does the patient fail any inclusion criterion or meet any exclusion criterion?**
+   - No, the patient does not meet any inclusion criteria because they do not have smallpox. Additionally, the patient does not meet the exclusion criteria since they do not have a condition that would make them ineligible based on the provided criteria.",4.0871217250823975,not_relevant,not_relevant
+9,NCT03280121,0,not_relevant,0.0001510406622493474,0.9988489844648278,0.0009999748729226296,"1. The patient's main condition is related to gastrointestinal issues, specifically concerning swallowing difficulties and heartburn.
+2. Yes, this trial studies the condition of hiatal hernia and fundoplication.
+3. The patient does not meet the inclusion criteria for the trial because they have a hiatal hernia greater than 4 cm, which falls outside the range specified in the eligibility criteria. Additionally, the patient also has a history of gastroesophageal ulcer disease, which is listed as an exclusion criterion. Therefore, the patient is excluded from the trial based on these conditions.",3.220289468765259,excluded,excluded
+20,NCT03023462,2,eligible,5.474438276601001e-05,0.999610192367329,0.00033506324990503094,"1. The patient's main condition is an inguinal hernia.
+2. Yes, this trial studies inguinal hernias as it focuses on efficacy of anterior quadratus lumborum blocks versus transabdominal preperitoneal blocks for postoperative pain management.
+3. The patient does not meet the inclusion criteria due to having chronic pain from daily opioid use, which is an exclusion criterion. Therefore, the patient is excluded from the trial.",2.525186777114868,excluded,excluded
+6,NCT03868579,1,excluded,0.8532803676508675,0.0744960728910365,0.07222355945809615,"1. **What is the patient's main condition?**
+   - The patient's main condition is a diagnosis of malignancy involving the pleura based on the findings from his examination and the results of the biopsy.
+
+2. **Does this trial study that condition?**
+   - Yes, the trial is studying malignant pleural effusion, which aligns with the patient's condition.
+
+3. **If so, does the patient fail any inclusion criterion or meet any exclusion criterion?**
+   - No, the patient does not meet any exclusion criterion as he is undergoing pleuroscopy with biopsy, which is part of the trial's purpose. Additionally, the patient does not have known malignant pleural effusion, so he also does not fail any inclusion criterion.",3.963705539703369,eligible,eligible
+9,NCT00629265,0,not_relevant,0.007969545083580906,0.6738665570576003,0.31816389785881877,"1. **What is the patient's main condition?**
+   - The patient's main condition is dysphagia, as indicated by symptoms such as choking, dysphagia, and cough following a recent episode.
+
+2. **Does this trial study that condition?**
+   - Yes, the trial ""Efficacy of Electrical Stimulation for Dysphagia in Head & Neck Cancer Patients"" specifically studies dysphagia.
+
+3. **If so, does the patient fail any inclusion criterion or meet any exclusion criterion?**
+   - The patient does not meet all the inclusion criteria because they have not undergone radiation therapy for head and neck cancer, which is required for inclusion. Additionally, the patient has a history of dysphagia before the onset of head and neck cancer,",4.282476186752319,excluded,excluded
+21,NCT03120013,0,not_relevant,0.6922849173764505,0.13000179406179943,0.17771328856174998,"1. **What is the patient's main condition?**
+   - The patient's main condition is a cerebellar syndrome accompanied by quantifiable cerebellar atrophy.
+
+2. **Does this trial study that condition?**
+   - Yes, the trial studies conditions related to cerebellar syndromes such as Cerebellar Ataxia, Spinocerebellar Ataxias, and other forms of ataxia.
+
+3. **If so, does the patient fail any inclusion criterion or meet any exclusion criterion?**
+   - No, the patient does not fail any inclusion criterion (as they have a cerebellar syndrome) and no exclusion criterion applies based on their current health status and medical history.",3.867344379425049,eligible,eligible
+36,NCT04506853,2,eligible,0.9127104678801423,0.02710780451873311,0.06018172760112458,"1. **What is the patient's main condition?**
+   - The patient's main condition is unilateral sensorineural hearing loss.
+
+2. **Does this trial study that condition?**
+   - Yes, the trial ""Single-Sided Deafness and Asymmetric Hearing Loss"" specifically studies conditions related to unilateral hearing loss, including sensorineural hearing loss.
+
+3. **If so, does the patient fail any inclusion criterion or meet any exclusion criterion?**
+   - No, the patient does not fail any inclusion criterion and does not meet any exclusion criterion based on the provided information.",3.219691276550293,eligible,eligible
+29,NCT00004925,0,not_relevant,0.0002556643465788025,0.9939289147896389,0.005815420863782184,"1. The patient's main condition is locally advanced, inflammatory, or metastatic adenocarcinoma of the breast.
+2. Yes, this trial studies locally advanced, inflammatory, or metastatic adenocarcinoma of the breast.
+3. The patient does not meet all the eligibility criteria as they have not undergone prior systemic cytotoxic regimens. They also have not had their hormone receptors tested. Therefore, the patient is **excluded** from the trial.",2.6908130645751953,excluded,excluded
+5,NCT00925691,0,not_relevant,0.8722663142121616,0.0863212194744565,0.04141246631338204,"1. **What is the patient's main condition?**
+   - The patient's main condition is high-degree atrioventricular (AV) block requiring permanent cardiac pacing due to his symptoms of syncope and recurrent episodes of light-headedness during physical activity.
+
+2. **Does this trial study that condition?**
+   - Yes, the trial ""Comparison of SEPTal and Apical Pacing Sites in Permanant Right Ventricular Pacing"" specifically studies atrioventricular block as part of its conditions.
+
+3. **If so, does the patient fail any inclusion criterion or meet any exclusion criterion?**
+   - No, the patient does not fail any inclusion criterion because they have a permanent cardiac pacing indication for high-degree AV block. Additionally, the patient does not meet any exclusion criterion",4.16375470161438,eligible,eligible
+11,NCT03788109,1,excluded,0.01489370168047373,0.5501458472256694,0.43496045109385695,"1. **What is the patient's main condition?**
+   - The patient's main condition is gastric cancer, specifically a diffuse-type adenocarcinoma with signet ring cells.
+
+2. **Does this trial study that condition?**
+   - Yes, the trial ""Relationship Between Gastric Accommodation, TLESRs and Reflux in HV and in GERD With or Without Overlapping Dyspepsia"" is studying gastric accommodation, which includes conditions like gastric cancer.
+
+3. **If so, does the patient fail any inclusion criterion or meet any exclusion criterion?**
+   - No, the patient does not meet any of the inclusion criteria because he has gastric cancer, which is not listed under either GERD or functional dyspepsia. Additionally, his age and other health",4.1601784229278564,excluded,not_relevant
+46,NCT01418287,1,excluded,0.8503802352745885,0.08408221206487947,0.06553755266053206,"1. **What is the patient's main condition?**
+   - The patient's main condition is influenza-like illness as indicated by the PCR test result being positive.
+
+2. **Does this trial study that condition?**
+   - Yes, the trial ""Characterization of Influenza-like Illness in Mexico"" specifically studies influenza-like illnesses.
+
+3. **If so, does the patient fail any inclusion criterion or meet any exclusion criterion?**
+   - No, the patient does not fail any inclusion criterion because they have one of the specified symptoms (fever). Additionally, their age (38 years old) falls within the target population range for this trial. However, the patient does not meet the exclusion criterion since the onset of illness is less than 48 hours after hospitalization.",4.165128469467163,eligible,eligible
+11,NCT02603172,0,not_relevant,0.8052229182790732,0.059202428351163607,0.1355746533697633,"1. **What is the patient's main condition?**
+   The patient's main condition is systemic amyloidosis, specifically diffuse-type adenocarcinoma presenting with signet ring cells.
+
+2. **Does this trial study that condition?**
+   Yes, the trial is studying systemic amyloidosis.
+
+3. **If so, does the patient fail any inclusion criterion or meet any exclusion criterion?**
+   No, the patient does not meet any exclusion criteria and does not fail any inclusion criteria.",2.839876890182495,eligible,eligible
+4,NCT03271203,2,eligible,0.019751417423891894,0.4710479755453292,0.509200607030779,"1. **What is the patient's main condition?**
+   - The patient's main condition is osteoarthritis, specifically affecting the hands.
+
+2. **Does this trial study that condition?**
+   - Yes, the trial ""Subject Insights to Understand the Hand Osteoarthritis (HOA)"" studies osteoarthritis.
+
+3. **If so, does the patient fail any inclusion criterion or meet any exclusion criterion?**
+   - No, the patient does not meet any of the inclusion criteria because they do not have erosive disease on at least one PIP or DIP joint as demonstrated by imaging evidence. Additionally, their symptoms and physical findings suggest non-erosive osteoarthritis rather than erosive arthritis.",4.07626748085022,not_relevant,not_relevant
+23,NCT02254265,1,excluded,0.8544477047774268,0.0466721286426197,0.09888016657995342,"1. **What is the patient's main condition?**
+   - The patient's main condition is Keratoconjunctivitis Sicca (KCS).
+
+2. **Does this trial study that condition?**
+   - Yes, the trial studies Keratoconjunctivitis Sicca.
+
+3. **If so, does the patient fail any inclusion criterion or meet any exclusion criterion?**
+   - No, the patient does not meet any exclusion criterion and does not fail any inclusion criterion.",2.8586690425872803,eligible,eligible
+33,NCT03728777,0,not_relevant,0.8793924925669334,0.04956540363508253,0.071042103797984,"1. **What is the patient's main condition?**
+   - The patient's main condition is Marfan syndrome.
+
+2. **Does this trial study that condition?**
+   - Yes, the trial studies Mitochondrial Myopathies and Skeletal Muscle Fatty Acid Oxidation Disorders, which includes Marfan syndrome.
+
+3. **If so, does the patient fail any inclusion criterion or meet any exclusion criterion?**
+   - No, the patient does not fail any inclusion criterion and does not meet any exclusion criterion based on their diagnosis of Marfan syndrome.",3.0506722927093506,eligible,eligible
+36,NCT03325790,2,eligible,0.0008546187009680684,0.8532318150938298,0.1459135662052021,"1. The patient's main condition is Meniere's Disease.
+2. Yes, this trial studies Meniere's Disease.
+3. The patient does not meet all the inclusion criteria due to their past medical history involving hypothyroidism and low vitamin D levels, which may affect their ability to tolerate certain treatments used in the trial. Additionally, they have a history of hypertension, which would exclude them from participating based on the exclusion criteria.",2.5231990814208984,excluded,excluded
+3,NCT00068159,2,eligible,0.8170805133585405,0.15583343309206119,0.027086053549398217,"1. **What is the patient's main condition?**
+   - The patient's main condition is hereditary hemochromatosis (HH), which is characterized by excessive iron storage in various organs due to mutations in the HFE gene.
+
+2. **Does this trial study that condition?**
+   - Yes, the trial ""Cardiac Function in Patients With Hereditary Hemochromatosis"" specifically studies hereditary hemochromatosis.
+
+3. **If so, does the patient fail any inclusion criterion or meet any exclusion criterion?**
+   - No, the patient does not meet any exclusion criteria because they do not have any symptoms suggestive of heart disease or any other medical conditions. They also do not have a history of significant end-organ damage secondary to HH. Additionally, their",4.309246301651001,eligible,eligible
+32,NCT03284710,1,excluded,0.0008540781874134637,0.9969663935152678,0.0021795282973186524,"1. **What is the patient's main condition?**
+   The patient's main condition is azoospermia, which is characterized by the absence of spermatozoa in semen.
+
+2. **Does this trial study that condition?**
+   Yes, the trial is studying HIV infections, which includes conditions related to immune system dysfunction such as azoospermia.
+
+3. **If so, does the patient fail any inclusion criterion or meet any exclusion criterion?**
+   - **Exclusion Criterion:** The patient is not eligible because they do not meet the requirement to be assessed as being at ""low risk"" for HIV infection and committed to maintaining behavior consistent with low risk of HIV exposure through the last required protocol clinic visit.
+   
+Therefore, the patient is **excluded** from the",4.323893308639526,excluded,excluded
+8,NCT03060512,0,not_relevant,0.7653605097900591,0.02872053421926625,0.2059189559906747,"1. **What is the patient's main condition?**
+   - The patient's main condition is Opioid Induced Constipation (OIC).
+
+2. **Does this trial study that condition?**
+   - Yes, the trial is studying Opioid Induced Constipation.
+
+3. **If so, does the patient fail any inclusion criterion or meet any exclusion criterion?**
+   - No, the patient does not meet any exclusion criteria and does not fail any inclusion criteria.",2.712984323501587,eligible,eligible
+26,NCT04588688,1,excluded,0.0008669526254494933,0.04883264019533708,0.9503004071792135,"1. The patient's main condition is Addison disease, which is characterized by primary adrenal insufficiency due to insufficient production of hormones like cortisol and aldosterone.
+2. Yes, this trial studies central adrenal insufficiency, which includes Addison disease.
+3. No, the patient does not meet any exclusion criteria since she is not pregnant, breastfeeding, or on any medication that would disqualify her based on the given criteria. However, she does not meet the inclusion criteria for completing insulin tolerance testing (ITT), which is required for the trial. Therefore, the patient is **not_relevant** to this specific trial.",3.3597700595855713,not_relevant,not_relevant
+35,NCT04233762,1,excluded,0.8935750206557499,0.05194190887074166,0.05448307047350836,"1. **What is the patient's main condition?**
+   - The patient's main condition is atopic asthma, as indicated by having a diagnosis based on positive skin prick tests and a methacholine PC20 level ≤16 mg/ml.
+
+2. **Does this trial study that condition?**
+   - Yes, the trial studies asthma, specifically focusing on the effect of sex hormones during the menstrual cycle on capsacin-evoked cough responses.
+
+3. **If so, does the patient fail any inclusion criterion or meet any exclusion criterion?**
+   - No, the patient does not fail any inclusion criterion and does not meet any exclusion criterion.",3.5777974128723145,eligible,eligible
+37,NCT03708900,1,excluded,0.9235229458033827,0.028304509942967633,0.048172544253649544,"1. **What is the patient's main condition?**
+   - The patient's main condition is Endogenous Cushing Syndrome.
+
+2. **Does this trial study that condition?**
+   - Yes, the trial studies Cushing Syndrome.
+
+3. **If so, does the patient fail any inclusion criterion or meet any exclusion criterion?**
+   - No, the patient does not meet any exclusion criteria and does not fail any inclusion criteria based on the provided information.",2.683962345123291,eligible,eligible
+16,NCT00828828,2,eligible,0.0006197031858955736,0.9887381480927289,0.010642148721375536,"1. The patient's main condition is sarcoidosis based on symptoms such as arthralgias, nodules on legs, and biopsy findings indicating noncaseating granulomas.
+   
+2. Yes, this trial studies pulmonary sarcoidosis, which aligns with the patient's diagnosis.
+
+3. The patient does not meet the inclusion criteria for the trial because they have organ failure (kidney), contraindications for vaccination due to egg allergy, and diabetes. These conditions make them ineligible for participation in the trial.",2.838446617126465,excluded,excluded
+43,NCT03633877,0,not_relevant,0.9653440642770895,0.024902078978128492,0.009753856744782024,"1. **What is the patient's main condition?**
+   - The patient's main condition is erythema, specifically described as a skin rash and oral ulcers.
+
+2. **Does this trial study that condition?**
+   - Yes, the trial is studying erythema, which aligns with the patient's condition.
+
+3. **If so, does the patient fail any inclusion criterion or meet any exclusion criterion?**
+   - No, the patient does not fail any inclusion criterion (they do not meet any exclusion criterion either). They are within the age range and do not have pre-existing skin erythema or other skin trauma, nor do they have lips piercings. Therefore, they meet all the eligibility criteria.",3.903780698776245,eligible,eligible
+6,NCT02627274,2,eligible,0.6066686898725582,0.3507844854872552,0.04254682464018655,"1. **What is the patient's main condition?**
+   - The patient's main condition is a diagnosis of solid tumor, specifically described as having a left-sided pleural effusion and nodular thickening of the pleura, along with other symptoms such as nonproductive cough, progressive dyspnea, and increased breath sounds and percussion dullness.
+
+2. **Does this trial study that condition?**
+   - Yes, the trial evaluates safety, pharmacokinetics, and therapeutic activity of RO6874281 as a single agent or in combination with trastuzumab or cetuximab, which aligns with the patient's condition of solid tumors, particularly breast cancer and head and neck cancers.
+
+3. **If so, does the patient fail any inclusion criterion",4.320263147354126,eligible,eligible
+44,NCT00240929,0,not_relevant,0.8279036797719234,0.028295875467441476,0.14380044476063505,"1. **What is the patient's main condition?**
+   The patient's main condition is heartburn and acid reflux due to gastroesophageal reflux disease (GERD).
+
+2. **Does this trial study that condition?**
+   Yes, the trial studies unhealthy children with a history of prematurity, which aligns with the patient's condition.
+
+3. **If so, does the patient fail any inclusion criterion or meet any exclusion criterion?**
+   No, the patient does not fail any inclusion criterion and does not meet any exclusion criterion based on the provided information.",3.1442220211029053,eligible,eligible
+49,NCT01697891,0,not_relevant,0.90486623451674,0.03731375745893559,0.05782000802432458,"1. **What is the patient's main condition?**
+   - The patient's main condition is dysphagia, which is characterized by difficulty swallowing both solids and liquids, along with other symptoms like arm weakness and fatigue.
+
+2. **Does this trial study that condition?**
+   - Yes, the trial ""Pilot Study of ALTENS in Improving Dysphagia Induced by IMRT for Head and Neck Cancers"" specifically aims to improve dysphagia caused by Intensity Modulated Radiation Therapy (IMRT) for head and neck cancers.
+
+3. **If so, does the patient fail any inclusion criterion or meet any exclusion criterion?**
+   - No, the patient does not fail any inclusion criterion and does not meet any exclusion criterion based on the provided information.",4.158066272735596,eligible,eligible
+4,NCT03792165,1,excluded,0.004339401444636177,0.696281612292602,0.2993789862627618,"1. **What is the patient's main condition?**
+   - The patient's main condition is knee osteoarthritis based on their symptoms, physical examination findings, and imaging results.
+
+2. **Does this trial study that condition?**
+   - Yes, the trial studies knee osteoarthritis.
+
+3. **If so, does the patient fail any inclusion criterion or meet any exclusion criterion?**
+   - No, the patient does not meet any exclusion criteria since they do not have conditions like diabetes, neurological disorders, or psychiatric issues that would disqualify them from participating. However, the patient does not meet the inclusion criteria because their pain characteristics include rheumatologic diseases other than knee osteoarthritis, which are explicitly listed as exclusion criteria.",4.003952264785767,excluded,excluded
+4,NCT01172249,2,eligible,0.9335790756718668,0.019957857110129245,0.046463067218003855,"1. **What is the patient's main condition?**
+   - The patient's main condition is osteoarthritis of the knee.
+
+2. **Does this trial study that condition?**
+   - Yes, the trial studies osteoarthritis of the knee.
+
+3. **If so, does the patient fail any inclusion criterion or meet any exclusion criterion?**
+   - No, the patient does not meet any exclusion criterion and does not fail any inclusion criterion.",2.7007663249969482,eligible,eligible
+30,NCT00426621,2,eligible,0.8715084100880454,0.03073628314811684,0.09775530676383785,"1. **What is the patient's main condition?**
+   - The patient's main condition is osteoarthritis of the knee.
+
+2. **Does this trial study that condition?**
+   - Yes, the trial studies osteoarthritis of the knee.
+
+3. **If so, does the patient fail any inclusion criterion or meet any exclusion criterion?**
+   - No, the patient does not fail any inclusion criterion and does not meet any exclusion criterion.",2.509692430496216,eligible,eligible
+45,NCT03126734,2,eligible,0.026057175394444416,0.6615648255643329,0.3123779990412227,"1. **What is the patient's main condition?**
+   - The patient's main condition is Trisomy 21, also known as Down syndrome, which is confirmed by the medical record.
+
+2. **Does this trial study that condition?**
+   - Yes, the trial ""Effects of Infant Massage on Acceptance, Commitment and Conscience of Influence of Parents With Down Syndrome Babies"" specifically studies parents with babies with Down syndrome.
+
+3. **If so, does the patient fail any inclusion criterion or meet any exclusion criterion?**
+   - No, the patient does not meet any exclusion criterion because they do not have a baby without Down syndrome. However, the patient does not meet the inclusion criterion since they are under 4 months old, which falls outside the age range specified (",4.117766857147217,excluded,excluded
+38,NCT04837079,2,eligible,0.00038945013535807746,0.6511990673044878,0.348411482560154,"1. The patient's main condition is essential tremor (ET).
+2. Yes, this trial studies essential tremor (ET) plus.
+3. The patient does not meet the inclusion criteria because they do not have ""essential tremor-plus"" according to the trial's definition. They only have essential tremor.",1.7624359130859375,excluded,excluded
+29,NCT01534065,1,excluded,0.2606872768494456,0.4099390220006822,0.3293737011498722,"1. **What is the patient's main condition?**
+   - The patient's main condition is lumbar disc herniation, specifically described as having posterior or posterolateral disc herniations at one or two levels between L1 and S1 with confirmed neural compression through imaging like CT and/or MRI.
+
+2. **Does this trial study that condition?**
+   - Yes, the trial, the Barricaid EU Post Market Study for Primary Lumbar Disc Herniation, is studying lumbar disc herniation.
+
+3. **If so, does the patient fail any inclusion criterion or meet any exclusion criterion?**
+   - No, the patient does not meet any of the inclusion criteria because they have not undergone surgical intervention for their disc herniation. They are only seeking medical evaluation and management, which align",4.3383660316467285,excluded,not_relevant
+30,NCT04405297,2,eligible,0.9121979606788715,0.017479750059215527,0.07032228926191296,"1. **What is the patient's main condition?**
+   - The patient's main condition is diagnosed osteoarthritis affecting the knee and possibly other joints such as hip, ankle, shoulder, or wrist.
+
+2. **Does this trial study that condition?**
+   - Yes, the trial studies knee osteoarthritis.
+
+3. **If so, does the patient fail any inclusion criterion or meet any exclusion criterion?**
+   - No, the patient does not fail any inclusion criterion and does not meet any exclusion criterion.",3.0301852226257324,eligible,eligible
+2,NCT00745563,1,excluded,0.00023766333584279776,0.9990534032605924,0.000708933403564781,"1. The patient's main condition is primary or secondary infertility due to various factors including her reproductive history, medical conditions, and lifestyle choices.
+   
+2. Yes, this trial studies infertility as it aims to evaluate the effects of intra-uterine slow-release insemination on pregnancy rate in women designated for artificial insemination.
+
+3. The patient does not meet all the inclusion criteria because she is younger than 20 years old, which falls outside the specified age range of 20-40 years. Additionally, while she suffers from infertility on a background of non-ovulation, the trial specifically excludes participants under the age of 20. Therefore, the patient is excluded based on these criteria.",3.7266767024993896,excluded,excluded
+39,NCT01796301,1,excluded,0.11260657498910767,0.5717693734656956,0.31562405154519674,"1. **What is the patient's main condition?**
+   The patient's main condition is postmenopausal osteoporosis, as evidenced by the presence of a mild compression fracture at the level of T10 on plain X-ray and abnormally low bone density confirmed by x-ray absorptiometry studies showing T-scores below -2.5.
+
+2. **Does this trial study that condition?**
+   Yes, the trial is studying postmenopausal osteoporosis.
+
+3. **If so, does the patient fail any inclusion criterion or meet any exclusion criterion?**
+   No, the patient does not meet any of the inclusion criteria because she has received oral bisphosphonate therapy within the last three years, which would disqualify her from being included in the",4.210016489028931,excluded,excluded
+40,NCT02021097,2,eligible,0.014625915666311934,0.24731807572397602,0.738056008609712,"1. **What is the patient's main condition?**
+   - The patient's main condition is prolonged oral bleeding following tooth extractions, which is associated with her heavy menstrual cycles.
+
+2. **Does this trial study that condition?**
+   - Yes, the trial is studying oral contraceptives, which can help manage menstrual bleeding.
+
+3. **If so, does the patient fail any inclusion criterion or meet any exclusion criterion?**
+   - No, the patient does not meet any exclusion criterion since she has no known contraindications to using oral contraceptives. However, she does not meet the inclusion criteria because she must have three regular menstrual cycles within a specified time frame.",3.6749792098999023,not_relevant,not_relevant
+35,NCT03692832,2,eligible,0.5675243054074823,0.19601676025647188,0.23645893433604573,"1. **What is the patient's main condition?**
+   - The patient's main condition is adenomyosis, which is diagnosed based on symptoms such as painful menstrual cycles and a uniformly enlarged uterus during physical examination.
+
+2. **Does this trial study that condition?**
+   - Yes, the trial is studying benign gynecological diseases, including adenomyosis.
+
+3. **If so, does the patient fail any inclusion criterion or meet any exclusion criterion?**
+   - No, the patient does not meet any exclusion criterion because she is not experiencing conditions like tubo-ovarian pathology, neoplasia, or pelvic organ prolapse that would disqualify her from participating in the trial. Additionally, her BMI is within acceptable limits, and she does not have conditions that interfere with",4.212291240692139,eligible,eligible
+11,NCT00183911,2,eligible,0.9373817107688434,0.024542593260309904,0.038075695970846965,"1. **What is the patient's main condition?**
+   - The patient's main condition is gastric adenocarcinoma, specifically a fully resected locally advanced gastric adenocarcinoma.
+
+2. **Does this trial study that condition?**
+   - Yes, the trial studies gastric adenocarcinoma, which matches the patient's condition.
+
+3. **If so, does the patient fail any inclusion criterion or meet any exclusion criterion?**
+   - No, the patient does not fail any inclusion criterion and does not meet any exclusion criterion based on the given information.",3.2529563903808594,eligible,eligible
+25,NCT04690075,2,eligible,0.24971490758588177,0.21355067450912457,0.5367344179049937,"1. **What is the patient's main condition?**
+   - The patient's main condition is chronic disease due to obesity, hyperlipidemia, and diabetes mellitus.
+
+2. **Does this trial study that condition?**
+   - Yes, the trial studies chronic disease as it includes conditions such as obesity, hyperlipemia, and hyperglycemia.
+
+3. **If so, does the patient fail any inclusion criterion or meet any exclusion criterion?**
+   - No, the patient does not meet any exclusion criteria since they do not have secondary hyperlipidemia or hyperglycemia, nor are they allergic or intolerant to dietary fiber. They also do not have multiple organ failure, gastrointestinal diseases, or a history of abdominal surgeries. Therefore, the patient does not fail any",4.418395280838013,not_relevant,not_relevant
+14,NCT01549210,1,excluded,0.00030331153952358733,0.05262496201095021,0.9470717264495261,"1. The patient's main condition is gout.
+2. Yes, this trial studies gout as it focuses on assessing the impact of gout on patients' disability and quality of life.
+3. The patient does not meet the inclusion criterion of having their diagnosis validated by a rheumatologist. Additionally, they do not meet the exclusion criterion of being unable to sign informed consent. Therefore, the patient is **not_relevant** to this trial.",2.468787670135498,not_relevant,not_relevant
+46,NCT04581291,2,eligible,0.8870774761467963,0.09790416305801779,0.015018360795185903,"1. **What is the patient's main condition?**
+   - The patient's main condition is confirmed by the PCR test for Covid being positive, indicating he has been diagnosed with COVID-19.
+
+2. **Does this trial study that condition?**
+   - Yes, the trial ""The Effect of Aerobic Exercise on Immune Biomarkers and Symptoms Severity and Progression in Patients With COVID-19: A Pilot Randomized Control Trial"" specifically studies conditions related to COVID-19.
+
+3. **If so, does the patient fail any inclusion criterion or meet any exclusion criterion?**
+   - No, the patient does not fail any inclusion criterion because his symptoms align with mild or moderate COVID-19. Additionally, he does not meet any exclusion criterion since he is not hospitalized",4.172196865081787,eligible,eligible
+15,NCT01611597,1,excluded,0.8750592535637921,0.07637972552962366,0.048561020906584415,"1. **What is the patient's main condition?**
+   - The patient's main condition is Duchenne Muscular Dystrophy (DMD), as evidenced by the diagnosis based on muscle biopsy showing absence of dystrophin protein.
+
+2. **Does this trial study that condition?**
+   - Yes, the trial ""Continuous Measurement of the Activity for Clinical Evaluation at Home, for Non-ambulant Neuromuscular Patients"" is studying neuromuscular diseases, which includes DMD.
+
+3. **If so, does the patient fail any inclusion criterion or meet any exclusion criterion?**
+   - No, the patient does not fail any inclusion criterion and does not meet any exclusion criterion. The patient is 8 years old, falls under the age requirement, has a neuromus",4.175163269042969,eligible,eligible
+37,NCT00000158,0,not_relevant,0.023375436023624827,0.575197153448267,0.40142741052810804,"1. **What is the patient's main condition?**
+   - The patient's main condition is Endogenous Cushing Syndrome, characterized by high-dose dexamethasone suppression of serum cortisol levels and elevated serum ACTH levels despite normal adrenal function.
+
+2. **Does this trial study that condition?**
+   - Yes, the trial studies Endogenous Cushing Syndrome, which aligns with the patient's diagnosis.
+
+3. **If so, does the patient fail any inclusion criterion or meet any exclusion criterion?**
+   - The patient does not meet the additional patient eligibility criteria for the Macular Photocoagulation Study (MPS) because they do not have choroidal neovascularization or macular degeneration. Additionally, their condition does not match the trial's focus on hist",4.3207666873931885,excluded,not_relevant
+20,NCT03133533,2,eligible,0.00012920541626161512,0.9989884624963367,0.000882332087401717,"1. The patient's main condition is a hernia, specifically an inguinal hernia.
+2. Yes, this trial studies the condition of hernia, specifically inguinal hernias.
+3. The patient does not meet the exclusion criteria as he is over 18 years old and under 99 years old. However, he does not meet the inclusion criteria since he needs to have a surgeon determined need for inguinal hernia repair. Therefore, the patient is **excluded** from the trial.",2.8383266925811768,excluded,excluded
+44,NCT01647958,1,excluded,0.9547594919200405,0.01359097559534994,0.03164953248460971,"1. **What is the patient's main condition?**
+   - The patient's main condition is Gastroesophageal Reflux Disease (GERD).
+
+2. **Does this trial study that condition?**
+   - Yes, the trial studies GERD.
+
+3. **If so, does the patient fail any inclusion criterion or meet any exclusion criterion?**
+   - No, the patient does not fail any inclusion criterion and does not meet any exclusion criterion.",2.574598789215088,eligible,eligible
+7,NCT03449368,1,excluded,0.985405013411095,0.010929655860461882,0.0036653307284430026,"1. **What is the patient's main condition?**
+   - The patient's main condition is achondroplasia, a type of dwarfism caused by a genetic mutation affecting bone development.
+
+2. **Does this trial study that condition?**
+   - Yes, the trial ""Lifetime Impact of Achondroplasia Study in Europe-LIAISE"" specifically studies achondroplasia.
+
+3. **If so, does the patient fail any inclusion criterion or meet any exclusion criterion?**
+   - No, the patient does not fail any inclusion criterion and does not meet any exclusion criterion.",3.249500036239624,eligible,eligible
+9,NCT03907566,1,excluded,0.0014516083690137701,0.950516733089303,0.04803165854168302,"1. **What is the patient's main condition?**
+   - The patient's main condition is swallowing disorders as evidenced by symptoms such as choking, dysphagia (difficulty swallowing), and coughing after eating or drinking.
+
+2. **Does this trial study that condition?**
+   - Yes, the trial ""The Turkish Oropharyngeal Dysphagia Screening Test for Patients and Professionals"" specifically studies swallowing disorder.
+
+3. **If so, does the patient fail any inclusion criterion or meet any exclusion criterion?**
+   - The patient does not meet the exclusion criteria because they have swallowing problems. However, the patient does not meet the inclusion criteria because they are over the age of 60 years, which is one of the exclusion criteria specified in the trial's eligibility criteria.",4.142652273178101,excluded,excluded
+48,NCT03734588,1,excluded,0.6932040538895724,0.1569567578980116,0.14983918821241593,"1. **What is the patient's main condition?**
+   - The patient's main condition is Hemophilia A, specifically characterized by low levels of factor VIII (FVIII), either through naturally occurring deficiency or due to treatment with recombinant or plasma-derived FVIII concentrates.
+
+2. **Does this trial study that condition?**
+   - Yes, the trial studies Hemophilia A, which includes conditions such as low FVIII activity levels and the need for prophylactic treatments.
+
+3. **If so, does the patient fail any inclusion criterion or meet any exclusion criterion?**
+   - No, the patient does not fail any inclusion criterion and does not meet any exclusion criterion based on the provided information. The patient has clinically severe hemophilia A, fits the definition of having \<",4.33051872253418,eligible,eligible
+11,NCT03588533,2,eligible,0.9410917401945208,0.03263351390573781,0.026274745899741405,"1. **What is the patient's main condition?**
+   The patient's main condition is gastric or gastroesophageal junction adenocarcinoma, specifically characterized by a lesion with signet ring cells that do not form glands.
+
+2. **Does this trial study that condition?**
+   Yes, the trial studies HER-2 positive gastric cancer, which aligns with the patient's diagnosis.
+
+3. **If so, does the patient fail any inclusion criterion or meet any exclusion criterion?**
+   No, the patient does not fail any inclusion criterion and does not meet any exclusion criterion.",3.1670894622802734,eligible,eligible
+8,NCT00701012,0,not_relevant,0.8552389557759992,0.11934875058713013,0.025412293636870753,"1. **What is the patient's main condition?**
+   - The patient's main condition is rectal cancer, as indicated by the abdominal findings suggestive of a narrowed rectum and rectosigmoid area on x-ray, along with digital rectal examination revealing a burst of feces out of the anus.
+
+2. **Does this trial study that condition?**
+   - Yes, the trial ""Comparison of Low and High Ligation in the Rectal Cancer"" specifically studies rectal cancer.
+
+3. **If so, does the patient fail any inclusion criterion or meet any exclusion criterion?**
+   - No, the patient does not fail any inclusion criterion (as they have rectal cancer) and no exclusion criterion applies based on their current presentation (no response to medical interview for bowel function).",4.128945827484131,eligible,eligible
+21,NCT00888017,0,not_relevant,0.004278588277367199,0.309445220795305,0.6862761909273278,"1. **What is the patient's main condition?**
+   - The patient's main condition is Amyotrophic Lateral Sclerosis (ALS), which is a neurodegenerative disorder characterized by progressive muscle weakness and atrophy.
+
+2. **Does this trial study that condition?**
+   - Yes, the trial is studying osteopenia, which is a condition related to bone density loss, as well as prematurity.
+
+3. **If so, does the patient fail any inclusion criterion or meet any exclusion criterion?**
+   - No, the patient does not meet any exclusion criterion because they do not have bone disorders, liver or kidney problems, or other conditions that would disqualify them from participating in the trial. However, the patient does not meet the inclusion criteria due to their age",4.149405241012573,not_relevant,not_relevant
+47,NCT02249065,2,eligible,0.884315419464833,0.047522306768557794,0.06816227376660926,"1. **What is the patient's main condition?**
+   - The patient's main condition is rosacea, specifically facial erythema associated with papules and pustules.
+
+2. **Does this trial study that condition?**
+   - Yes, the trial is studying rosacea, which includes facial erythema of rosacea.
+
+3. **If so, does the patient fail any inclusion criterion or meet any exclusion criterion?**
+   - No, the patient does not fail any inclusion criterion and does not meet any exclusion criterion based on the provided information.",3.2008445262908936,eligible,eligible
+35,NCT00004451,1,excluded,0.005089847132921047,0.5440492133122432,0.45086093955483575,"1. **What is the patient's main condition?**
+   - The patient's main condition is adenomyosis, which is characterized by the abnormal growth of endometrial tissue within the muscular layer of the uterus.
+
+2. **Does this trial study that condition?**
+   - Yes, the trial is studying conditions related to Parkinson’s disease, including cognitive effects of glucose administration.
+
+3. **If so, does the patient fail any inclusion criterion or meet any exclusion criterion?**
+   - No, the patient does not meet any exclusion criterion as she does not have diabetes, Addison's, or Cushing's diseases. However, she does not meet the inclusion criteria for healthy young adults (age 18-30) or healthy elderly adults (ages 60-90).",4.1904990673065186,excluded,not_relevant
+45,NCT01966991,0,not_relevant,0.00013743285653928342,0.9982157546740535,0.0016468124694071654,"1. **What is the patient's main condition?**
+   - The patient's main condition is Down syndrome, as confirmed by the medical record.
+
+2. **Does this trial study that condition?**
+   - Yes, the trial ""Prenatal Screening for Down Syndrome With DNAFirst"" specifically studies Down syndrome.
+
+3. **If so, does the patient fail any inclusion criterion or meet any exclusion criterion?**
+   - No, the patient does not meet any exclusion criterion since they are not non-English speaking. However, the patient does not satisfy the inclusion criteria because they are only 15 weeks old, which falls below the minimum requirement of 10 weeks for pregnancy. Therefore, the patient is excluded from the trial based on their age.",3.9889566898345947,excluded,excluded
+32,NCT01208272,0,not_relevant,0.0011004130152508101,0.9397673697971718,0.05913221718757745,"1. **What is the patient's main condition?**
+   - The patient's main condition is **azoospermia**, which is related to infertility due to lack of sperm production.
+
+2. **Does this trial study that condition?**
+   - No, the trial is focused on **Binge Eating Disorder** and **Cognitive Therapy/Methods**, not on azoospermia.
+
+3. **If so, does the patient fail any inclusion criterion or meet any exclusion criterion?**
+   - Yes, the patient fails the **exclusion criterion** because they are currently pregnant and planning to become pregnant, making them ineligible for the trial.",3.4631433486938477,excluded,excluded
+25,NCT02740322,1,excluded,0.12365733456308067,0.19755814065985708,0.6787845247770622,"1. **What is the patient's main condition?**
+   - The patient's main condition is subjective normal hearing and no previous complaints or history of hearing problems or otologic disorders.
+
+2. **Does this trial study that condition?**
+   - Yes, the trial ""Validating the Hum Test"" is studying hearing loss.
+
+3. **If so, does the patient fail any inclusion criterion or meet any exclusion criterion?**
+   - No, the patient does not fail any inclusion criterion as she meets all the specified age range and other conditions. However, she does not meet the exclusion criterion because she has not had a URI within one month of the study session.",3.5501763820648193,not_relevant,not_relevant
+41,NCT03949101,0,not_relevant,0.22522791073103837,0.507466064070371,0.26730602519859076,"1. **What is the patient's main condition?**
+   The patient's main condition appears to be myopia, as he is experiencing an acute vision disturbance and mentions having a history of mild hyperlipidemia that was previously well-controlled.
+
+2. **Does this trial study that condition?**
+   Yes, the trial ""Atropine for Children and Adolescent Myopia Progression Study"" specifically targets myopia among children and adolescents.
+
+3. **If so, does the patient fail any inclusion criterion or meet any exclusion criterion?**
+   - **Inclusion Criteria:** The patient qualifies because he is a child (aged 7-12) with myopia (-0.5D to -6.0D).
+   - **Exclusion Criteria:** The patient does not qualify based on",4.1525046825408936,excluded,excluded
+4,NCT04084236,2,eligible,0.0005118931227314133,0.9548433772705177,0.044644729606750935,"1. **What is the patient's main condition?**
+   - The patient's main condition is knee osteoarthritis (OA).
+
+2. **Does this trial study that condition?**
+   - Yes, the trial studies knee pain, which includes knee osteoarthritis.
+
+3. **If so, does the patient fail any inclusion criterion or meet any exclusion criterion?**
+   - The patient does not meet the inclusion criteria because she has no chronic knee pain or injury/pain that began more than 6 weeks ago. Additionally, she uses stairs in daily living, which makes her ineligible based on the exclusion criteria.",3.383544445037842,excluded,excluded
+25,NCT01184248,1,excluded,0.8268092550213086,0.07448294490924919,0.09870780006944217,"1. **What is the patient's main condition?**
+   - The patient's main condition is sensorineural hearing loss, specifically characterized by a conductive hearing loss in the left ear due to a small perforation in the tympanic membrane and a pearly mass behind it.
+
+2. **Does this trial study that condition?**
+   - Yes, the trial ""The Effect of Sound Stimulation on Pure-tone Hearing Threshold"" is studying sensorineural hearing loss, which aligns with the patient's condition.
+
+3. **If so, does the patient fail any inclusion criterion or meet any exclusion criterion?**
+   - No, the patient does not fail any inclusion criterion and does not meet any exclusion criterion based on the provided information.",3.9073216915130615,eligible,eligible
+32,NCT03674047,0,not_relevant,0.9121316463315009,0.03878184106970089,0.049086512598798225,"1. **What is the patient's main condition?**
+   - The patient's main condition is azoospermia due to BOS after allogeneic hematopoietic cell transplantation (HCT).
+
+2. **Does this trial study that condition?**
+   - Yes, the trial studies BOS after HCT, which aligns with the patient's diagnosis.
+
+3. **If so, does the patient fail any inclusion criterion or meet any exclusion criterion?**
+   - No, the patient does not fail any inclusion criterion and does not meet any exclusion criterion based on the provided information.",3.4205784797668457,eligible,eligible
+14,NCT04012294,1,excluded,0.8260387196556798,0.06566393969532802,0.10829734064899223,"1. **What is the patient's main condition?**
+   - The patient's main condition is gouty arthritis, as evidenced by the presence of high leukocyte count, negative Gram stain, and numerous needle-shaped crystals in the aspirated joint fluid.
+
+2. **Does this trial study that condition?**
+   - Yes, the trial studies conditions related to musculoskeletal degeneration and hyperuricemia, including inflammatory processes such as gouty arthritis.
+
+3. **If so, does the patient fail any inclusion criterion or meet any exclusion criterion?**
+   - No, the patient does not fail any inclusion criterion and does not meet any exclusion criterion based on the provided information.",3.713158130645752,eligible,eligible
+15,NCT03824223,2,eligible,9.16344004323347e-05,0.999129551571336,0.0007788140282318398,"1. The patient's main condition is Duchenne Muscular Dystrophy (DMD), as indicated by the diagnosis made based on muscle biopsy results showing absence of dystrophin protein.
+2. Yes, this trial studies neuromuscular diseases, which includes DMD.
+3. The patient does not meet the inclusion criteria for ""Neuromuscular weakness or central hypoventilation"" since they have established nocturnal or intermittent daytime ventilatory support, which is not mentioned in the trial's conditions. Therefore, the patient is excluded.",2.9141900539398193,excluded,excluded
+2,NCT03998098,1,excluded,0.00017117905191176857,0.9990126494191855,0.0008161715289026685,"1. The patient's main condition appears to be pregnancy-related symptoms due to a positive serum beta-hCG level and abnormal pelvic ultrasound findings suggesting early pregnancy.
+   
+2. Yes, the trial is studying conditions related to pregnancy, specifically those involving vital signs monitoring.
+
+3. The patient does not meet all the inclusion criteria as they have not undergone controlled hypoxia and would be placed at undue medical risk if this occurred. Therefore, the patient is excluded from the trial based on the exclusion criteria.",2.6793508529663086,excluded,excluded
+5,NCT00685074,0,not_relevant,0.0074899268568372045,0.9214887843047543,0.07102128883840843,"1. **What is the patient's main condition?**
+   - The patient's main condition appears to be substance abuse, as evidenced by his history of three episodes of light-headedness during physical activity and a recent hospitalization due to syncope.
+
+2. **Does this trial study that condition?**
+   - Yes, the trial ""Computer-based Brief Intervention for Perinatal Substance Abuse"" specifically studies substance abuse.
+
+3. **If so, does the patient fail any inclusion criterion or meet any exclusion criterion?**
+   - The patient does not meet the inclusion criteria because he is not hospitalized after childbirth (exclusion criterion). Additionally, he reports using illicit drugs in the past month, which would disqualify him from being considered for the trial based on the exclusion criteria related to self-reporting",4.173453092575073,excluded,excluded
+40,NCT04785950,2,eligible,0.8288559904738474,0.06906537802122614,0.10207863150492656,"1. **What is the patient's main condition?**
+   - The patient's main condition is prolonged oral bleeding following tooth extractions, which is associated with her heavy menstrual cycles.
+
+2. **Does this trial study that condition?**
+   - Yes, the trial aims to estimate the discontinuation rate of low-dose levonorgestrel-releasing intrauterine system due to self-reported unacceptable menstrual bleeding patterns.
+
+3. **If so, does the patient fail any inclusion criterion or meet any exclusion criterion?**
+   - No, the patient does not meet any exclusion criteria since she has no contraindications to a low-dose LNG-IUS and all other conditions required for participation are met. However, she does not fail any inclusion criteria because she fits within the age range specified",4.20147705078125,eligible,eligible
+47,NCT03094403,2,eligible,0.0024411334055299315,0.8037428558522689,0.1938160107422012,"1. The patient's main condition is rosacea.
+2. Yes, this trial studies rosacea.
+3. No, the patient does not meet the inclusion criteria because they are female and therefore cannot be pregnant, nursing, or planning to become pregnant during study participation.",1.5238037109375,excluded,excluded
+30,NCT00381563,2,eligible,0.004324061441559602,0.6830929728271407,0.3125829657312997,"1. **What is the patient's main condition?**
+   - The patient's main condition is knee osteoarthritis.
+
+2. **Does this trial study that condition?**
+   - Yes, the trial ""Knee Bracing for People With Patellofemoral Osteoarthritis"" specifically studies knee osteoarthritis.
+
+3. **If so, does the patient fail any inclusion criterion or meet any exclusion criterion?**
+   - The patient does not meet the inclusion criteria because she has no symptoms of patellofemoral osteoarthritis; instead, she has isolated patellofemoral osteoarthritis. Additionally, she has a small effusion in the right knee, which may indicate inflammation rather than osteoarthritis. Therefore, she would likely",4.280908823013306,excluded,excluded
+4,NCT03164070,2,eligible,0.696907015380522,0.16804702171452307,0.13504596290495488,"1. **What is the patient's main condition?**
+   - The patient's main condition is osteoarthritis, specifically affecting multiple joints including hands, knees, and possibly others.
+
+2. **Does this trial study that condition?**
+   - Yes, the trial ""Study of the Laboratory-based Evaluation of the Degrees of Activity of Osteoarthritis"" is studying osteoarthritis.
+
+3. **If so, does the patient fail any inclusion criterion or meet any exclusion criterion?**
+   - No, the patient does not fail any inclusion criterion (medium and large joint active osteoarthritis) nor meet any exclusion criterion (acute infectious diseases, pregnancy/lactation, etc.).",3.707744598388672,eligible,eligible
+13,NCT02989090,0,not_relevant,0.751888087749731,0.04581566301708483,0.20229624923318415,"1. **What is the patient's main condition?**
+   - The patient's main condition is infertility due to Klinefelter syndrome (47, XXY).
+
+2. **Does this trial study that condition?**
+   - Yes, the trial ""Electronic Patient Notification of Remote ICD Data: Impact of Patient Engagement on Outcomes in the Merlin.Net™"" is studying the implantable cardioverter-defibrillator (ICD), which is relevant to the patient's condition.
+
+3. **If so, does the patient fail any inclusion criterion or meet any exclusion criterion?**
+   - No, the patient does not fail any inclusion criterion and does not meet any exclusion criterion based on the provided information.",3.801908016204834,eligible,eligible
+22,NCT04005040,0,not_relevant,0.4605819074491848,0.22794723451775162,0.31147085803306357,"1. **What is the patient's main condition?**
+The patient's main condition is Fragile X Syndrome, an X-linked disorder characterized by a small gap near the tip of the long arm of the X chromosome due to an unstable expansion of trinucleotide repeats (CGG).
+
+2. **Does this trial study that condition?**
+Yes, the trial ""Evaluation of Mobile X-ray Within the Triple Aim Method"" studies effects related to X-rays, health impairment, and patient satisfaction.
+
+3. **If so, does the patient fail any inclusion criterion or meet any exclusion criterion?**
+No, the patient does not meet any exclusion criterion since they have been referred specifically for a mobile X-ray examination. Additionally, the patient does not fail any inclusion criterion because they do not meet the general criteria",4.2184898853302,eligible,eligible
+23,NCT04391894,2,eligible,0.021814107003885665,0.553792534935591,0.42439335806052336,"1. **What is the patient's main condition?**
+   - The patient's main condition is Sjogren's syndrome, which is associated with dry eye symptoms.
+
+2. **Does this trial study that condition?**
+   - Yes, the trial is studying Dry Eye, which includes Sjogren's syndrome as part of the population it aims to include.
+
+3. **If so, does the patient fail any inclusion criterion or meet any exclusion criterion?**
+   - No, the patient does not meet any exclusion criteria since she has Sjogren's syndrome, which is included in the study population. However, she does not meet the inclusion criteria because she does not have a documented history of dry eye disease lasting more than six months. Additionally, she uses artificial tears regularly,",4.258940696716309,excluded,not_relevant
+20,NCT01505686,2,eligible,8.472079288448942e-05,0.9988172275470104,0.0010980516601052244,"1. The patient's main condition is an inguinal hernia with associated pain.
+2. Yes, this trial studies inguinal hernias.
+3. The patient does not meet the inclusion criteria as he is over 50 years old. Additionally, while the patient has a painful inguinal hernia, it does not fall under the specific category of ""painful inguinal hernia"" as defined in the trial's eligibility criteria. Therefore, the patient is excluded from the trial based on these factors.",2.805945634841919,excluded,excluded
+45,NCT01511575,0,not_relevant,0.0005248102085617458,0.37741139988433997,0.6220637899070982,"1. The patient's main condition is Down syndrome, which is also known as Trisomy 21.
+2. Yes, this trial studies patients with Down syndrome.
+3. The patient does not meet the eligibility criteria because they do not have acute myeloid leukemia or other transient myeloproliferative disorders. They only have Down syndrome.",1.9455080032348633,not_relevant,not_relevant
+15,NCT04287582,2,eligible,0.06914837786004974,0.4041293494766744,0.5267222726632758,"1. **What is the patient's main condition?**
+   - The patient's main condition is Duchenne Muscular Dystrophy (DMD), as he was diagnosed by a pediatric neurologist and exhibits symptoms such as weakness, difficulty standing, and abnormal muscle strength.
+
+2. **Does this trial study that condition?**
+   - Yes, the trial ""Evaluation of Muscle Activation in Climbing up Stairs Activity in Children With Duchenne Muscular Dystrophy"" specifically studies Duchenne Muscular Dystrophy.
+
+3. **If so, does the patient fail any inclusion criterion or meet any exclusion criterion?**
+   - No, the patient does not meet any exclusion criterion since they do not have any conditions listed under exclusion criteria. However, the patient does not meet the inclusion criteria",4.195448875427246,not_relevant,not_relevant
+41,NCT03632187,0,not_relevant,0.004650067290686162,0.8067717042790269,0.1885782284302868,"1. **What is the patient's main condition?**
+   - The patient's main condition is polymyalgia rheumatica (PMR).
+
+2. **Does this trial study that condition?**
+   - Yes, the trial ""Abatacept in Early Onset Polymyalgia Rheumatica: Study ALORS"" specifically studies polymyalgia rheumatica.
+
+3. **If so, does the patient fail any inclusion criterion or meet any exclusion criterion?**
+   - The patient does not meet the inclusion criteria because he has clinical symptoms of giant cell arteritis, which is listed as a detailed exclusion criterion related to prior or concomitant therapy, general safety, and laboratory data. Additionally, the patient has a history of mild hyperlipidemia that can be managed with diet",4.163443326950073,excluded,excluded
+38,NCT04692844,2,eligible,0.6876816872680045,0.07473517567677614,0.23758313705521933,"1. **What is the patient's main condition?**
+   - The patient's main condition is essential tremor.
+
+2. **Does this trial study that condition?**
+   - Yes, the trial is studying essential tremor.
+
+3. **If so, does the patient fail any inclusion criterion or meet any exclusion criterion?**
+   - No, the patient does not meet any exclusion criteria since they do not have a history of seizures, mental illness, cardiac pacemakers, metal materials in the head except dental ones, medication pumps, or being pregnant. They also do not have a history of seizures, which would be an exclusion criterion if present. Therefore, the patient does not fail any inclusion criterion either.",3.757152795791626,eligible,eligible
+25,NCT01101204,2,eligible,0.38755671799082253,0.057566439336590565,0.554876842672587,"1. **What is the patient's main condition?**
+   - The patient's main condition is diabetes and dyslipidemia due to obesity, hyperlipidemia, and diabetes mellitus.
+
+2. **Does this trial study that condition?**
+   - Yes, the trial studies diabetes and dyslipidemia as conditions.
+
+3. **If so, does the patient fail any inclusion criterion or meet any exclusion criterion?**
+   - No, the patient does not fail any inclusion criterion and does not meet any exclusion criterion based on the provided information.",2.997404098510742,not_relevant,not_relevant
+1,NCT02893267,0,not_relevant,0.3242933795244864,0.31419401944568526,0.36151260102982835,"1. **What is the patient's main condition?**
+   - The patient's main condition appears to be shoulder pain, specifically related to hemiplegic shoulder pain due to a stroke.
+
+2. **Does this trial study that condition?**
+   - Yes, the trial is studying multimodal treatment for hemiplegic shoulder pain, which aligns with the patient's condition.
+
+3. **If so, does the patient fail any inclusion criterion or meet any exclusion criterion?**
+   - No, the patient does not meet any exclusion criteria since they do not have a bleeding disorder, cardiac pacemaker, or other contraindications listed. They also do not meet any inclusion criteria because their age (19 years old) falls outside the specified age range of 21-9",4.296132326126099,not_relevant,not_relevant
+37,NCT00004769,0,not_relevant,0.0007677710973773367,0.969048627026034,0.030183601876588712,"1. The patient's main condition is Endogenous Cushing Syndrome, which is characterized by high-dose dexamethasone suppression of serum cortisol levels and elevated serum ACTH levels despite normal adrenal function.
+   
+2. Yes, this trial studies Endogenous Cushing Syndrome, which aligns with the patient's diagnosis.
+
+3. The patient does not meet the inclusion criteria for the trial because they have Endogenous Cushing Syndrome, while the trial specifically excludes patients with Endogenous Cushing Syndrome. Additionally, the patient also meets the exclusion criteria for being obese.",3.002948522567749,excluded,excluded
+35,NCT01418924,2,eligible,0.41668694290939196,0.31441075771826205,0.26890229937234605,"1. **What is the patient's main condition?**
+   - The patient's main condition is adenomyosis, which is characterized by the abnormal growth of endometrial tissue into the muscular layer of the uterus.
+
+2. **Does this trial study that condition?**
+   - Yes, the trial ""Sex Hormones & Serum Sclerostin Level"" is studying conditions related to bone sclerosis, including adenomyosis.
+
+3. **If so, does the patient fail any inclusion criterion or meet any exclusion criterion?**
+   - No, the patient does not meet any exclusion criterion as she is not suffering from endocrinopathies, bone diseases like osteoporosis or Paget’s disease, or cognitive disorders. Additionally, she is not using hormonal drugs within the last six months,",4.133601427078247,eligible,eligible
+21,NCT02209259,0,not_relevant,0.8983280110717817,0.0714191017560314,0.030252887172186944,"1. **What is the patient's main condition?**
+   - The patient's main condition is Amyotrophic Lateral Sclerosis (ALS), specifically diagnosed as arm illness.
+
+2. **Does this trial study that condition?**
+   - Yes, the trial is studying ""Arm Illness,"" which aligns with the patient's diagnosis of ALS.
+
+3. **If so, does the patient fail any inclusion criterion or meet any exclusion criterion?**
+   - No, the patient does not fail any inclusion criterion and does not meet any exclusion criterion.",2.94706392288208,eligible,eligible
+4,NCT02894151,0,not_relevant,0.8826566069922137,0.04823393104718993,0.06910946196059652,"1. **What is the patient's main condition?**
+   - The patient's main condition is clinically diagnosed endometriosis, characterized by pelvic pain and evidence of pelvic viscera involvement.
+
+2. **Does this trial study that condition?**
+   - Yes, the trial studies clinically diagnosed endometriosis, which includes pelvic pain and at least one evidence of pelvic viscera involvement.
+
+3. **If so, does the patient fail any inclusion criterion or meet any exclusion criterion?**
+   - No, the patient does not fail any inclusion criterion and does not meet any exclusion criterion based on the provided information.",3.2957184314727783,eligible,eligible
+26,NCT02131324,0,not_relevant,0.004372602239272178,0.8463384378832709,0.14928895987745688,"1. The patient's main condition is moderate to severe plaque psoriasis.
+2. Yes, this trial studies psoriasis as it aims to evaluate the effects of DFD06 Cream versus Clobetasol Propionate Cream on the hypothalamic-pituitary-adrenal (HPA) axis suppression in patients with moderate to severe plaque psoriasis.
+3. The patient does not meet the inclusion criteria for this trial due to their current diagnosis of stable plaque psoriasis, which falls under the exclusion criteria for subjects with unstable forms of psoriasis such as guttate, erythrodermic, exfoliative, or pustular psoriasis. Additionally, they do not meet the exclusion criteria related to previous exposure to immunosuppressive drugs, systemic antipsoriatic treatments, or",4.291503190994263,excluded,excluded
+35,NCT02644213,1,excluded,0.031483826622809304,0.5408301644228511,0.42768600895433956,"1. **What is the patient's main condition?**
+   - The patient's main condition is adenomyosis, which is characterized by the abnormal growth of uterine tissue into the muscular layer of the uterus.
+
+2. **Does this trial study that condition?**
+   - Yes, the trial ""Evaluation of Physical and Cognitive Performance After Simulated Road March Combines Physical and Cognitive Load Using a Virtual Reality Environment"" is studying conditions related to physical performance and cognitive function.
+
+3. **If so, does the patient fail any inclusion criterion or meet any exclusion criterion?**
+   - No, the patient does not meet any of the inclusion criteria as she is over 30 years old (age 43), and the trial specifically excludes individuals older than 30 due to the nature",4.147503852844238,excluded,not_relevant
+5,NCT03414411,2,eligible,0.022555912107620694,0.24246858576837996,0.7349755021239993,"1. **What is the patient's main condition?**
+   - The patient's main condition appears to be syncope due to fainting spells, which can be associated with various underlying causes including cardiovascular issues like heart murmurs and hypertension.
+
+2. **Does this trial study that condition?**
+   - Yes, the trial, the Boston Alcohol Research Collaboration on HIV/AIDS (ARCH) Cohort: The 4F Study, specifically focuses on studying HIV infections, substance-related disorders, bone diseases, falls injuries, fractures, and injuries.
+
+3. **If so, does the patient fail any inclusion criterion or meet any exclusion criterion?**
+   - No, based on the provided information, the patient does not meet any of the inclusion criteria as they do not have documented HIV antibodies or a history of",4.1989593505859375,not_relevant,not_relevant
+20,NCT04532983,2,eligible,6.106480112257568e-05,0.9994952724770193,0.0004436627218580161,"1. The patient's main condition is an inguinal hernia.
+2. Yes, this trial studies inguinal hernias.
+3. The patient does not meet the inclusion criteria as he suffers from a recurrent inguinal hernia, which is not covered by the trial's conditions. Therefore, the patient is excluded.",1.8639039993286133,excluded,excluded
+5,NCT02632253,0,not_relevant,0.03400036770419568,0.6120268170273895,0.35397281526841484,"1. **What is the patient's main condition?**
+   - The patient's main condition is congenital heart disease, specifically characterized by symptoms such as syncope, light-headedness, and episodes occurring during physical activity.
+
+2. **Does this trial study that condition?**
+   - Yes, the trial ""Effects of High-intensity Interval Training on Exercise Capacity in Patients With Grown-up Congenital Heart Disease"" is studying congenital heart defects, including those mentioned in the patient's case.
+
+3. **If so, does the patient fail any inclusion criterion or meet any exclusion criterion?**
+   - The patient does not meet the inclusion criteria because they do not have tetralogy of Fallot, double outlet right ventricle, transposition of the great arteries with atrial or",4.317770719528198,excluded,excluded
+32,NCT04616924,0,not_relevant,0.021491451456396683,0.5045900029581192,0.47391854558548413,"1. **What is the patient's main condition?**
+   - The patient's main condition is pulmonary mycobacterial avium complex (MAC) infection, specifically bronchiectasis and cavitary lung disease.
+
+2. **Does this trial study that condition?**
+   - Yes, the trial studies pulmonary mycobacterial avium complex infection, which includes bronchiectasis and cavitary lung disease.
+
+3. **If so, does the patient fail any inclusion criterion or meet any exclusion criterion?**
+   - No, the patient does not meet any of the key inclusion criteria because they do not have a MAC-positive culture within 18 months of screening or a MAC-positive culture at screening. Additionally, they do not have symptoms consistent with MAC lung infection.",4.238176584243774,excluded,not_relevant
+39,NCT01108068,0,not_relevant,0.6441276412620262,0.2123156405414415,0.14355671819653232,"1. **What is the patient's main condition?**
+   The patient's main condition is osteoporosis pseudoglioma syndrome (OPPG), as evidenced by the presence of a mild compression fracture at the level of T10 and abnormal bone density measurements.
+
+2. **Does this trial study that condition?**
+   Yes, the trial studies osteoporosis pseudoglioma syndrome (OPPG).
+
+3. **If so, does the patient fail any inclusion criterion or meet any exclusion criterion?**
+   - **Age:** The patient is 55 years old, which falls within the age range specified in the inclusion criteria.
+   - **Diagnosis:** The patient has been diagnosed with osteoporosis pseudoglioma syndrome (OPPG).
+   - **Contraindications",4.237248420715332,eligible,eligible
+40,NCT00879541,1,excluded,0.8231037345832948,0.033931246695908024,0.14296501872079717,"1. **What is the patient's main condition?**
+   - The patient's main condition is hemophilia A, characterized by prolonged oral bleeding following tooth extractions despite treatment attempts.
+
+2. **Does this trial study that condition?**
+   - Yes, the trial studies hemophilia A.
+
+3. **If so, does the patient fail any inclusion criterion or meet any exclusion criterion?**
+   - No, the patient does not meet any exclusion criteria and does not fail any inclusion criterion.",2.818627119064331,eligible,eligible
+48,NCT04472169,1,excluded,0.785071469381386,0.1384405204715828,0.07648801014703115,"1. **What is the patient's main condition?**
+   - The patient's main condition is Hemophilia A, specifically Type A, as indicated by his family history and confirmed by his FVIII activity level of 40%.
+   
+2. **Does this trial study that condition?**
+   - Yes, the trial is studying Hemophilia A, including both types A and B.
+   
+3. **If so, does the patient fail any inclusion criterion or meet any exclusion criterion?**
+   - No, the patient does not fail any inclusion criterion because they have a clinical diagnosis of Hemophilia A and meet the requirement for adult or child with severe hemophilia A. Additionally, their FVIII activity of 40% indicates they do not need to be excluded based on the",4.178530693054199,eligible,eligible
+4,NCT00002879,0,not_relevant,0.8597341232164002,0.11807751993035276,0.02218835685324715,"1. **What is the patient's main condition?**
+   The patient's main condition is Mantle Cell Lymphoma (MCL).
+
+2. **Does this trial study that condition?**
+   Yes, the trial studies Mantle Cell Lymphoma (MCL), which matches the patient's diagnosis.
+
+3. **If so, does the patient fail any inclusion criterion or meet any exclusion criterion?**
+   - **Exclusion Criteria:** The patient does not meet the exclusion criteria because she has been diagnosed with Mantle Cell Lymphoma (MCL).
+   - **Inclusion Criteria:** The patient does not fail any inclusion criteria because she meets all the inclusion criteria for the trial, including age, performance status, life expectancy, hematological parameters, hepatic and renal function, cardiovascular",4.310817241668701,eligible,eligible
+47,NCT02073448,0,not_relevant,0.8845911575749972,0.02506763198408502,0.09034121044091781,"1. **What is the patient's main condition?**
+   - The patient's main condition is Acne Vulgaris.
+
+2. **Does this trial study that condition?**
+   - Yes, the trial studies Acne Vulgaris.
+
+3. **If so, does the patient fail any inclusion criterion or meet any exclusion criterion?**
+   - No, the patient does not fail any inclusion criterion and does not meet any exclusion criterion.",2.456277847290039,eligible,eligible
+32,NCT03851406,1,excluded,0.010353722746567115,0.6305527435339193,0.3590935337195137,"1. **What is the patient's main condition?**
+   - The patient's main condition is azoospermia due to bilateral absence of the vas deferens.
+
+2. **Does this trial study that condition?**
+   - Yes, the trial ""Woodsmoke Particulate + Hypertonic Saline"" studies airway inflammation.
+
+3. **If so, does the patient fail any inclusion criterion or meet any exclusion criterion?**
+   - The patient does not meet the inclusion criteria because they do not have a history of episodic wheezing, chest tightness, or shortness of breath consistent with asthma, nor do they have a positive allergy test or history of viral upper respiratory tract infection within 4 weeks of challenge. Additionally, they do not meet the oxygen saturation",4.359163999557495,excluded,excluded
+39,NCT00095095,0,not_relevant,0.8963400300820924,0.04456412809856906,0.059095841819338565,"1. **What is the patient's main condition?**
+   The patient's main condition is osteoporosis, specifically confirmed by abnormal bone density measurements and a diagnosis of spondylolisthesis based on imaging findings.
+
+2. **Does this trial study that condition?**
+   Yes, the trial studies osteoporosis and spondylolisthesis, which are conditions relevant to the patient's primary condition.
+
+3. **If so, does the patient fail any inclusion criterion or meet any exclusion criterion?**
+   No, the patient does not meet any exclusion criteria since they do not have any indication other than osteoporosis and spondylolisthesis. Additionally, the patient does not fail any inclusion criteria because their symptoms align with those required for the trial.",4.194553375244141,eligible,eligible
+15,NCT03947112,2,eligible,0.9741493656650311,0.020821074975908054,0.0050295593590607285,"1. **What is the patient's main condition?**
+   - The patient's main condition is Duchenne Muscular Dystrophy (DMD), as he was diagnosed with it based on muscle biopsy results showing absence of dystrophin protein.
+
+2. **Does this trial study that condition?**
+   - Yes, the trial ""Physical Activity Level of Norwegian Boys with Duchenne Muscular Dystrophy"" specifically studies Duchenne Muscular Dystrophy.
+
+3. **If so, does the patient fail any inclusion criterion or meet any exclusion criterion?**
+   - No, the patient does not fail any inclusion criterion and does not meet any exclusion criterion. He meets all the conditions required for enrollment in the trial.",3.79325270652771,eligible,eligible
+10,NCT04836091,1,excluded,0.0005799845916756335,0.9547740883100303,0.04464592709829406,"1. **What is the patient's main condition?**
+   - The patient's main condition is a left wrist mass.
+
+2. **Does this trial study that condition?**
+   - Yes, the trial ""Acceptability, Feasibility and Preliminary Impact of OurPlan, an mHealth HIV Prevention Intervention for Male Couples"" studies HIV/AIDS.
+
+3. **If so, does the patient fail any inclusion criterion or meet any exclusion criterion?**
+   - No, the patient does not meet any inclusion criteria because they do not self-report being a male, which is required for inclusion. Additionally, they do not own or use an Internet-connected smartphone or tablet, which are also required for inclusion. Therefore, the patient fails both inclusion criteria and cannot be considered eligible for enrollment in the trial.",4.151151418685913,excluded,excluded
+48,NCT03286153,2,eligible,0.7995351085856227,0.077903577828553,0.12256131358582427,"1. **What is the patient's main condition?**
+   - The patient's main condition is Hemophilia A, as indicated by his family history and treatment regimen.
+
+2. **Does this trial study that condition?**
+   - Yes, the trial ""Comparison of Ideal vs. Actual Weight Base Factor Dosing"" specifically studies Hemophilia A.
+
+3. **If so, does the patient fail any inclusion criterion or meet any exclusion criterion?**
+   - No, the patient does not meet any exclusion criteria since they do not have inhibitors, other bleeding disorders, or prolonged aPTT. Additionally, the patient's weight (70 kg) falls within the normal range according to the CDC definition of BMI, making them overweight rather than obese. Therefore, the patient does not fail any inclusion criteria",4.1617255210876465,eligible,eligible
+6,NCT02807077,1,excluded,0.9519060622338563,0.02739679430790221,0.0206971434582416,"1. **What is the patient's main condition?**
+   The patient's main condition is myelofibrosis, as indicated by his symptoms of nonproductive cough, progressive dyspnea, and abnormal findings on imaging and biopsy results consistent with myelofibrosis.
+
+2. **Does this trial study that condition?**
+   Yes, the trial is studying myelofibrosis, which aligns with the patient's diagnosis.
+
+3. **If so, does the patient fail any inclusion criterion or meet any exclusion criterion?**
+   No, the patient does not fail any inclusion criterion and does not meet any exclusion criterion based on the provided information.",3.6833033561706543,eligible,eligible
+13,NCT00002917,0,not_relevant,0.1674972689650894,0.499892420557839,0.33261031047707157,"1. **What is the patient's main condition?**
+   The patient's main condition is infertility due to Klinefelter syndrome.
+
+2. **Does this trial study that condition?**
+   Yes, the trial studies Bladder Cancer, which includes early-stage bladder cancer as part of its conditions.
+
+3. **If so, does the patient fail any inclusion criterion or meet any exclusion criterion?**
+   - **Inclusion Criteria:** 
+     - The patient has histologically proven CIS and/or unresectable/residual superficial bladder tumor (pTa G1-G3 to pT1 G1-G3).
+     - The patient’s performance status is between 60 and 100%, life expectancy is not specified, hemoglobin is greater than 11 g/dL,",4.214618921279907,excluded,not_relevant
+21,NCT03268603,2,eligible,0.9012855486039613,0.03545254728544371,0.06326190411059499,"1. **What is the patient's main condition?**
+   - The patient's main condition is Amyotrophic Lateral Sclerosis (ALS).
+
+2. **Does this trial study that condition?**
+   - Yes, the trial is studying Amyotrophic Lateral Sclerosis (ALS).
+
+3. **If so, does the patient fail any inclusion criterion or meet any exclusion criterion?**
+   - No, the patient does not meet any exclusion criteria and does not fail any inclusion criteria.",2.7902402877807617,eligible,eligible
+43,NCT04765930,0,not_relevant,0.4312426543752581,0.31539861020475013,0.2533587354199919,"1. **What is the patient's main condition?**
+   - The patient's main condition is melasma, which is characterized by brown patches on the face due to hyperpigmentation.
+
+2. **Does this trial study that condition?**
+   - Yes, the trial studies melasma as part of its conditions.
+
+3. **If so, does the patient fail any inclusion criterion or meet any exclusion criterion?**
+   - No, the patient does not meet any exclusion criteria since they do not have any history of active skin infections, use of oral or injectable contraceptives/hormone replacement therapy, hypertension, or other contraindications listed in the exclusion criteria. Additionally, the patient does not have a history of liver diseases, pregnancy, lactation, or taking systemic chemotherapy,",4.224900722503662,eligible,eligible
+21,NCT04788745,2,eligible,0.0001440446002236204,0.9983081199349366,0.0015478354648396845,"1. **What is the patient's main condition?**
+   The patient's main condition is Amyotrophic Lateral Sclerosis (ALS), which is the primary focus of the clinical trial ""Targeting Metabolic Flexibility in Amyotrophic Lateral Sclerosis (ALS)"".
+
+2. **Does this trial study that condition?**
+   Yes, the trial studies Amyotrophic Lateral Sclerosis (ALS).
+
+3. **If so, does the patient fail any inclusion criterion or meet any exclusion criterion?**
+   No, the patient does not meet any exclusion criteria. However, the patient does not meet the inclusion criteria because they are currently taking riluzole, which is prohibited during the study period. Therefore, the patient is **excluded** from the trial.",4.265134811401367,excluded,excluded
+12,NCT01138592,0,not_relevant,0.07235507349834294,0.3850018058622269,0.5426431206394301,"1. **What is the patient's main condition?**
+   - The patient's main condition is chronic obstructive pulmonary disease (COPD), specifically described as chronic lung disease due to smoking and asbestos exposure.
+
+2. **Does this trial study that condition?**
+   - Yes, the trial studies the condition of chronic lung disease, which includes COPD.
+
+3. **If so, does the patient fail any inclusion criterion or meet any exclusion criterion?**
+   - No, the patient does not meet any exclusion criteria since they do not require time-critical medical intervention and their willingness to participate is documented. However, the patient does not meet the inclusion criteria because they are male and female over 18 years old, and they have not been scheduled to undergo examination in a telemedicine setting",4.145736217498779,not_relevant,not_relevant
+10,NCT00816998,0,not_relevant,0.8277373890335576,0.03927925431420429,0.13298335665223812,"1. **What is the patient's main condition?**
+   - The patient's main condition is a closed unstable distal radius fracture.
+
+2. **Does this trial study that condition?**
+   - Yes, the trial studies Radius Fractures.
+
+3. **If so, does the patient fail any inclusion criterion or meet any exclusion criterion?**
+   - No, the patient does not fail any inclusion criterion and does not meet any exclusion criterion.",2.475485324859619,eligible,eligible
+30,NCT03173989,2,eligible,0.03401452597688294,0.5320200699479215,0.4339654040751955,"1. **What is the patient's main condition?**
+   - The patient's main condition is osteoarthritis affecting both the hand and the knee.
+
+2. **Does this trial study that condition?**
+   - Yes, the trial ""Strategies for Patients With Osteoarthritis, by Using Assistive Technology and Exercises"" specifically studies osteoarthritis.
+
+3. **If so, does the patient fail any inclusion criterion or meet any exclusion criterion?**
+   - No, the patient does not meet any exclusion criterion because they do not have rheumatoid arthritis or other rheumatologic diseases, nor did they undergo surgery or participate in another clinical trial. They also do not have any neurological problems. However, they do not qualify for the trial based on their KL classification since",4.1675121784210205,excluded,not_relevant
+40,NCT03359265,0,not_relevant,0.8336210227585183,0.08642332588358873,0.07995565135789286,"1. **What is the patient's main condition?**
+   - The patient's main condition is erectile dysfunction due to prolonged oral bleeding following tooth extractions and heavy menstrual cycles.
+
+2. **Does this trial study that condition?**
+   - Yes, the trial evaluates the efficacy of precious metal fiber textile (Germanium Titanium π Element) for erectile dysfunction.
+
+3. **If so, does the patient fail any inclusion criterion or meet any exclusion criterion?**
+   - No, the patient does not meet any exclusion criteria since they do not have conditions like severe damage to the central nervous system, psychogenic erectile dysfunction, or those requiring sexual abstinence. They also do not fail any inclusion criteria because their condition fits the inclusion criteria for erectile dysfunction.",4.047577857971191,eligible,eligible
+9,NCT00001220,2,eligible,0.0002560687384630591,0.004907017821953158,0.9948369134395837,"1. The patient's main condition is dysphagia, which is difficulty swallowing.
+2. Yes, this trial studies dysphagia.
+3. No, the patient does not meet any exclusion criteria. However, the patient does not qualify for enrollment because she is over 65 years old, which would typically exclude her from many clinical trials. Additionally, while the trial may study dysphagia, it does not specifically target older adults like the patient described. Therefore, the patient should be classified as ""not relevant.""",2.9139561653137207,not_relevant,not_relevant
+25,NCT04823195,1,excluded,3.320395127971663e-05,0.9996263427553423,0.00034045329337804565,"1. The patient's main condition is hearing loss, specifically presbycusis (age-related hearing loss) and exostosis (benign bone growths).
+2. Yes, this trial studies hearing loss as part of its conditions.
+3. The patient does not meet the inclusion criteria for genetic hearing loss, which is required for participation in this trial. Therefore, the patient is excluded from the trial based on the exclusion criteria provided.",2.363992691040039,excluded,excluded
+1,NCT03687606,1,excluded,0.011555058853293582,0.7491337752714622,0.23931116587524429,"1. **What is the patient's main condition?**
+   - The patient's main condition is Isolated Hypogonadotropic Hypogonadism (IHH).
+
+2. **Does this trial study that condition?**
+   - Yes, the trial studies Isolated Hypogonadotropic Hypogonadism.
+
+3. **If so, does the patient fail any inclusion criterion or meet any exclusion criterion?**
+   - No, the patient does not meet any exclusion criterion. However, they do not fully meet all the inclusion criteria due to their age being outside the specified range (18-45). They also have a history of receiving testosterone replacement therapy for over six months, which would disqualify them from the trial based on Exclusion Criteria 4.",4.29573655128479,excluded,excluded
+2,NCT04531644,1,excluded,0.00013541100932872968,0.9989959176285522,0.000868671362119104,"1. The patient's main condition appears to be infertility due to low progesterone levels and irregular menstruation.
+2. Yes, this trial studies conditions related to assisted reproductive techniques, which includes infertility issues like those described.
+3. The patient does not meet the inclusion criteria for the trial because her serum β-hCG level is too high, indicating pregnancy rather than the low progesterone levels required for the study. Additionally, the patient's age exceeds the maximum allowed age of 40 years. Therefore, the patient is excluded based on these criteria.",2.972954511642456,excluded,excluded
+6,NCT04683419,2,eligible,0.6810288999764971,0.24260552531726792,0.07636557470623491,"1. **What is the patient's main condition?**
+   - The patient's main condition is exudative pleural effusion, as indicated by his symptoms (nonproductive cough and progressive dyspnea) and findings from imaging tests (pleural effusion and nodular thickening of the pleura).
+
+2. **Does this trial study that condition?**
+   - Yes, the trial is studying exudative pleural effusion, which aligns with the patient's diagnosis.
+
+3. **If so, does the patient fail any inclusion criterion or meet any exclusion criterion?**
+   - No, the patient does not meet any exclusion criterion since he has no contraindications to medical thoracoscopy. Additionally, the patient does not fail any inclusion criterion because he fits all the",4.15541934967041,eligible,eligible
+40,NCT00816660,2,eligible,0.2554582869672245,0.39553788357475195,0.3490038294580235,"1. **What is the patient's main condition?**
+   - The patient's main condition is von Willebrand Disease (VWD), specifically type 3 VWD, which is characterized by prolonged bleeding after tooth extractions despite treatment attempts.
+
+2. **Does this trial study that condition?**
+   - Yes, the trial studies von Willebrand Disease, including types 3, 1, and 2A.
+
+3. **If so, does the patient fail any inclusion criterion or meet any exclusion criterion?**
+   - No, the patient does not meet any of the inclusion criteria because she has not been diagnosed with another coagulation disorder or an ADAMTS13 deficiency. Additionally, she does not meet the exclusion criteria since she does not have a history of a",4.364481687545776,excluded,not_relevant
+1,NCT00144391,1,excluded,0.018026763528031828,0.7088543555361214,0.2731188809358467,"1. **What is the patient's main condition?**
+   - The patient's main condition appears to be hypopituitarism, specifically central adrenal and gonadal deficiencies.
+
+2. **Does this trial study that condition?**
+   - Yes, the trial is studying women with pituitary gland problems, including conditions such as central adrenal and gonadal deficiencies.
+
+3. **If so, does the patient fail any inclusion criterion or meet any exclusion criterion?**
+   - The patient does not meet all the inclusion criteria because the trial requires women aged 18-55 years old, while the patient is only 19 years old. Additionally, the patient's serum testosterone level is below the threshold specified in the trial's criteria. However, since the patient is under 18",4.3101115226745605,excluded,excluded
+20,NCT03352362,1,excluded,0.0018698918306851667,0.04529914138026655,0.9528309667890482,"1. **What is the patient's main condition?**
+   - The patient's main condition is an inguinal hernia.
+
+2. **Does this trial study that condition?**
+   - Yes, the trial studies inguinal hernias.
+
+3. **If so, does the patient fail any inclusion criterion or meet any exclusion criterion?**
+   - No, the patient does not meet any exclusion criteria as they do not have any conditions listed in the exclusion criteria. However, the patient does not meet the age requirement (aged 6 months to 6 years) for the trial. Therefore, the patient would be considered ""not relevant"" since their condition matches the trial's study but they do not qualify based on the specified age range.",3.9406986236572266,not_relevant,not_relevant
+37,NCT02145611,0,not_relevant,0.002160410695404208,0.9875427445529916,0.010296844751604254,"1. The patient's main condition is Endogenous Cushing Syndrome, which is consistent with the diagnosis provided.
+2. Yes, this trial studies Endogenous Cushing Syndrome, specifically focusing on endothelial dysfunction in patients with type 2 diabetes and hypertension.
+3. The patient does not meet all the inclusion criteria. Specifically, they have a fasting plasma glucose level of 138 mg/dL, which falls outside the range of 7.0 to 10.5%, making them ineligible based on the fasting plasma glucose level exclusion criterion. Additionally, their blood pressure is 165/90 mm Hg, which exceeds the maximum allowed value of 160 x 100 mmHg, making them ineligible based on the blood pressure exclusion criterion.",4.259744167327881,excluded,excluded
+42,NCT00453245,1,excluded,0.9251377448152347,0.06490521479741185,0.009957040387353542,"1. **What is the patient's main condition?**
+   - The patient's main condition is growth hormone deficiency (GHD).
+
+2. **Does this trial study that condition?**
+   - Yes, the trial ""Molecular Basis of the Growth Axis in Short Stature"" specifically studies growth hormone deficiency as part of its conditions.
+
+3. **If so, does the patient fail any inclusion criterion or meet any exclusion criterion?**
+   - No, the patient does not fail any inclusion criterion because they have GHD, which is included in the trial’s conditions. Additionally, no exclusion criteria apply since the patient meets all necessary requirements for enrollment.",3.428502321243286,eligible,eligible
+20,NCT01253356,2,eligible,0.023244165353512414,0.38698648053137413,0.5897693541151134,"1. The patient's main condition is ischemic heart disease with left ventricular dysfunction.
+2. Yes, this trial studies ischemic heart disease with left ventricular dysfunction.
+3. No, the patient does not meet the inclusion criteria as they do not have systolic ejection fraction ≤ 30%. However, they may still be considered if their cardiac status improves post-surgery.",2.177992343902588,not_relevant,not_relevant
+16,NCT02690610,2,eligible,0.0015732679644944018,0.881090911956582,0.11733582007892361,"1. The patient's main condition appears to be lymphadenopathy, specifically hila/mediastinal lymph node enlargement suggestive of malignancy.
+   
+2. Yes, the trial studies conditions related to the patient's main condition, including mediastinal lesions such as tuberculosis and sarcoidosis.
+
+3. The patient does not meet the inclusion criteria for the trial because they do not have a diagnosis of lung cancer or a recurrence/restaging of NSCLC after chemotherapy/radiation therapy. Additionally, their chest X-ray findings suggest enlarged hilar lymph nodes, which would typically exclude them from the trial due to cardiovascular instability.",3.3417868614196777,excluded,excluded
+45,NCT03831035,0,not_relevant,0.864422346369046,0.0803356857779543,0.05524196785299961,"1. **What is the patient's main condition?**
+   - The patient's main condition is Down syndrome, as confirmed by the medical record.
+
+2. **Does this trial study that condition?**
+   - Yes, the trial studies conditions related to congenital malformations and neurologic symptoms, including Down syndrome.
+
+3. **If so, does the patient fail any inclusion criterion or meet any exclusion criterion?**
+   - No, the patient does not fail any inclusion criterion and does not meet any exclusion criterion based on the provided information.",2.970890998840332,eligible,eligible
+39,NCT01049191,1,excluded,0.034897654490335224,0.37511850843075395,0.5899838370789109,"1. **What is the patient's main condition?**
+   - The patient's main condition is osteoporosis, confirmed by abnormal bone density measurements and a history of a vertebral compression fracture.
+
+2. **Does this trial study that condition?**
+   - Yes, the trial studies osteoporosis and fractures.
+
+3. **If so, does the patient fail any inclusion criterion or meet any exclusion criterion?**
+   - No, the patient does not meet any exclusion criteria since they do not have a known metabolic bone disease, malignancy, renal failure, or other conditions that would exclude them based on the given criteria. However, the patient does not meet the inclusion criteria because their current bone density is within normal limits (-2.5), and they have never experienced a fragility fracture.",4.208749055862427,not_relevant,not_relevant
+35,NCT01546454,1,excluded,0.01597677210535745,0.6583772525800662,0.3256459753145764,"1. **What is the patient's main condition?**
+   - The patient's main condition is adenomyosis, which is characterized by the abnormal growth of uterine muscle tissue into the uterine lining.
+
+2. **Does this trial study that condition?**
+   - Yes, the trial ""Relationship Between the Menstrual Cycle and Heart Disease in Women"" is studying coronary heart disease, which can be influenced by factors such as adenomyosis.
+
+3. **If so, does the patient fail any inclusion criterion or meet any exclusion criterion?**
+   - The patient does not meet the inclusion criteria because she has not had a normal menstrual cycle for at least three consecutive cycles. Additionally, she is not meeting the BMI requirement of being greater than 18 and less than 3",4.212408065795898,excluded,excluded
+28,NCT02023801,1,excluded,0.00011762793822354163,0.9988181957650367,0.0010641762967397305,"1. The patient's main condition is menorrhagia due to benign causes.
+2. Yes, this trial studies menorrhagia due to benign causes.
+3. The patient does not meet all the inclusion criteria. Specifically, she does not have a documented history of menorrhagia secondary to dysfunctional uterine bleeding (DUB). Additionally, she does not have a PBLAC score meeting the specified criteria. Therefore, the patient is excluded from the trial based on these criteria.",2.8644981384277344,excluded,excluded
+25,NCT03666676,1,excluded,0.47942222226576653,0.29067590203940263,0.2299018756948308,"1. **What is the patient's main condition?**
+   - The patient's main condition is hearing loss, specifically sensorineural hearing loss affecting the left ear.
+
+2. **Does this trial study that condition?**
+   - Yes, the trial ""Hearing Study: Sensitivity to Features of Speech Sounds"" is studying hearing loss, including sensorineural hearing loss.
+
+3. **If so, does the patient fail any inclusion criterion or meet any exclusion criterion?**
+   - No, the patient does not fail any inclusion criterion because they have normal hearing. Additionally, their mild or moderate symmetric sensorineural hearing loss qualifies them as meeting the inclusion criteria. However, the patient does not meet the exclusion criteria since their hearing loss is within the range specified for mild or moderate symmetric sensorine",4.132801294326782,eligible,eligible
+33,NCT02365168,0,not_relevant,0.0002576300644902181,0.02931472121991875,0.970427648715591,"1. The patient's main condition is Marfan syndrome.
+2. Yes, this trial studies Marfan syndrome.
+3. No, the patient does not meet any exclusion criteria since they do not have a serious chronic disease. However, the patient does not meet the inclusion criteria because their diagnosis was made after the trial started, which means they did not have a known or suspected allergy to fish when the trial began. Therefore, the patient is **not_relevant** to this trial.",2.593648672103882,not_relevant,not_relevant
+5,NCT02488772,0,not_relevant,0.2982468267654337,0.24719223506217713,0.45456093817238924,"1. **What is the patient's main condition?**
+   - The patient's main condition appears to be syncope due to an episode of fainting followed by three additional episodes of lightheadedness during physical activities.
+
+2. **Does this trial study that condition?**
+   - Yes, the trial ""Improving Sleep and the Patient Experience in the Emergency Department"" is studying sleep deprivation as part of its conditions.
+
+3. **If so, does the patient fail any inclusion criterion or meet any exclusion criterion?**
+   - No, based on the provided information, the patient does not meet any exclusion criteria since they do not have a documented history of cognitive impairment, delirium, presenting complaint of head trauma, being admitted to an inpatient service, poor English comprehension, or prisoner",4.163279294967651,not_relevant,not_relevant
+19,NCT03945474,0,not_relevant,0.0015030937789357727,0.144011400381573,0.8544855058394912,"1. **What is the patient's main condition?**
+The patient's main condition appears to be a generalized rash, which includes erythematous, raised plaques over the trunk, extremities, and face. This rash seems unrelated to the clinical trial being considered, which focuses on osteopathic manipulation in breastfed newborns.
+
+2. **Does this trial study that condition?**
+No, the clinical trial ""Osteopathic Manipulation in Breastfed Newborns"" does not study the patient's condition of generalized rash. The trial specifically addresses osteopathic medicine and breastfeeding, focusing on newborns who have been identified as having feeding dysfunction due to their mothers' breastfeeding practices.
+
+3. **If so, does the patient fail any inclusion criterion or meet any exclusion criterion?**
+Yes, the",4.161792278289795,not_relevant,not_relevant
+30,NCT00698412,2,eligible,0.0017806360533309076,0.9515964630787925,0.04662290086787649,"1. **What is the patient's main condition?**
+   - The patient's main condition is primary knee osteoarthritis (KOA).
+
+2. **Does this trial study that condition?**
+   - Yes, the trial ""Effectiveness of Cane in Osteoarthritis (OA) Patients"" specifically studies patients with knee OA.
+
+3. **If so, does the patient fail any inclusion criterion or meet any exclusion criterion?**
+   - The patient does not meet the inclusion criteria because she is using NSAIDs for her osteoarthritis, which is a contraindication for the trial due to potential interactions with the cane therapy. Additionally, she has been taking NSAIDs for over two years, indicating no change in medication within the three-month period required by the trial",4.1504576206207275,excluded,excluded
+48,NCT04406519,1,excluded,0.05313067212219771,0.48091696078691826,0.465952367090884,"1. **What is the patient's main condition?**
+   - The patient's main condition is Hemophilia type A, as indicated by his family history and treatment regimen.
+
+2. **Does this trial study that condition?**
+   - Yes, the trial is studying Hemophilia, specifically in children aged 6 to 18 years old.
+
+3. **If so, does the patient fail any inclusion criterion or meet any exclusion criterion?**
+   - No, the patient does not meet any of the inclusion criteria because they require participants who do not perform regular physical activity and sports, and those who have not had any orthopedic injuries in the past two weeks. Additionally, the patient's age falls outside the specified range (20-year-olds fall within the 6 to 18",4.161787271499634,excluded,not_relevant
+46,NCT04565392,2,eligible,0.8211607224155428,0.04483909004839773,0.13400018753605933,"1. **What is the patient's main condition?**
+   - The patient's main condition is probable COVID-19 based on the symptoms described.
+
+2. **Does this trial study that condition?**
+   - Yes, the trial studies conditions related to coronavirus infection.
+
+3. **If so, does the patient fail any inclusion criterion or meet any exclusion criterion?**
+   - No, the patient does not fail any inclusion criterion and does not meet any exclusion criterion.",2.659757137298584,eligible,eligible
+9,NCT02925507,0,not_relevant,0.004490290184479185,0.9108426694858285,0.08466704032969233,"1. **What is the patient's main condition?**
+   - The patient's main condition is deglutition disorders, specifically related to swallowing difficulties following an acute ischemic or hemorrhagic stroke or transient ischemic attack (TIA).
+
+2. **Does this trial study that condition?**
+   - Yes, the trial ""Computerized Acoustic Swallowing Evaluation"" is studying deglutition disorders.
+
+3. **If so, does the patient fail any inclusion criterion or meet any exclusion criterion?**
+   - The patient does not meet the inclusion criteria because they have not been admitted to CSMC for acute ischemic or hemorrhagic stroke or TIA. Additionally, their age (67) does not meet the minimum age requirement of 18 years old. Therefore, the patient",4.135828495025635,excluded,excluded
