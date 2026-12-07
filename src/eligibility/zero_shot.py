@@ -48,17 +48,24 @@ Answer with only the label: eligible, excluded, or not_relevant."""
 
 def build_messages(patient: str, trial: dict) -> list[dict]:
     """Fill the prompt template for one (patient, trial) pair."""
+    return [{"role": "system", "content": SYSTEM_PROMPT},
+            {"role": "user", "content": build_user_prompt(patient, trial)}]
+
+
+def build_user_prompt(patient: str, trial: dict, max_criteria_chars: int = MAX_CRITERIA_CHARS,
+                      template: str = USER_TEMPLATE) -> str:
+    """The user turn for one pair. Few-shot examples pass a smaller
+    max_criteria_chars to keep the prompt short; chain-of-thought passes its
+    own template."""
     criteria = (trial.get("eligibility") or "").strip()
-    if len(criteria) > MAX_CRITERIA_CHARS:
-        criteria = criteria[:MAX_CRITERIA_CHARS] + "\n[criteria truncated]"
-    user = USER_TEMPLATE.format(
+    if len(criteria) > max_criteria_chars:
+        criteria = criteria[:max_criteria_chars] + "\n[criteria truncated]"
+    return template.format(
         patient=patient.strip(),
         title=trial.get("title", ""),
         conditions=trial.get("conditions", "") or "not listed",
         criteria=criteria or "not listed",
     )
-    return [{"role": "system", "content": SYSTEM_PROMPT},
-            {"role": "user", "content": user}]
 
 
 # Patterns checked by position in the reply: the earliest match wins.
@@ -104,23 +111,31 @@ class ZeroShotClassifier:
 LABEL_OPTIONS = ["eligible", "excluded", "not_relevant"]
 
 
-class ZeroShotScorer:
-    """Same zero-shot prompt, but instead of generating text we read the model's
-    probability for each of the three labels.
+class LabelScorer:
+    """Read the model's probability for each of the three labels.
 
-    Advantages over generation: the answer is always a valid label (nothing to
-    parse), and we get confidence scores we can calibrate (see calibration.py).
+    Instead of generating text, we score each label as the model's reply
+    (see LocalLLM.score_options). The answer is always a valid label, and we
+    get probabilities we can calibrate (see calibration.py).
+
+    build_messages_fn decides the prompt, so the same scorer serves zero-shot
+    (the default) and few-shot prompting (few_shot.py).
     """
 
-    def __init__(self, llm):
+    def __init__(self, llm, build_messages_fn=build_messages):
         self.llm = llm
+        self.build_messages_fn = build_messages_fn
 
-    def predict_proba(self, patient: str, trial: dict) -> dict[str, float]:
-        """Return {label: probability}, normalized so the three sum to 1."""
-        log_probs = self.llm.score_options(build_messages(patient, trial), LABEL_OPTIONS)
-        # Softmax over the three log-probabilities (subtract the max for numerical stability).
-        top = max(log_probs.values())
-        weights = {label: math.exp(lp - top) for label, lp in log_probs.items()}
-        total = sum(weights.values())
-        return {label: w / total for label, w in weights.items()}
+    def predict(self, patient: str, trial: dict) -> dict:
+        """Return {"probs": {label: probability}, "reasoning": None}."""
+        log_probs = self.llm.score_options(self.build_messages_fn(patient, trial), LABEL_OPTIONS)
+        return {"probs": softmax(log_probs), "reasoning": None}
 
+
+def softmax(log_probs: dict[str, float]) -> dict[str, float]:
+    """Turn log-probabilities into probabilities that sum to 1 over the labels
+    (subtracting the max first avoids overflow)."""
+    top = max(log_probs.values())
+    weights = {label: math.exp(lp - top) for label, lp in log_probs.items()}
+    total = sum(weights.values())
+    return {label: w / total for label, w in weights.items()}

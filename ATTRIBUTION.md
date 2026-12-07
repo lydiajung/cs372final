@@ -29,11 +29,13 @@ Tool: **Claude Code (Claude Opus 5.5)**, used as a pair programmer.
 | `src/eligibility/evaluate.py` | Accuracy, macro-F1, confusion matrix, majority baseline | — |
 | `src/eligibility/run_zero_shot.py` | Command-line experiment runner | — |
 | `src/eligibility/calibration.py` | Label-prior fitting and calibration | — |
-| `src/eligibility/run_label_scoring.py` | Runner for label scoring with and without calibration | — |
+| `src/eligibility/run_label_scoring.py` | Runner for label scoring with and without calibration, for zero-shot, few-shot and chain-of-thought prompts | — |
+| `src/eligibility/few_shot.py` | Few-shot example selection from TREC 2021, few-shot prompt, chain-of-thought prompt and two-step CoT scorer | — |
 | `src/eligibility/extraction.py` | Three extraction prompt designs, JSON parsing/normalization, condition matching and scoring | — |
 | `src/eligibility/run_extraction.py` | Labeling-sheet generator and prompt-design comparison runner | — |
 | `tests/test_eligibility.py` | Unit tests for parser, prompt, sampling, metrics, calibration, extraction | — |
 | `docs/eligibility_iterations.md` | First draft of the improvement log from our experiment results | — |
+| `docs/extraction_prompts.md` | First draft of the extraction write-up from our results and error analysis | Labels corrected by hand after the analysis (topics 46, 52, 54) |
 
 Every AI-generated file carries an attribution comment at the top. *(To be expanded as the project progresses: what we had to debug, fix or rework.)*
 

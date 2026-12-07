@@ -13,7 +13,7 @@ Each iteration records what we tried, what we measured, what we changed next, an
 | 0 | Zero-shot, generated answer | Qwen2.5-0.5B-Instruct (laptop, MPS) | 30 | 0.333 | 0.167 | 0.62 | `data/results/zero_shot_Qwen2.5-0.5B-Instruct_2022_n10_s0.csv` |
 | 1 | Zero-shot, generated answer | Qwen2.5-1.5B-Instruct (GPU) | 30 | 0.367 | 0.265 | 0.12 | `data/results/zero_shot_Qwen2.5-1.5B-Instruct_2022_n10_s0.csv` |
 | 1b | Same as 1, larger sample | Qwen2.5-1.5B-Instruct (GPU) | 150 | 0.340 | 0.209 | 0.11 | `data/results/zero_shot_Qwen2.5-1.5B-Instruct_2022_n50_s0.csv` |
-| 2a | Zero-shot label scoring, no calibration | Qwen2.5-1.5B-Instruct (GPU) | 150 | 0.340 | 0.209 | 0.16 | `data/results/label_scoring_Qwen2.5-1.5B-Instruct_2022_n50_s0.csv` (`pred_raw`) |
+| 2a | Zero-shot label scoring, no calibration | Qwen2.5-1.5B-Instruct (GPU) | 150 | 0.340 | 0.209 | 0.16 | `data/results/label_scoring_zero_shot_Qwen2.5-1.5B-Instruct_2022_n50_s0.csv` (`pred_raw`) |
 | **2b** | **Zero-shot label scoring + calibration** | Qwen2.5-1.5B-Instruct (GPU) | 150 | **0.420** | **0.423** | 0.16 | same file (`pred_calibrated`) |
 
 ## Iteration 0: zero-shot, 0.5B model

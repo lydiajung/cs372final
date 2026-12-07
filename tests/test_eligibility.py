@@ -132,3 +132,48 @@ def test_nested_condition_objects_keep_only_the_name():
 def test_full_names_design_replaces_the_short_names_rule():
     text = build_extraction_messages("note", "schema_full_names")[1]["content"]
     assert "expand abbreviations" in text and "Use short names" not in text
+
+
+# --- few-shot and chain-of-thought (in-context learning) ---
+
+from src.eligibility.few_shot import CoTScorer, build_few_shot_messages
+from src.eligibility.zero_shot import LabelScorer
+
+_TRIAL = {"title": "T", "conditions": "C", "eligibility": "Inclusion: adults"}
+
+
+def test_few_shot_messages_alternate_examples_then_question():
+    examples = [{"patient": f"p{i}", "trial": _TRIAL, "label": lab}
+                for i, lab in enumerate(["eligible", "excluded", "not_relevant"])]
+    messages = build_few_shot_messages("REAL PATIENT", _TRIAL, examples)
+    assert [m["role"] for m in messages] == ["system"] + ["user", "assistant"] * 3 + ["user"]
+    assert [m["content"] for m in messages[2:7:2]] == ["eligible", "excluded", "not_relevant"]
+    assert "REAL PATIENT" in messages[-1]["content"]
+
+
+class _FakeLLM:
+    """Stands in for LocalLLM so scorers can be tested without a model."""
+    def __init__(self):
+        self.scored_messages = None
+
+    def chat(self, messages, max_new_tokens=64):
+        return "The patient has asthma; the trial studies asthma."
+
+    def score_options(self, messages, options):
+        self.scored_messages = messages
+        return {"eligible": -0.5, "excluded": -1.5, "not_relevant": -3.0}
+
+
+def test_label_scorer_returns_probabilities_that_sum_to_one():
+    out = LabelScorer(_FakeLLM()).predict("patient", _TRIAL)
+    assert abs(sum(out["probs"].values()) - 1) < 1e-9 and out["reasoning"] is None
+    assert max(out["probs"], key=out["probs"].get) == "eligible"
+
+
+def test_cot_scorer_scores_the_label_after_its_reasoning():
+    llm = _FakeLLM()
+    out = CoTScorer(llm).predict("patient", _TRIAL)
+    assert out["reasoning"].startswith("The patient has asthma")
+    roles = [m["role"] for m in llm.scored_messages]
+    assert roles == ["system", "user", "assistant", "user"]          # reasoning is in the conversation
+    assert "Think step by step" in llm.scored_messages[1]["content"]
