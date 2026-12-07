@@ -10,6 +10,9 @@
 ## Methods from published work
 - **Contextual calibration**: Zhao, Wallace, Feng, Klein and Singh, *Calibrate Before Use: Improving Few-Shot Performance of Language Models*, ICML 2021. Our `src/eligibility/calibration.py` follows its idea of dividing out a model's label prior, but estimates the prior from real 2021 development pairs instead of a content-free input.
 
+## Hand-labeled data
+- `data/extraction_gold.csv`: age, sex and conditions for 15 TREC CT 2021 patient notes, **labeled by hand by the eligibility owner** (not AI-generated). Used to score the extraction prompts.
+
 ## Libraries
 `ir_datasets`, `pandas`, `torch`, `transformers`, `accelerate`, `scikit-learn`, `requests`, `pytest`.
 
@@ -27,7 +30,9 @@ Tool: **Claude Code (Claude Opus 5.5)**, used as a pair programmer.
 | `src/eligibility/run_zero_shot.py` | Command-line experiment runner | — |
 | `src/eligibility/calibration.py` | Label-prior fitting and calibration | — |
 | `src/eligibility/run_label_scoring.py` | Runner for label scoring with and without calibration | — |
-| `tests/test_eligibility.py` | Unit tests for parser, prompt, sampling, metrics, calibration | — |
+| `src/eligibility/extraction.py` | Three extraction prompt designs, JSON parsing/normalization, condition matching and scoring | — |
+| `src/eligibility/run_extraction.py` | Labeling-sheet generator and prompt-design comparison runner | — |
+| `tests/test_eligibility.py` | Unit tests for parser, prompt, sampling, metrics, calibration, extraction | — |
 | `docs/eligibility_iterations.md` | First draft of the improvement log from our experiment results | — |
 
 Every AI-generated file carries an attribution comment at the top. *(To be expanded as the project progresses: what we had to debug, fix or rework.)*

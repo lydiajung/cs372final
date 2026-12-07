@@ -1,0 +1,76 @@
+topic_id,age,sex,conditions,patient_text
+6,55,Female,end-stage renal disease; clostridium difficile infection,"Patient is a 55yo woman with h/o ESRD on HD and peritoneal dialysis who presented with watery, non bloody diarrhea and weakness. She has a history of 2 prior C diff infections, the most recent just 1 month ago. Recent antibx use in the last month on prior admission. Was also txd for Cdiff at that time for 14 d. course with po vanco. Pt was initially admitted to the ICU and was septic on pressors (levophed) until the morning of [**8-26**] with leukocytosis but no fever. C diff assay positive on admission, and pt had leukocytosis consistent with C diff. Patient was placed on Vanco po, Flagyl IV and Flagyl po initially, and when patient improved she was transitioned to Vanco oral and Flagyl oral on [**8-29**]. Patient was treated with Vanco for an extended course of 6 weeks given her recurrent C diff. Pt was also encouraged to take probiotics and to bleach her home when she was discharged."
+9,41,Male,intellectual disability; congestive heart failure; epilepsy; anoxic brain injury; depression,"41 year old man with history of severe intellectual disability, CHF, epilepsy presenting with facial twitching on the right and generalized shaking in at his NH which required 20 mg valium to cease seizure activity. Per outside medical patient was felt to have focal epilepsy with secondary generalization, likely due to anoxic brain injury at birth, and probably related to the atrophic changes seen on MRI, particularly in the left temporal lobe.
+The patient first developed seizures at age 13 found by family to have a generalized convulsion. He had a second seizure two years after his first episode. He was maintained on Dilantin and phenobarbital. The patient went 20 years without another seizure. He was recently tapered off Dilantin, and it was felt that perhaps this medication was necessary to maintain him seizure free. The patient had no further events during the hospital course and was back at his baseline at the time of discharge. Full EEG reports are pending at the time of dictation.
+Past Medical History:
+Epilepsy as above, CHF, depression"
+18,78,Male,benign prostatic hyperplasia; urethral stricture,"This is a 78 year-old male with h/o BPH s/p multiple urological procedures, including s/p Suprapubic prostatectomy. He was noted to have low urine output and bladder scan showed 360cc residual. It was impossible for staff to pass a foley. Urology was consulted, performed a flexible cystoscopy in the ICU and found severe 2cm bulbar urethral stricture. They were able to pass small catheter through and left in place. The patient leaked around the catheter, the catheter eventually came out but he continued to have good urine output and post-void bladder scans were performed q4h to ensure he did not have high residual volume. Urology suggested that when patient is stable he will have to be taken to the OR to have the stricture surgically fixed."
+19,65,Male,"coronary artery disease; myocardial infarction; hyperlipidemia; hypertension; ventricular tachycardia
+
+","65 yo man with history of CAD and prior MI, HLD, HTN, ventricular tachycardia, and syncope was admitted earlier today evaluation of syncope and ventricular arrhythmias. He was recently discharged after a negative work-up for syncope which included the implantation of a cardiac monitoring device. It was interrogated at the OSH and per report the monitor read from yesterday: 40 seconds of VT and then bradycardia with a rate of 39 shortly thereafter corresponding with his symptoms. Overnight, the patient went into monomorphic VT on telemetry. The patient was found to be unresponsive. CPR was initiated, unclear if the patient had a pulse. Within one minute the patient returned to sinus rhythm. The patient does not report any symptoms prior to this episode. Currently, the patient feels presyncope and nausea, but denies chest pain. Patient is to be transferred to the CCU for catheterization and EPS."
+28,60,Male,chronic obstructive pulmonary disease; benign prostatic hyperplasia; obesity,"The patient is a 60-year-old Spanish man presenting with shortness of breath about a day before. The symptoms began acutely and progressively worsened. He is a known case of COPD since 2 years ago. The spirometry revealed post-bronchodilator FEV1/FVC = 60% of predicted values. He smokes 20 cigarette per day. His past medical history is remarkable for BPH and he is using Flomax for that. His family history is positive for HTN in his brother. His medication includes Duo-Neb inhaled q4 hr PRN, Vit D3 1000 units per day and Flomax for his PBH. He is an obese man who is acutely ill but oriented and conscious. The vital signs are as bellow:
+BP: 135/80
+RR: 25/min
+HR: 75 bpm
+BMI: 40
+O2sat: 90%"
+34,47,Female,,"The patient is a 47-year-old Asian woman complaining of persistent feelings of sadness. She lost interest in activities she used to enjoy. She states that her mood is mostly depressed for the past 3 weeks. She also lost her appetite , which led to about 5kg weight loss. She complains of loss of energy and feelings of worthlessness nearly every day. She is not using any drugs and she does not smoke. She doesn't drink alcohol. She used to exercise every day for at least 30 min. But she doesn't have enough energy to do so for the past 3 weeks. She also has some digestive issues recently. She is married and has 4 children. She is menopausal. Her husband was recently diagnosed with colon cancer and he is starting his chemotherapy. There is nothing remarkable in her past medical history and her drug history is only positive for Vit D3 1000 units daily. Her family history is negative for any psychologic problems. Her HAM-D score is 20."
+39,0,Female,Neonatal jaundice,"A 3-day-old Asian female infant presents with jaundice that started a day ago. She was born at 38w3d of gestation, after an uncomplicated pregnancy. The family history is unremarkable. The baby is breastfed.
+Vital signs are reported as: axillary temperature: 36.3°C, heart rate: 154 beats/min, respiratory rate: 37 breaths/min, and blood pressure: 65/33 mm Hg. Her weight is 3.2 kg, length is 53 cm, and head circumference 36 cm. Her sclera are yellow and her body is icteric. No murmurs or any other abnormalities are  detected in the heart and lung auscultation. Her liver and spleen are normal on palpation.
+Laboratory results are as follows: 
+Serum total bilirubin: 21.02 mg/dL
+Direct bilirubin of 2.04 mg/dL
+AST: 37 U/L
+ALT: 20 U/L
+GGT: 745 U/L
+Alkaline phosphatase: 531 U/L
+Creatinine: 0.3 mg/dL
+Urea: 29 mg/dL
+Na: 147 mEq/L
+K: 4.5 mEq/L
+CRP: 3 mg/L
+Complete blood cell count within the normal range.
+She is diagnosed with uncomplicated neonatal jaundice that may require phototherapy."
+46,30,Male,,"Patient A is a 30-year-old male who was admitted to the hospital after 10 days of cough, profuse nocturnal sweating and loss of appetite. He had traveled to India 1 months ago and has not any positive history of TB vaccination. He is a previously healthy man, working as an engineer in a high tech company. He doesn't smoke o use any illicit drugs. He was febrile (38 c) with heart rate of 115 b/min, respiratory rate of 22, BP of 125/75 mmHg and O2 sat of 97%. Chest X-ray showed infiltrate in the middle of left lung with diameter of 1.8 cm with signs of cavitation. The sputum smear revealed positive sputum culture for Mycobacterium tuberculosis which are sensitive of the first-line TB drugs (isoniazid, streptomycin, rifampicin and ethambutol). Lab study is reported bellow:
+Hgb: 13 g/dl
+WBC: 14000 /mm3
+Plt: 300000 /ml
+AST: 13 U/L
+ALT: 15 U/L
+Alk P: 53 U/L
+Bill total: 0.6 mg/dl
+Na: 137 mEq/l
+K: 4 mEq/l
+Creatinine: 0.5 mg/dl
+BUN: 10 mg/dl
+ESR: 120 mm/hr"
+49,12,Female,turner syndrome; obesity; intellectual disability,"A 12 year old girl came to the clinic with her mother, complaining of short stature, delayed in puberty and developmental delay. Her karyotype study revealed 45X and confirmed the diagnosis of Turner syndrome. She is treating with GH since 6 months ago without estrogen therapy to avoid menarche and reach the ideal height. She is an obese, mentally retarded girl in the physical exam. Her breast bulb were in stage 1 with no course hair in the pubic or axillary. Her TSH was 3 and FBS was 75 in the latest lab study."
+50,0,Male,undescended testis,A 5 months old male brought to the pediatrics surgery clinic with the complaint of empty scrotum at the right side. The baby boy is a first child who was born at the age of 38 weeks with NVD from a healthy mother. The mother had a normal pregnancy with no complication. The baby boy weighted 3200 gr with the height of 50 cm. He is breast feeding and now weighted as 6.5 kg with the height of 62 cm. He has no developmental delay in the physical assessment. There is a palpable testis is the left scrotum with non-palpable testis in the right scrotum. The penis is normal in shape and size and he is not circumcised. The diagnostic laparoscopy showed an abdominal undescended testis.
+52,34,Male,,"A 34 year old man comes to the clinic complaining of dizziness and severe diarrhea since yesterday. He has returned from an international trip few days ago and was living in a camp in Sudan for a month. He developed abdominal pain followed by bloating and nausea as well as loose bowel movements. Soon he was having profuse watery diarrhea without odor. The stool is watery and white but the patient has no fever. Blood pressure is 95/62 lying down and drops to 75/40 standing. The skin turgor has reduced. HR is 110 and he looks ill with dry mucosa. V. cholerae was seen in dark-field microscopy of a fresh stool specimen. The lab study is as bellow:
+Sodium                           137 meq/L
+Potassium                      2 meq/L
+Chloride                         94meq/L
+CO2                                 15 meq/L
+Fecal leukocytes           None seen
+Fecal occult blood        Negative"
+54,57,Female,wegener's granulomatosis,"A 57-year-old man was admitted to the clinic because of weight loss and persistent dry cough 4 months ago. Chest computed topography showed bilateral multiple infiltrates in the upper lobes and thickened bronchial walls. There is a documented positive serum MPO-ANCA in his medical record. Transbronchial biopsy revealed necrotic granulomas with multinucleated giant cells and the Wegener's granulomatosis was diagnosed for him. He is treating with corticosteroid and cyclophosphamides since 4 months ago. His Birmingham Vasculitis Activity Score (BVAS) is above 4 since the beginning of his disease. His last physical exam and lab study was performed yesterday and showed the results bellow:
+A wellbeing, well-nourished man, non-icteric, cooperative and alert
+Weight: 73 kg
+Height: 177
+BP: 120/80
+HR: 90/min
+RR: 22/min
+Hgb: 13 g/dl
+WBC: 8000 /mm3 (Neutrophil: 2700/mm3)
+Plt: 300000 /ml
+AST: 40 U/L
+ALT: 56 U/L
+Alk P: 147 U/L
+Bill total: 1.2 mg/dl
+ESR: 120 mm/hr
+MPO-ANCA: 153 EU"
+62,46,Male ,carotid artery stenosis,"A 46-year-old man presents with dizziness and frequent headaches. He has a family history of CAD, but no other cardiovascular risk factors such as smoking, high blood pressure, and diabetes mellitus and is physically active. The patient's LDL-C and HDL-C levels were 545 and 53 mg/dL, respectively. His fasting glucose and triglyceride levels (85 and 158 mg/dL, resp.) were within normal limits.
+The patient reported no use of lipid-lowering medications.
+Neck auscultation revealed a systolic murmur 3+/6+ in the neck, radiating to the skull. Ultrasonography of the carotid arteries, revealed severe stenosis in the left internal carotid artery (LICA),  as well as moderate stenosis in the right internal carotid artery (RICA) estimated between 40% and 50%. For the LICA, the peak-systolic (PSV) and end-diastolic velocity (EDV) cutoff values were 208.5 cm/s and 54.5 cm/s, respectively; RICA PSV was 91.72 cm/s and RICA EDV was 37.37 cm/s. Plaque was observed in the anterior and posterior walls of the internal carotid artery and common carotid artery, which were characterized as bulky plates extending to the middle third of the internal coronary arteries (ICAs) and as predominantly echogenic and hyperechoic, with less than 50% of the area being echolucent with uneven surfaces."
+63,54,Female,obesity; hypercholesterolemia; gallstones; common bile duct stones,"A 54-year-old obese woman admitted to the emergency department with abdominal pain that started 4 days ago with nausea and vomiting. The epigastric pain radiates to the right upper quadrant, getting worse after eating fatty food. The patient experienced similar pain twice in the past year. Her past medical history is remarkable for hypercholesterolemia and 2 NVDs. She has 2 children, and she is menopausal. She does not smoke, drink alcohol, or use illicit drugs. She is mildly febrile. Her BP is 150/85, HR 115, RR 15, T 38.2, SpO2 98% on RA. She is an obese woman with no acute distress. On palpation, she experiences epigastric tenderness and tenderness in the right upper quadrant without rebound. Bowel sounds are normal. Laboratory analysis is remarkable for elevated ESR and leukocytosis with a left shift. The ultrasound revealed several gallstones, biliary sludge and CBD stones. The smallest stone is 14mm."
+66,16,Female,hashimoto disease,"A 16-year-old girl came to the clinic complaining of weight gain and abnormal menstrual cycles. Her BMI was 24, but she has gained 5 kg in the past few weeks. She gets tired more frequently and does not have energy to go dancing with her friends. Her lab results were remarkable for high TSH levels (15 mU/L) and low free T4 levels (0.18 ng/dl). Her anti-TPO levels were extremely high (136 IU/ml). She was diagnosed with Hashimoto disease. She does not smoke and she is not sexually active."

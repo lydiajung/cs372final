@@ -13,7 +13,8 @@ Each iteration records what we tried, what we measured, what we changed next, an
 | 0 | Zero-shot, generated answer | Qwen2.5-0.5B-Instruct (laptop, MPS) | 30 | 0.333 | 0.167 | 0.62 | `data/results/zero_shot_Qwen2.5-0.5B-Instruct_2022_n10_s0.csv` |
 | 1 | Zero-shot, generated answer | Qwen2.5-1.5B-Instruct (GPU) | 30 | 0.367 | 0.265 | 0.12 | `data/results/zero_shot_Qwen2.5-1.5B-Instruct_2022_n10_s0.csv` |
 | 1b | Same as 1, larger sample | Qwen2.5-1.5B-Instruct (GPU) | 150 | 0.340 | 0.209 | 0.11 | `data/results/zero_shot_Qwen2.5-1.5B-Instruct_2022_n50_s0.csv` |
-| 2 | Zero-shot label scoring + calibration | *pending* | | | | | |
+| 2a | Zero-shot label scoring, no calibration | Qwen2.5-1.5B-Instruct (GPU) | 150 | 0.340 | 0.209 | 0.16 | `data/results/label_scoring_Qwen2.5-1.5B-Instruct_2022_n50_s0.csv` (`pred_raw`) |
+| **2b** | **Zero-shot label scoring + calibration** | Qwen2.5-1.5B-Instruct (GPU) | 150 | **0.420** | **0.423** | 0.16 | same file (`pred_calibrated`) |
 
 ## Iteration 0: zero-shot, 0.5B model
 - **Tried:** the trial-level zero-shot prompt (`src/eligibility/zero_shot.py`) with Qwen2.5-0.5B-Instruct and greedy decoding.
@@ -37,4 +38,27 @@ Each iteration records what we tried, what we measured, what we changed next, an
 - **Next:** iteration 2. Read the model's probability for each label instead of its generated word, and correct its constant label preference using 2021 development data. This is calibration, following Zhao et al., *Calibrate Before Use*, ICML 2021.
 
 ## Iteration 2: label scoring + calibration
-*Pending results.*
+- **Changed:**
+  - **Scoring:** instead of parsing generated text, read the model's probability for each of the three labels (`LocalLLM.score_options`).
+  - **Calibration:** divide out the model's average label preference, estimated on 150 balanced TREC **2021** pairs (`src/eligibility/calibration.py`). Same prompt, model and 150 test pairs as iteration 1b.
+- **Measured the bias directly.** On 2021, the model's average label probabilities were `excluded` 0.743, `not_relevant` 0.161 and `eligible` 0.096. That's the "excluded" default seen in iterations 1 and 1b, now as a number.
+- **Sanity check:** without calibration (2a), scoring gives exactly the same predictions as generation in 1b (same confusion matrix). So scoring reads the same model decision; the gain below comes from calibration alone.
+- **Result (2b):** macro-F1 rose from 0.209 to **0.423** (2.5× the baseline), and accuracy from 0.340 to **0.420**. All three labels are now predicted, with balanced per-class F1: not_relevant 0.42, excluded 0.41, eligible 0.44.
+
+  ```
+                     pred_not_relevant  pred_excluded  pred_eligible
+  true_not_relevant                 20             29              1
+  true_excluded                     15             26              9
+  true_eligible                     10             23             17
+  ```
+- **Remaining errors:**
+  - **Excluded versus eligible is still hard:** 23 eligible patients were predicted `excluded`. Telling these apart needs criterion-by-criterion reasoning, which one trial-level question doesn't force.
+  - **Not relevant versus excluded:** 29 not-relevant pairs were predicted `excluded`, so the model still struggles to recognise a trial about a different condition.
+  - The model almost never confuses `not_relevant` with `eligible` (1 case), so the coarse signal it does have is sensible.
+- **Caveats:**
+  - **Sample size:** 150 test pairs. An accuracy of 0.42 against a chance level of 0.333 is about 2 standard errors above chance.
+  - **Class balance:** the prior is estimated on a *balanced* 2021 sample. Real candidate lists are mostly `not_relevant`, so in the app the calibration would need refitting on realistic proportions.
+- **Next:**
+  - few-shot and chain-of-thought prompts (in-context learning);
+  - criterion-level judging, which targets the excluded-versus-eligible confusion;
+  - LoRA fine-tuning on 2021.

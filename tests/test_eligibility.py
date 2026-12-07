@@ -83,3 +83,41 @@ def test_calibration_with_uniform_prior_changes_nothing():
     probs = {"eligible": 0.2, "excluded": 0.5, "not_relevant": 0.3}
     uniform = {k: 1 / 3 for k in probs}
     assert all(abs(calibrate(probs, uniform)[k] - probs[k]) < 1e-9 for k in probs)
+
+
+# --- patient extraction (step 4) ---
+
+from src.eligibility.extraction import (build_messages as build_extraction_messages, count_condition_matches,
+                                        normalize, parse_json, score_extractions)
+
+
+def test_parse_json_handles_fences_and_extra_text():
+    assert parse_json('```json\n{"age": 45, "sex": "male"}\n```') == {"age": 45, "sex": "male"}
+    assert parse_json('Here you go: {"age": 3} Hope it helps') == {"age": 3}
+    assert parse_json("no json here") is None
+    assert parse_json('{"age": 45,') is None
+
+
+def test_normalize_cleans_messy_values():
+    out = normalize({"age": "45 years", "gender": "Man", "conditions": "Hypertension; type 2 diabetes"})
+    assert out == {"age": 45, "sex": "male", "conditions": ["hypertension", "type 2 diabetes"]}
+    assert normalize(None) == {"age": None, "sex": "unknown", "conditions": []}
+
+
+def test_condition_matching_is_lenient_but_one_to_one():
+    assert count_condition_matches(["anaplastic astrocytoma"], ["astrocytoma"]) == 1
+    assert count_condition_matches(["hypertension"], ["hypertension", "hypertension crisis"]) == 1
+    assert count_condition_matches(["flu"], ["influenza"]) == 0
+
+
+def test_score_extractions():
+    gold = [{"age": 45, "sex": "male", "conditions": ["hypertension", "asthma"]}]
+    pred = [{"age": 45, "sex": "female", "conditions": ["hypertension", "fever"]}]
+    m = score_extractions(pred, gold)
+    assert m["age_accuracy"] == 1.0 and m["sex_accuracy"] == 0.0
+    assert m["conditions_precision"] == 0.5 and m["conditions_recall"] == 0.5
+
+
+def test_three_extraction_designs_exist_and_differ():
+    designs = [build_extraction_messages("note", d)[1]["content"] for d in ("minimal", "schema", "schema_example")]
+    assert len(set(designs)) == 3 and "Example note" in designs[2]
