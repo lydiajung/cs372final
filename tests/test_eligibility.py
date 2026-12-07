@@ -177,3 +177,21 @@ def test_cot_scorer_scores_the_label_after_its_reasoning():
     roles = [m["role"] for m in llm.scored_messages]
     assert roles == ["system", "user", "assistant", "user"]          # reasoning is in the conversation
     assert "Think step by step" in llm.scored_messages[1]["content"]
+
+
+# --- LoRA fine-tuning data (tokenizer only, no model) ---
+
+def test_encode_example_masks_the_prompt_and_trains_only_on_the_label():
+    from transformers import AutoTokenizer
+    from src.eligibility.lora import IGNORE_INDEX, encode_example, make_collate_fn
+    tok = AutoTokenizer.from_pretrained("Qwen/Qwen2.5-0.5B-Instruct")
+    ex = encode_example(tok, "A 45-year-old man with asthma.", _TRIAL, "excluded", max_length=2048)
+    trained = [t for t, lab in zip(ex["input_ids"], ex["labels"]) if lab != IGNORE_INDEX]
+    assert tok.decode(trained) == "excluded"                      # loss only on the answer
+    assert ex["input_ids"][:len(ex["prompt_ids"])] == ex["prompt_ids"]
+    assert encode_example(tok, "x" * 20000, _TRIAL, "eligible", max_length=512) is None   # too long -> skipped
+
+    short = encode_example(tok, "Short.", _TRIAL, "eligible", max_length=2048)
+    batch = make_collate_fn(tok.eos_token_id)([ex, short])
+    assert batch["input_ids"].shape == batch["labels"].shape == batch["attention_mask"].shape
+    assert batch["attention_mask"][1].sum().item() == len(short["input_ids"])   # padding is masked

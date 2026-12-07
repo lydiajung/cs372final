@@ -14,7 +14,7 @@
 - `data/extraction_gold.csv`: age, sex and conditions for 15 TREC CT 2021 patient notes, **labeled by hand by the eligibility owner** (not AI-generated). Used to score the extraction prompts.
 
 ## Libraries
-`ir_datasets`, `pandas`, `torch`, `transformers`, `accelerate`, `scikit-learn`, `requests`, `pytest`.
+`ir_datasets`, `pandas`, `torch`, `transformers`, `accelerate`, `scikit-learn`, `requests`, `pytest`, `peft` (LoRA), `matplotlib`.
 
 ## AI development tools
 
@@ -30,6 +30,8 @@ Tool: **Claude Code (Claude Opus 5.5)**, used as a pair programmer.
 | `src/eligibility/run_zero_shot.py` | Command-line experiment runner | — |
 | `src/eligibility/calibration.py` | Label-prior fitting and calibration | — |
 | `src/eligibility/run_label_scoring.py` | Runner for label scoring with and without calibration, for zero-shot, few-shot and chain-of-thought prompts | — |
+| `src/eligibility/lora.py` | LoRA SFT: example encoding with prompt-masked loss, padding collate, LoRA model setup, hand-written training loop (gradient accumulation, clipping, warm-up + cosine schedule, early stopping), validation metrics, training-curve plot | — |
+| `src/eligibility/run_lora.py` | Patient-level 2021 train/validation split, training run, evaluation on the 2022 test pairs | — |
 | `src/eligibility/few_shot.py` | Few-shot example selection from TREC 2021, few-shot prompt, chain-of-thought prompt and two-step CoT scorer | — |
 | `src/eligibility/extraction.py` | Three extraction prompt designs, JSON parsing/normalization, condition matching and scoring | — |
 | `src/eligibility/run_extraction.py` | Labeling-sheet generator and prompt-design comparison runner | — |

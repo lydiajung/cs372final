@@ -8,3 +8,5 @@ accelerate
 scikit-learn
 requests
 pytest
+peft
+matplotlib

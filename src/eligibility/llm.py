@@ -35,7 +35,11 @@ def pick_device() -> str:
 class LocalLLM:
     """Load a Hugging Face chat model once and generate replies from messages."""
 
-    def __init__(self, model_name: str = DEFAULT_MODEL, device: str | None = None):
+    def __init__(self, model_name: str = DEFAULT_MODEL, device: str | None = None,
+                 adapter_path: str | None = None):
+        """adapter_path: optional folder with LoRA weights trained by lora.py.
+        The adapter is merged into the base weights (W + B·A) so inference runs
+        exactly like a normal model, with no extra cost."""
         self.model_name = model_name
         self.device = device or pick_device()
         # Half precision halves memory on GPU/MPS; CPU needs float32.
@@ -43,6 +47,9 @@ class LocalLLM:
 
         self.tokenizer = AutoTokenizer.from_pretrained(model_name)
         self.model = AutoModelForCausalLM.from_pretrained(model_name, torch_dtype=dtype)
+        if adapter_path:
+            from peft import PeftModel
+            self.model = PeftModel.from_pretrained(self.model, adapter_path).merge_and_unload()
         self.model.to(self.device)
         self.model.eval()
 
