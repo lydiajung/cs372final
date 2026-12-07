@@ -74,3 +74,35 @@ class LocalLLM:
         # Only decode the newly generated tokens, not the prompt we fed in.
         new_tokens = output_ids[0, inputs["input_ids"].shape[1]:]
         return self.tokenizer.decode(new_tokens, skip_special_tokens=True).strip()
+
+    @torch.no_grad()
+    def score_options(self, messages: list[dict], options: list[str]) -> dict[str, float]:
+        """Return the log-probability the model assigns to each option as its reply.
+
+        Instead of letting the model write freely, we ask: "if your answer were
+        exactly this string, how likely would it be?" For an option made of
+        tokens t1..tn this is
+            log P(t1 | prompt) + log P(t2 | prompt, t1) + ... + log P(tn | prompt, t1..tn-1)
+        computed from a single forward pass over prompt + option.
+        """
+        prompt_ids = self.tokenizer(self.build_prompt(messages), return_tensors="pt")["input_ids"]
+        scores = {}
+        for option in options:
+            option_ids = self.tokenizer(option, add_special_tokens=False, return_tensors="pt")["input_ids"]
+            input_ids = torch.cat([prompt_ids, option_ids], dim=1).to(self.device)
+
+            # The output at position i predicts token i+1, so the option's tokens
+            # are predicted by the positions just before each of them.
+            start = prompt_ids.shape[1]
+            targets = input_ids[0, start:]
+
+            # Memory note: the full model output would be a [sequence_length x
+            # vocab_size] table (~1000 x 152k numbers, over 1 GB in float32).
+            # We only need the few positions that predict the option's tokens,
+            # so we run the transformer body, then apply the final vocabulary
+            # layer (lm_head) to just those positions.
+            hidden = self.model.base_model(input_ids).last_hidden_state[0, start - 1:-1]
+            logits = self.model.get_output_embeddings()(hidden).float()   # [n_option_tokens, vocab_size]
+            log_probs = torch.log_softmax(logits, dim=-1)
+            scores[option] = log_probs.gather(1, targets.unsqueeze(1)).sum().item()
+        return scores

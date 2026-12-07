@@ -56,3 +56,30 @@ def test_metrics_and_majority_baseline():
     assert perfect["accuracy"] == 1.0 and perfect["macro_f1"] == 1.0
     baseline = majority_baseline(y_true, ["not_relevant", "not_relevant", "eligible"])
     assert baseline == ["not_relevant"] * 4
+
+
+# --- calibration (iteration 2) ---
+
+from src.eligibility.calibration import argmax_label, calibrate, fit_prior
+
+
+def test_fit_prior_is_the_average():
+    rows = [{"a": 0.8, "b": 0.2}, {"a": 0.6, "b": 0.4}]
+    prior = fit_prior(rows)
+    assert abs(prior["a"] - 0.7) < 1e-9 and abs(prior["b"] - 0.3) < 1e-9
+
+
+def test_calibration_removes_a_constant_bias():
+    # The model always prefers "excluded"; this pair leans to "eligible" more than usual.
+    prior = {"eligible": 0.1, "excluded": 0.8, "not_relevant": 0.1}
+    probs = {"eligible": 0.3, "excluded": 0.65, "not_relevant": 0.05}
+    assert argmax_label(probs) == "excluded"                     # raw: bias wins
+    calibrated = calibrate(probs, prior)
+    assert argmax_label(calibrated) == "eligible"                # calibrated: the signal wins
+    assert abs(sum(calibrated.values()) - 1) < 1e-9
+
+
+def test_calibration_with_uniform_prior_changes_nothing():
+    probs = {"eligible": 0.2, "excluded": 0.5, "not_relevant": 0.3}
+    uniform = {k: 1 / 3 for k in probs}
+    assert all(abs(calibrate(probs, uniform)[k] - probs[k]) < 1e-9 for k in probs)

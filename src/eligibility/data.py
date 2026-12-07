@@ -117,6 +117,20 @@ def sample_pairs(qrels: pd.DataFrame, n_per_label: int, seed: int = 0,
     return pd.concat(parts).sample(frac=1, random_state=seed).reset_index(drop=True)
 
 
+def load_eval_set(year: int, n_per_label: int, seed: int = 0, source: str = "api"):
+    """One call for everything an experiment needs.
+
+    Returns (topics, pairs, trials): patient texts, a balanced sample of labeled
+    pairs, and the trials those pairs refer to. Pairs whose trial could not be
+    loaded are dropped so every remaining pair is complete.
+    """
+    topics = load_topics(year)
+    pairs = sample_pairs(load_qrels(year), n_per_label, seed=seed)
+    trials = load_trials(pairs["nct_id"], source=source)
+    pairs = pairs[pairs["nct_id"].isin(trials)].reset_index(drop=True)
+    return topics, pairs, trials
+
+
 # ---------------------------------------------------------------------------
 # Trials
 # ---------------------------------------------------------------------------

@@ -5,7 +5,10 @@
 - **ClinicalTrials.gov**: trial records. The 2021 snapshot is used through `ir_datasets` for final results. During development, individual trials are fetched from the public ClinicalTrials.gov API v2 (https://clinicaltrials.gov/api/v2), which returns the current version of each record.
 
 ## Pretrained models
-- **Qwen2.5-0.5B-Instruct** (Qwen team, Alibaba; Apache 2.0) via Hugging Face `transformers`, used for zero-shot eligibility classification.
+- **Qwen2.5-0.5B-Instruct** and **Qwen2.5-1.5B-Instruct** (Qwen team, Alibaba; Apache 2.0) via Hugging Face `transformers`, used for zero-shot eligibility classification.
+
+## Methods from published work
+- **Contextual calibration**: Zhao, Wallace, Feng, Klein and Singh, *Calibrate Before Use: Improving Few-Shot Performance of Language Models*, ICML 2021. Our `src/eligibility/calibration.py` follows its idea of dividing out a model's label prior, but estimates the prior from real 2021 development pairs instead of a content-free input.
 
 ## Libraries
 `ir_datasets`, `pandas`, `torch`, `transformers`, `accelerate`, `scikit-learn`, `requests`, `pytest`.
@@ -18,11 +21,14 @@ Tool: **Claude Code (Claude Opus 5.5)**, used as a pair programmer.
 | File | What was AI-generated | What we reviewed / changed |
 |---|---|---|
 | `src/eligibility/data.py` | Topic/qrels loaders, balanced pair sampling, trial loading from `ir_datasets` or the ClinicalTrials.gov API with a local cache | Verified label counts against the official qrels; found that `ir_datasets` lacks 2022 qrels, so we added the NIST download |
-| `src/eligibility/llm.py` | `LocalLLM` wrapper (chat template, greedy decoding, device selection) | Picked a 0.5B model to fit laptop disk/RAM; checked determinism |
-| `src/eligibility/zero_shot.py` | Zero-shot prompt with TREC label definitions, label parser | Added handling of negations ("not eligible" → excluded) and tests |
+| `src/eligibility/llm.py` | `LocalLLM` wrapper (chat template, greedy decoding, device selection); `score_options` for label log-probabilities | Picked a 0.5B model to fit laptop disk/RAM; checked determinism |
+| `src/eligibility/zero_shot.py` | Zero-shot prompt with TREC label definitions, label parser, `ZeroShotScorer` | Added handling of negations ("not eligible" → excluded) and tests |
 | `src/eligibility/evaluate.py` | Accuracy, macro-F1, confusion matrix, majority baseline | — |
 | `src/eligibility/run_zero_shot.py` | Command-line experiment runner | — |
-| `tests/test_eligibility.py` | Unit tests for parser, prompt, sampling, metrics | — |
+| `src/eligibility/calibration.py` | Label-prior fitting and calibration | — |
+| `src/eligibility/run_label_scoring.py` | Runner for label scoring with and without calibration | — |
+| `tests/test_eligibility.py` | Unit tests for parser, prompt, sampling, metrics, calibration | — |
+| `docs/eligibility_iterations.md` | First draft of the improvement log from our experiment results | — |
 
 Every AI-generated file carries an attribution comment at the top. *(To be expanded as the project progresses: what we had to debug, fix or rework.)*
 

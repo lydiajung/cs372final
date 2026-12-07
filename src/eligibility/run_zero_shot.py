@@ -18,7 +18,7 @@ import time
 
 import pandas as pd
 
-from .data import DATA_DIR, load_qrels, load_topics, load_trials, sample_pairs
+from .data import DATA_DIR, load_eval_set, load_qrels
 from .evaluate import compute_metrics, format_metrics, majority_baseline
 from .llm import DEFAULT_MODEL, LocalLLM
 from .zero_shot import ZeroShotClassifier
@@ -34,10 +34,7 @@ def main():
     args = parser.parse_args()
 
     # 1. Data: patients, labels, a fixed balanced sample, and the trials it needs.
-    topics = load_topics(args.year)
-    pairs = sample_pairs(load_qrels(args.year), args.n_per_label, seed=args.seed)
-    trials = load_trials(pairs["nct_id"], source=args.source)
-    pairs = pairs[pairs["nct_id"].isin(trials)].reset_index(drop=True)
+    topics, pairs, trials = load_eval_set(args.year, args.n_per_label, args.seed, args.source)
     print(f"Evaluating {len(pairs)} pairs from TREC CT {args.year}")
 
     # 2. Model + classifier.

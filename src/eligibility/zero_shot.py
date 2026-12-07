@@ -13,6 +13,7 @@ chain-of-thought and LoRA fine-tuning later on.
 
 from __future__ import annotations
 
+import math
 import re
 
 from .data import LABEL_IDS
@@ -97,3 +98,29 @@ class ZeroShotClassifier:
         parsed = label is not None
         label = label or self.FALLBACK_LABEL
         return {"label": label, "label_id": LABEL_IDS[label], "raw": reply, "parsed": parsed}
+
+
+# The three answers the scorer compares, written exactly as the prompt asks for them.
+LABEL_OPTIONS = ["eligible", "excluded", "not_relevant"]
+
+
+class ZeroShotScorer:
+    """Same zero-shot prompt, but instead of generating text we read the model's
+    probability for each of the three labels.
+
+    Advantages over generation: the answer is always a valid label (nothing to
+    parse), and we get confidence scores we can calibrate (see calibration.py).
+    """
+
+    def __init__(self, llm):
+        self.llm = llm
+
+    def predict_proba(self, patient: str, trial: dict) -> dict[str, float]:
+        """Return {label: probability}, normalized so the three sum to 1."""
+        log_probs = self.llm.score_options(build_messages(patient, trial), LABEL_OPTIONS)
+        # Softmax over the three log-probabilities (subtract the max for numerical stability).
+        top = max(log_probs.values())
+        weights = {label: math.exp(lp - top) for label, lp in log_probs.items()}
+        total = sum(weights.values())
+        return {label: w / total for label, w in weights.items()}
+
