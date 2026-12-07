@@ -5,6 +5,7 @@ Each iteration records what we tried, what we measured, what we changed next, an
 **Task:** given a patient description and one clinical trial, predict the TREC CT label: `eligible`, `excluded` or `not_relevant`.
 **Test set:** a balanced sample of TREC CT 2022 judged pairs (seed 0). It's the same pairs for every iteration, so differences come from the method, not the data.
 **Metrics:** accuracy, macro-F1 and per-class F1 (see `src/eligibility/evaluate.py`).
+**Best model so far:** iteration 4 (LoRA fine-tuned).
 **Baseline:** always predict the most common 2021 label (`not_relevant`), which gives accuracy 0.333 and macro-F1 0.167 on any balanced sample.
 
 | Iteration | Method | Model | Test pairs | Accuracy | Macro-F1 | Seconds/pair | Results file |
@@ -19,6 +20,7 @@ Each iteration records what we tried, what we measured, what we changed next, an
 | **3b** | **Few-shot + calibration** | Qwen2.5-1.5B-Instruct (GPU) | 150 | **0.467** | **0.471** | 0.46 | same file (`pred_calibrated`) |
 | 3c | Chain-of-thought, raw | Qwen2.5-1.5B-Instruct (GPU) | 150 | 0.347 | 0.335 | 3.65 | `data/results/label_scoring_cot_Qwen2.5-1.5B-Instruct_2022_n50_s0.csv` |
 | 3d | Chain-of-thought + calibration | Qwen2.5-1.5B-Instruct (GPU) | 150 | 0.327 | 0.322 | 3.65 | same file (`pred_calibrated`) |
+| **4** | **LoRA SFT on 2021 (zero-shot prompt), raw** | Qwen2.5-1.5B-Instruct + LoRA r=16 (GPU) | 150 | **0.520** | **0.484** | 0.16 | `data/results/label_scoring_lora_lora_Qwen2.5-1.5B-Instruct_r16_lr0.0002_2022_n50_s0.csv` |
 
 ## Iteration 0: zero-shot, 0.5B model
 - **Tried:** the trial-level zero-shot prompt (`src/eligibility/zero_shot.py`) with Qwen2.5-0.5B-Instruct and greedy decoding.
@@ -84,3 +86,46 @@ Each iteration records what we tried, what we measured, what we changed next, an
   - Use **few-shot + calibration** as the best prompting method.
   - Don't use CoT reasoning for classification. It can still serve as a *displayed explanation* in the app if clearly labelled as model-generated.
 - **Next:** iteration 4, LoRA fine-tuning on 2021 pairs (training instead of prompting).
+
+## Iteration 4: LoRA supervised fine-tuning
+- **Changed:** instead of prompting a frozen model, we trained it on the task (`src/eligibility/lora.py`, `run_lora.py`).
+  - **Training data:** 1,198 instruction examples from TREC **2021**, 400 per label from 60 patients. Each is the zero-shot prompt as the user turn and the correct label as the assistant reply. The loss covers only the label tokens.
+  - **Validation:** 90 pairs from 15 *held-out* 2021 patients, so no patient is in both training and validation.
+  - **LoRA settings:** r = 16 and alpha = 32 on the attention projections (q, k, v, o). That is 4.36M trainable parameters, **0.28%** of 1.55B.
+  - **Training settings:**
+    - AdamW (weight decay 0.01) with lr 2e-4, 5% linear warm-up then cosine decay;
+    - effective batch 16 (2 × 8 gradient accumulation) and gradient clipping at 1.0;
+    - LoRA dropout 0.05;
+    - bf16 mixed precision on the GPU, with the frozen base in 16-bit and the LoRA weights in float32.
+  - **Early stopping:** we keep the checkpoint with the lowest validation loss.
+- **Training ran 75 of the planned 150 steps (34.5 min).** The GPU session's time limit was reached, so we stopped training ourselves and evaluated the saved checkpoint with `--eval-only`.
+- **Training curves** (`docs/figures/lora_training_curves.png`, data in `models/.../training_history.csv`):
+
+  | Step | Train loss | Val loss | Val accuracy |
+  |---|---|---|---|
+  | 15 | 0.882 | 0.633 | 0.467 |
+  | 30 | 0.624 | 0.511 | 0.511 |
+  | **45** | 0.532 | **0.461** | 0.556 |
+  | 60 | 0.482 | 0.500 | 0.544 |
+  | 75 | 0.443 | 0.482 | 0.644 |
+
+  - **The checkpoint kept is from step 45:** validation loss was lowest there and rose afterwards while training loss kept falling. That's an early sign of overfitting, and the early-stopping rule did its job.
+  - **Validation accuracy still rose to 0.644 at step 75.** The model got more answers right but became over-confident on some wrong ones, which is why loss rose. With only 90 validation pairs, both signals are noisy.
+- **Result on the same 150 test pairs from 2022:** accuracy **0.520**, macro-F1 **0.484**, the best of all iterations. It runs at 0.16 s per pair, 3× faster than few-shot, because it uses the short zero-shot prompt.
+
+  ```
+                     pred_not_relevant  pred_excluded  pred_eligible
+  true_not_relevant                 47              3              0
+  true_excluded                     29             12              9
+  true_eligible                     14             17             19
+  ```
+- **Fine-tuning removed the label bias by itself.** The fine-tuned model's average label probabilities on validation are 0.31 / 0.30 / 0.39 (eligible / excluded / not_relevant), against 0.74 on `excluded` before training. Calibration therefore no longer helps: macro-F1 is 0.484 both raw and calibrated.
+- **The error pattern flipped:**
+  - `not_relevant` is now recognised almost perfectly (47/50; few-shot: 21/50);
+  - `excluded` became the weak class (12/50), with 29 excluded pairs predicted `not_relevant`.
+
+  The model learned "this patient doesn't fit this trial" but not *why*: whether the trial is about a different condition (not relevant) or the patient fails a specific criterion (excluded). Telling these apart requires checking individual criteria.
+- **Caveats:**
+  - **The gain over few-shot is modest:** macro-F1 0.484 vs 0.471, accuracy 0.520 vs 0.467 (8 more correct of 150).
+  - **The model is probably under-trained:** it stopped at half the planned steps, and the learning rate was still at 54% of its peak.
+- **Next:** a full 150-step run in a longer GPU session would probably improve it. Error analysis (`docs/error_analysis.md`) looks at the excluded-versus-not-relevant confusion in detail.

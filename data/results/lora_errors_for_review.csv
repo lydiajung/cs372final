@@ -1,0 +1,1685 @@
+confusion,confidence,topic_id,nct_id,trial_title,trial_conditions,patient,criteria
+eligible -> excluded,0.6337386860630366,4,NCT03164070,Study of the Laboratory-based Evaluation of the Degrees of Activity of Osteoarthritis,Osteoarthritis,"A 66-year-old woman comes to the office due to joint pain in the hands and periodic morning stiffness that lasts less than 15 minutes.  The pain is moderately severe and worsens with daily activity. The patient used Tylenol with minimal relief.  Past medical history is notable for hypertension and hypercholesteremia.  Physical examination shows firm nodules over the distal interphalangeal joints, bilaterally. The patient has pain in her knees as well. The knees are stiff in the morning for less than 30 minutes and become worse with climbing stairs. She has some sensation of bone friction during activity. X-ray shows narrowing of the joint space, subchondral bone sclerosis and osteophyte formation along the joints.","Inclusion Criteria:
+
+* medium and large joint active osteoarthritis
+
+Exclusion Criteria:
+
+* refuse of patient to participate in the trial;
+* acute infectious diseases;
+* pregnancy/lactation;
+* intercurrent severe chronic diseases;
+* HIV, Hepatites B/C;
+* active tuberculosis;
+* alcohol use disorder/drug addiction;
+* malignant neoplasms/leukemia."
+eligible -> excluded,0.5640065876715291,47,NCT02249065,Mirvaso in Use Study,Rosacea,"A 41-year-old woman comes to the dermatology clinic complaining of facial redness, especially on her forehead and cheeks. She noticed that the redness gets worse in the summer and after sun exposure. She is otherwise healthy. On physical examination, she has multiple papules and pustules present on her forehead, cheeks, and nose on a background of erythema and telangiectasias. There are no other lesions or nodules. The patient is married and has 2 children who are 5 and 9 years old. She has IUD and doesn't wish to have more kids. She does not smoke or drink alcohol. Her vital signs are normal, and BMI is 21.","Inclusion Criteria:
+
+1. Subjects must be 18 years of age or older at time of study consent.
+2. Subjects with a board certified dermatologist (BCD) clinical diagnosis of facial erythema of rosacea and eligible for treatment with Mirvaso® (brimonidine) topical gel, 0.33% per package insert.
+3. Subjects with a clinician's erythema assessment (CEA) score of \~3 at Screening Visit 1.
+4. Subjects with less than 3 facial inflammatory lesions of rosacea at Screening/Visit 1.
+5. Subjects must be willing and able to give written informed consent including photography consent. Consent and photo consent will be obtained prior to any study related procedures
+6. Females of childbearing potential with a negative urine pregnancy test (UPT) at Visit 1 (prior to test article application) or females of non-childbearing potential (deemed as post-menopausal \[absence of menstrual bleeding for at least 1 year prior to enrollment\], hysterectomy or bilateral oophorectomy).
+
+Exclusion Criteria:
+
+1. Subjects with particular forms of rosacea (rosacea conglobata, rosacea fulminans, isolated rhinophyma, isolated pustulosis of the chin) or other concomitant facial dermatoses that are similar to rosacea such as peri-oral dermatitis, demodicidosis, facial keratosis pilaris, seborrheic dermatitis, acute lupus erythematosus, or actinic telangiectasia.
+2. Subjects with current diagnosis of Raynaud's syndrome, thromboangiitis obliterans, orthostatic hypotension, severe cardiovascular disease, cerebral or coronary insufficiency, renal or hepatic impairment, scleroderma, Sjogren's syndrome or depression.
+3. Subjects with previous refractive eye surgery such as photorefractive keratectomy, laser-assisted sub-epithelial keratectomy, or laser-assisted in situ keratomileusis.
+4. Current treatment with monoamine oxidase inhibitors.
+5. Current treatment with barbiturates, opiates, sedatives, systemic anesthetics, or alpha- agonists.
+6. Less than 3 months (90 days) stable dose treatment with tricyclic antidepressants, cardiac glycosides, beta blockers or other antihypertensive agents.
+7. Subjects with any uncontrolled chronic or serious disease or medical condition that would normally prevent participation in a clinical study, or, in the judgment of the investigator, would put the subjects at undue risk, or might confound the study assessments (e.g., other dermatological diseases), or might interfere with the subjects' participation in the study, (e.g., planned hospitalization during the study).
+8. Subjects who have received, applied, or taken treatments with drugs, cosmetics or devices known to cause facial erythema and who are deemed ineligible by the investigator.
+9. Subjects with known allergies or sensitivities to any component of the study drug, including the active ingredient brimonidine tartrate label (refer to the package insert for Mirvaso® (brimonidine) topical gel, 0.33%).
+10. Subjects with prior treatment with brimonidine gel, oxymetazoline or other (topical and/or systemic) alpha adrenergic agonists.
+11. Subjects who are pregnant or breast-feeding or planning to become pregnant during the course of the study.
+12. Subjects exposed to excessive ultraviolet (UV) radiation within I week prior to baseline and/or subject was unwilling to refrain from excessive exposure to UV radiation during the course of the study.
+13. Subjects with the presence of a beard or excessive facial hair that would interfere with the study treatments or study assessments as deemed by the investigator, and refusal to remove beard or facial hair for duration of the study.
+14. Subjects with non-stable dose of current (last 60 days) use of prescription rosacea medications.
+15. Subjects with uncontrolled rosacea associated with inflammatory pustules and papules.
+16. Study site staff, relatives of staff members, or other individuals who would have access to the clinical study protocol.
+17. Subjects with participation in any investigational study within 30 days of entry into this study or concomitantly with this study"
+eligible -> excluded,0.5455916439366442,46,NCT04565392,Remotely-conducted Trial of Famotidine vs Placebo for Patients at Home With Coronavirus (COVID) of 2019 (COVID-19),Covid19,The patient is a 38-year-old man with cough and body ache that started 3 days ago.  He had fever and chills at the beginning and has low grade fever at the time of visit. He feels tired and sleepy. His body ache and myalgia get better after using Tylenol. The PCR test for Covid is positive. His vital signs are within normal limits with a body temperature of 37.9 C. There is no lymphadenopathy or white exudates in the pharynx.,"Inclusion Criteria:
+
+1. \- Probable COVID-19 based on presence of at least 5 of the following symptoms of acute onset within the prior 4 days: fever, cough, sore throat, fatigue, episodic chest pain or shortness of breath with exercise, muscle or body aches, headache, loss of smell or taste, stuffy or runny nose, chills or shivering, feeling hot or feverish, nausea, diarrhea
+2. \- Subjects must signify that they have contacted a doctor about their current symptoms.
+3. \- Subject gives informed consent for study and is willing to take the treatments and complete the scheduled evaluations.
+4. \- Subject has acquired a study partner who has agreed to complete the follow-up forms for the subject if the subject unable or has been hospitalized.
+
+Exclusion Criteria:
+
+1. \- Constant rather than episodic trouble breathing, Persistent pain or pressure in the chest, New confusion, Inability to wake or stay awake, Bluish lips or face, or any other severe symptom \[symptoms CDC urges immediate medical care for\].
+2. \- Known sensitivity or intolerance to famotidine or another acid-blocking drug.
+3. \- Lack of access to the internet at home.
+4. \- Using tizanidine (Zanaflex® , a muscle relaxant), dasatinib (Sprycel®, a drug for leukemia), cefditoren (Pivoxil®, an antibiotic), or fosamprenavir or delavirdine (drugs for HIV) \[Drug exclusions are per US label for Pepcid\].
+5. \- Significant heart or kidney disease in the last 3 months according to subject's primary doctor
+6. \- Pregnant women
+7. \- Taking any investigational medications to treat COVID-19, famotidine, anti-viral drugs or corticosteroids and not stopping them within 48 hours before starting study treatment.
+
+NOTE: patients are allowed to take over-the-counter agents for temporary relief of symptoms such as antipyretics and analgesics (aspirin, ibuprofen etc), cough remedies, anti-diarrheals, etc."
+eligible -> excluded,0.5319339794204342,48,NCT03286153,Comparison of Ideal vs. Actual Weight Base Factor Dosing,Hemophilia A,A 20-year-old man comes to the emergency due to bleeding after a tooth extraction.  The bleeding has persisted for approximately 30 minutes despite constant direct pressure.  He is a known case of Hemophilia type A treated with FVIII. Blood pressure is 95/60 mm Hg and pulse is 105/min. His weight is 70 Kg. Family history is positive for Hemophilia type A in his maternal uncle. He also has a lipoma on his left arm which he plans to remove surgically. His FVIII activity is 40%.,"Inclusion Criteria:
+
+* Hemophilia A
+* Able and willing to comply with pharmacokinetic testing schedule
+* Either overweight or obese BMI using CDC definitions by age
+
+Exclusion Criteria:
+
+* Inhibitor of \> 0.6 BU twice in the past, or documented abnormal recovery of less than 66% (of expected) in the past
+* Known other bleeding disorder
+* Known other prolongation in aPTT (lupus anticoagulant, FXII deficiency)
+* Female"
+eligible -> excluded,0.5166815841119275,4,NCT04084236,The Effects of Transcutaneous Electrical Nerve Stimulation on People With Knee Osteoarthritis (OA) and or Chronic Pain,Knee Pain,"A 66-year-old woman comes to the office due to joint pain in the hands and periodic morning stiffness that lasts less than 15 minutes.  The pain is moderately severe and worsens with daily activity. The patient used Tylenol with minimal relief.  Past medical history is notable for hypertension and hypercholesteremia.  Physical examination shows firm nodules over the distal interphalangeal joints, bilaterally. The patient has pain in her knees as well. The knees are stiff in the morning for less than 30 minutes and become worse with climbing stairs. She has some sensation of bone friction during activity. X-ray shows narrowing of the joint space, subchondral bone sclerosis and osteophyte formation along the joints.","Inclusion Criteria:
+
+* Male or Female between the ages of 45 years or older
+* Ultrasonography scale of 0-3 for grading of primary Knee OA of the knee(s)
+* Pain perceived as a minimum of 3/10 on a 0-10 pain scale with 24 hours of the each visit
+* No phobia of electrical stimulation
+* No pain or anti-inflammatory medication will be taken during study
+* OA and or Chronic knee pain, Injury/pain that began minimum of 6- weeks before the beginning of the study.
+
+Exclusion Criteria:
+
+* Pregnancy
+* Diabetes Mellitus
+* Neuropathy
+* Smoker
+* Uncontrolled HTN
+* Past surgery in the region to be treated by TENS or had received an intra-articular corticosteroid or hyaluronic acid injection within 6 months prior to enrollment
+* Arthritis (RA) in the area to be treated by TENS
+* Allergic to tape/electrodes
+* Dementia
+* History of knee joint replacement or tibial osteotomy
+* Undergoing physical therapy
+* Any major joint pain (e.g., back, hip, or ankle) that could limit functional ability
+* Contraindications to TENS (pacemakers, dermatological conditions, and abnormal sensation in the knees)
+* Severe medical or neurological conditions (e.g. Chronic obstructive pulmonary disease, cardiovascular disease, arteriosclerosis obliterans, cerebrovascular accident, lumber disc, herniation, and rheumatoid arthritis)
+* The subject does not utilize stairs in daily living
+* The subject is unable to walk without ambulatory assistive devices."
+eligible -> excluded,0.5099079131701169,46,NCT04581291,The Effect of Aerobic Exercise on Immune Biomarkers and Symptoms Severity and Progression in Patients With COVID-19: A Pilot Randomized Control Trial,Covid19,The patient is a 38-year-old man with cough and body ache that started 3 days ago.  He had fever and chills at the beginning and has low grade fever at the time of visit. He feels tired and sleepy. His body ache and myalgia get better after using Tylenol. The PCR test for Covid is positive. His vital signs are within normal limits with a body temperature of 37.9 C. There is no lymphadenopathy or white exudates in the pharynx.,"Inclusion Criteria:
+
+* the patient has a recent mild or moderate COVID-19 with no or low-grade fever 99.5- 100.94 °F (37.5-38.3 °C). Mild COVID-19 included that the patient has symptoms of acute upper respiratory tract infection (fever, cough, myalgia, runny nose, fatigue, sore throat, sneezing) or gastrointestinal symptoms (nausea, vomiting, abdominal pain, diarrhea). Moderate grade of COVID 19 included that the participant has pneumonia (cough, frequent fever) with no obvious hypoxemia, the presence of lesions on chest CT
+
+Exclusion Criteria:
+
+* that patient was not hospitalized and has moderate or high-grade fever \<100.94 °F (\<38.3 °C) or other chronic diseases such as heart problems, hypertension or diabetes. Women how were using contraceptives were excluded due to contraceptives decrease immune functions and might affect the subjectivity to autoimmune disorders with marked increases in risk for various autoimmune disorders"
+eligible -> excluded,0.5021125844989272,21,NCT04788745,Targeting Metabolic Flexibility in Amyotrophic Lateral Sclerosis (ALS),Amyotrophic Lateral Sclerosis; Motor Neuron Disease,"A 47-year-old man comes to the clinic for the follow up of his neuromuscular disease. He experienced gradual, progressive weakness of the left upper extremity over the last year.  Over the last few months, he has also noticed weakness in the right upper extremity.  BP is 120/75, PR is 80 and temperature is 37 C. Reflexes are brisk in the upper extremities, and the plantar responses are extensor.  Mild gait ataxia is present. The patient is under treatment of Riluzole 50 mg BID with the diagnosis of ALS.","Inclusion Criteria:
+
+* Age between 18 and 75 years
+* Signed informed consent prior to the initiation of any study-specific procedures
+* Familial or sporadic ALS/MND, defined as clinically possible, probable, or definite as per the El Escorial criteria
+* Relative TRICALS risk score between -6.0 to -2.0 (75% of patients with ALS/MND)
+* Metabolic index ≥110%, at the screening visit.
+* The use of riluzole will be permitted during the study. Individuals taking riluzole must be on a stable dose for at least 30 days prior to the baseline visit, or stopped taking riluzole at least 30 days prior to the baseline visit.
+* Ability to swallow tablets
+* Able to lie with torso elevated at a 35° angle for 30 minutes without respiratory support
+* Able to give informed consent (as judged by the investigator) and able to comply with all study visits and all study procedures
+* Females must not be able to become pregnant (e.g. post-menopausal, surgically sterile or using highly effective birth control methods) for the duration of the study. Highly effective methods of birth control are those with a failure rate of \< 1% per year when employed consistently and correctly, e.g. Combined (oestrogen and progestogen containing) hormonal contraception associated with inhibition of ovulation:
+
+  * oral
+  * intravaginal
+  * transdermal
+  * Progestogen-only hormonal contraception associated with inhibition of ovulation:
+  * oral
+  * injectable
+  * implantable
+  * intrauterine device (IUD)
+  * intrauterine hormone-releasing system ( IUS)
+  * vasectomised partner
+* Females of child-bearing potential must have a negative serum pregnancy test at screening and baseline and be non-lactating
+
+Exclusion Criteria:
+
+* Unable to provide informed consent
+* History of, or current diagnosis of diabetes or medical condition that impacts whole body energy expenditure (e.g. Hashimoto's, heart disease)
+* Parkinson's disease or parkinsonism, tremor, restless-leg syndrome
+* Safety Laboratory Criteria at screening related to significant kidney disease:
+
+  * Creatinine clearance \< 50 mL / min (Cockcroft-Gault) based on Cystatin C
+* Tracheostomy or non-invasive ventilation (NIV) use \> 22 hours per day
+* Inability to swallow tablets
+* Contraindication therapy:
+
+  * Allergy for one of the product's active pharmaceutical ingredients (APIs) or excipients.
+  * Antihypertensive treatment \[Trimetazidine may cause hypotension\]
+* Evidence of malignant disease
+* Significant neuromuscular disease other than ALS/MND
+* Ongoing disease that may cause neuropathy
+* Pregnancy or breastfeeding
+* Females actively seeking to become pregnant who are not using an adequate form of contraceptive as detailed in the Inclusion criteria.
+* Deprivation of freedom by administrative or court order"
+eligible -> excluded,0.4974774388931308,30,NCT03173989,"Strategies for Patients With Osteoarthritis, by Using Assistive Technology and Exercises.",Osteoarthritis Hand,"A 47-year-old woman comes to the office complaining of pain in the calf and knee when she bends down. The pain limits her activity. Her medical history is significant for osteoarthritis, for which she uses nonsteroidal anti-inflammatory drugs (NSAIDs) for the past two years. She is living with her husband and has 3 children. She doesn't smoke but drinks alcohol occasionally. Her vital signs are normal. On physical examination, there is a small effusion in the right knee. The effusion grew a little larger and she developed a tender swelling in the popliteal fossa and calf. Both the pain and swelling worsened as she bent and straightened her knee.","Inclusion Criteria:
+
+* Kellgreen and Lawrence (KL) classification for I to III or painful IV osteoarthritis (with the use of orthoses for analgesia, in this case).
+* Capacity to understand and agree to the consent form and questionnaires and evaluations.
+
+Exclusion Criteria:
+
+* Patients who had undergone previous non-medical therapeutic treatment for OA of the hands;
+* Who had undergone some surgical procedure in the region or were involved in another clinical trial;
+* Patients with rheumatoid arthritis or other rheumatologic disease, any neurological problems."
+eligible -> excluded,0.4882711821486228,23,NCT04391894,A Study to Assess the Safety and Efficacy of ECF843 vs Vehicle in Subjects With Dry Eye Disease,Dry Eye,A 40-year-old woman comes to the clinic complaining of gritty sensation in her eyes. She also has difficulty swallowing dry foods with no pain or heartburn.  The patient is a schoolteacher and must drink water frequently during lectures due to her mouth dryness.  She also reports occasional joint pain.  Medical history is not significant other than the confirmed Sjogren disease with no other rheumatologic disease.  She is sexually active with her husband and has 2 children both delivered by natural vaginal delivery. She has no history of any kind of surgery. Physical examination shows conjunctival erythema and cracking of the lips. The remainder of the examination and history is normal. Her lab result shows elevated ESR (50 mm/h),"Inclusion Criteria:
+
+* Written informed consent must be obtained before any assessment
+* Adult male or female subjects 18 years of age or older
+* At least 6 months history of dry eye disease in both eyes
+* Must use, or feel the need to use, artificial tears/gels/lubricants on a regular basis
+* Composite corneal fluorescein staining score \>= 4 (modified National Eye Institute (NEI) scale) in at least one eye
+* Schirmer score \>= 1 and =\< 10 mm after 5 minutes in at least one eye
+* Patients with Sjögren's Syndrome must have dry eye
+
+Exclusion Criteria:
+
+* Ocular infection in either eye within 30 days prior to Screening
+* Use of artificial tears, gels, lubricants within 4 hours of the Screening Visit
+* Use of contact lenses in either eye within 14 days of Screening
+* Uncontrolled ocular rosacea
+* Clinically significant conjunctivochalasis in either eye
+* Other Corneal conditions affecting the corneal structure
+* Severe ocular conditions such as herpes, graft versus host disease, Stephen's Johnson Syndrome, sarcoidosis
+* Currently active, or history of ocular allergies during the time of year the patient will be participating in the study
+* Patients with current punctal plugs or punctal cauterization or occlusion
+* Chronic medications (both over the counter and prescription) that have not been stable for at least 30 days prior to Screening.
+* Use of Restasis®, Cequa®, or Xiidra® within 30 days prior to Screening
+* Use of ocular, nasal, inhaled, or systemic corticosteroids within 30 days of Screening
+* History of malignancy of any organ system within the past five years
+* Pregnant or nursing women"
+eligible -> excluded,0.4752000068456022,4,NCT01172249,Non-inferiority Study of the Glucosamine Sulfate + Chondroitin Sulfate Association Capsule in Comparison to the CONDROFLEX® Product in Osteoarthrosis of the Knee,"Osteoarthritis, Knee","A 66-year-old woman comes to the office due to joint pain in the hands and periodic morning stiffness that lasts less than 15 minutes.  The pain is moderately severe and worsens with daily activity. The patient used Tylenol with minimal relief.  Past medical history is notable for hypertension and hypercholesteremia.  Physical examination shows firm nodules over the distal interphalangeal joints, bilaterally. The patient has pain in her knees as well. The knees are stiff in the morning for less than 30 minutes and become worse with climbing stairs. She has some sensation of bone friction during activity. X-ray shows narrowing of the joint space, subchondral bone sclerosis and osteophyte formation along the joints.","Inclusion Criteria:
+
+* Individuals must have 55-80 years of age, of both sexes and all races.
+* Individuals diagnosed with osteoarthritis in the knee with grades 2 to 3 according to the scale of Kellgren / Lawrence \[K / L\], in conjunction with the measurement of Joint Space Width (JSW), which considers the joint space width, confirmed by radiological examination (s) of the knee (s) affected (s).
+
+Grade 1: doubtful narrowing of joint space and possible osteophyte edge Grade 2: defined osteophytes, moderate joint space narrowing Grade 3: moderate multiple osteophytes, definite reduction in joint space, some sclerosis and possible deformity of bone contour Grade 4: large osteophytes, marked joint space narrowing, severe sclerosis and definite deformity of bone contour
+
+* Individuals with the capacity to provide a written informed consent, understand and respond to the questionnaires during the study about their disabilities and also with a willingness to adhere to treatment and attend the scheduled appointments for the study.
+* Persons who have observed the period of wash-out of the drugs listed in question Prohibited Medication
+
+Exclusion Criteria:
+
+* Individuals with a history of hypersensitivity to glucosamine sulfate and chondroitin sulfate or any of the components of the formula
+* Individuals who have used any drug in research within the last 30 days
+* Individuals with uric acid greater than or equal to 6 mg/dL for women and 7 mg/dL for men or a previous diagnosis of gout and/or on hypouricemic medication
+* Individuals who are in physical therapy
+* Individuals with bilateral osteoarthritis, in whom the classification of one of the knees does not fit into grade 2 or 3, according to the scale Kellgren / Lawrence (K/L) together with the measure of Joint Space Width (JSW)
+* Individuals being treated with glucocorticoid infiltration, or who have injected hyaluronic acid in the joint
+* Individuals who underwent arthroplasty in any location to be evaluated
+* Individuals with thyroid dysfunctions that are not controlled (these can only be included in the presence of a normal TSH)
+* Subjects with decompensated type 2 diabetes mellitus (diagnosed by examination glycated hemoglobin, which should be below 7.5%)
+* Individuals with infection (known or suspected) in the joints that require therapy with systemic antibiotics
+* Individuals with significant diseases or clinically significant disorder which, according to the investigator, could interfere with the study or require treatment that might interfere with assessment of efficacy and / or safety
+* Individuals who have knowledge of being HIV positive or are immunocompromised
+* Patients who need to use some of the medications listed in item Forbidden Medication
+* Individuals with other neurological or orthopedic alteration that affects the lower limbs
+* Individuals with a BMI (Body Mass Index) greater than 27
+* Individuals should not initiate physical activity after the inclusion of the study. If they are already doing regular activities before entering the study, the patient may be included as long as he keeps the activities
+* Individuals with kidney disease."
+eligible -> excluded,0.4532339132848846,36,NCT04506853,Single-Sided Deafness and Asymmetric Hearing Loss,"Hearing Loss, Unilateral; Hearing Loss, Sensorineural","A 47-year-old woman comes to the clinic complaining of dizziness.  She also has occasional nausea and ringing in her right ear.  The patient also has difficulty hearing while holding her phone to the left ear, although hearing in her right ear is normal.  The dizziness improves spontaneously, and she feels fine between episodes.  Past medical history is notable for hypothyroidism and low vit D level, for which she is using Levothyroxine and Vit D pearl.  She does not use tobacco or drink alcohol. Physical examination shows sensorineural hearing loss in the left ear. She has only one-man sexual partner and menopaused 2 years ago.","Inclusion Criteria:
+
+* Five years of age or older at the time of implantation
+* Unilateral profound hearing loss, as defined by a pure-tone average (500, 1000, 2000, and 4000 Hz) of 90 dB or greater in the ear to be implanted
+* Sensorineural hearing loss in the ear to be implanted, as defined by an air-bone gap less than or equal to 10 dB at two or more frequencies out of 500, 1000, 2000, and 4000 Hz and a diagnosed pathology of the outer or middle ear
+* Normal hearing or mild to moderate hearing loss in the non-implanted ear, as defined by a pure-tone average (500, 1000, 2000, and 4000 Hz) of 55 dB or less
+* Word recognition in the ear to be implanted of 5% or less on CNC word score in quiet
+* Previous experience with an appropriately-fit Contralateral Routing of Signal (CROS) hearing aid, BI-Contralateral Routing of Signal (CROS) hearing aid, bone conduction, or traditional hearing aid, as deemed appropriate by investigator
+* Fluent in English
+
+Exclusion Criteria:
+
+* Duration of profound hearing loss of 10 years or more
+* Absence of cochlear development or non-functionality of cochlear nerve
+* Other retrocochlear hearing loss
+* Evidence of severe cochlear malformation (i.e., common cavity or ossification)
+* External or middle ear infection
+* Suspected developmental or cognitive concern
+* Other medical contraindication for surgery or anesthesia"
+eligible -> excluded,0.4317892190729436,36,NCT03325790,SPI-1005 for the Treatment of Patients With Meniere's Disease,Meniere's Disease,"A 47-year-old woman comes to the clinic complaining of dizziness.  She also has occasional nausea and ringing in her right ear.  The patient also has difficulty hearing while holding her phone to the left ear, although hearing in her right ear is normal.  The dizziness improves spontaneously, and she feels fine between episodes.  Past medical history is notable for hypothyroidism and low vit D level, for which she is using Levothyroxine and Vit D pearl.  She does not use tobacco or drink alcohol. Physical examination shows sensorineural hearing loss in the left ear. She has only one-man sexual partner and menopaused 2 years ago.","Inclusion Criteria:
+
+* Adult male and female patients, 18-75 years of age at the time of enrollment.
+* Diagnosis of probable or definitive Meniere's disease by American Academy of Otolaryngology-Head and Neck Surgery (AAO-HNS) 1995 criteria.
+* Two of three active symptoms including vertigo or disequilibrium, fluctuating hearing loss, or tinnitus within the 3 months prior to study enrollment.
+* Hearing loss of ≥ 30 decibels (dBHL) at either 250, 500 or 1000 Hz.
+* Voluntary consent to participate in the study.
+* Male subjects that are willing to use condoms throughout the study period and 90-days following study completion even if not fertile.
+* Females of childbearing potential should either be sexually inactive (abstinent) for 14 days prior to screening and throughout the study or be using one of the following acceptable birth control methods:
+
+  * Intrauterine Device in place for at least 3 months prior to study; or
+  * Barrier method (condom or diaphragm) with spermicide for at least 14 days prior to screening through study completion; or
+  * Stable hormonal contraceptive for at least 3 months prior to study and through study completion; or
+  * Surgical sterilization (vasectomy) of partner at least 6 months prior to study enrollment.
+* Females of non-childbearing potential should be surgically sterile (bilateral tubal ligation with surgery at least 6 months prior to study enrollment, hysterectomy, or bilateral oophorectomy at least 2 months prior to study) or be at least 1 year since last menses.
+
+Exclusion Criteria:
+
+* Current use of or within 60 days prior to study IV ototoxic medications such as chemotherapy including cisplatin, carboplatin, or oxaliplatin; aminoglycoside antibiotics including gentamicin, amikacin, tobramycin, kanamycin, or streptomycin; or loop diuretics including furosemide.
+* History of otosclerosis or vestibular schwannoma.
+* History of significant middle ear or inner ear surgery.
+* Current conductive hearing loss, otitis media, or mixed hearing loss.
+* Significant cardiovascular, pulmonary, hepatic, renal, hematologic, gastrointestinal, endocrine, immunologic, or psychiatric disease.
+* Current use or within 30 days prior to study enrollment systemic steroids or drugs known to be strong inhibitors or inducers of cytochrome P450 enzymes.
+* Hypersensitivity or idiosyncratic reaction to compounds related to ebselen or selenium.
+* Female patients who are pregnant or breastfeeding.
+* Participation in another interventional drug or device study within 30 days prior to study consent."
+eligible -> excluded,0.4257009876793662,4,NCT03271203,Subject Insights to Understand the Hand Osteoarthritis (HOA),Osteoarthritis,"A 66-year-old woman comes to the office due to joint pain in the hands and periodic morning stiffness that lasts less than 15 minutes.  The pain is moderately severe and worsens with daily activity. The patient used Tylenol with minimal relief.  Past medical history is notable for hypertension and hypercholesteremia.  Physical examination shows firm nodules over the distal interphalangeal joints, bilaterally. The patient has pain in her knees as well. The knees are stiff in the morning for less than 30 minutes and become worse with climbing stairs. She has some sensation of bone friction during activity. X-ray shows narrowing of the joint space, subchondral bone sclerosis and osteophyte formation along the joints.","Inclusion Criteria:
+
+Inclusion Criteria for Erosive Hand OA
+
+* Subject is a male or female between 40-80 years of age (inclusive) at the time of signing the informed consent form.
+* Subject meets the American College of Rheumatology (ACR) classification of osteoarthritis: Hand pain, aching, or stiffness and 3 or 4 of the following features: Hard tissue enlargement of 2 or more of 10 selected joints, Hard tissue enlargement of 2 or more distal interphalangeal (DIP) joints, Fewer than 3 swollen metatarsophalangeal (MCP) joints or Deformity of at least 1of 10 selected joints where The 10 selected joints are the second and third DIP, the second and third proximal interphalangeal (PIP), and the first carpometacarpal joints of both hands.
+* Subject has erosive disease on at least 1 PIP or 1DIP joint as demonstrated by imaging evidence \[can include X-ray, ultrasound or magnetic resonance imaging (MRI) evidence\].
+* Subject has active disease in at least one hand, with at least two soft tissue swollen and tender PIP and/or DIP joints in the affected hand by clinical examination within the past 3 months. If only one hand is affected by HOA and meets the inclusion criteria, the affected hand should be documented at screening and used for all assessments. In cases where both hands are affected by HOA and both meet the inclusion criteria, then the dominant hand should be documented at screening and used for all assessments.
+* Subject's self-reported average hand-pain intensity over the past 7 days must be at least '4' on a 0-10 Numerical Rating Scale (NRS).
+* Subject must have negative titer rheumatoid factor (RF) and anti- Cyclic Citrullinated Peptide (CCP) antibody.
+* Subject must have a personally signed and dated written informed consent form prior to admission to the study.
+* Subject must be verbally fluent and literate in English.
+* Subject must be able to attend and participate in two 45 minute telephone or video call (Skype or Facetime) interviews (either on the same day or separate days).
+
+Inclusion Criteria for Non-Erosive Hand OA
+
+* Subject is a male or female between 40-80 years of age (inclusive) at the time of signing the informed consent form
+* Subject meets the American College of Rheumatology (ACR) classification of osteoarthritis: Hand pain, aching, or stiffness and 3 or 4 of the following features: Hard tissue enlargement of 2 or more of 10 selected joints, Hard tissue enlargement of 2 or more distal interphalangeal (DIP) joints, Fewer than 3 swollen metacarpophalangeal (MCP) joints, Deformity of at least 1 of 10 selected joints where the 10 selected joints are the second and third distal interphalangeal (DIP), the second and third proximal interphalangeal, and the first carpometacarpal joints of both hands.
+* Subject has at least 1 finger joint (DIP or PIP) with K-L ≥ 2 \[by x-ray in last 12m\]. Participant's self-reported average hand-pain intensity over the past 7 days must be moderate to severe (≥4 on a 0-10 Numeric Rating Scale \[NRS\] or ≥40mm on a 0-100mm Visual Analog Scale \[VAS\]). If only one hand is affected by hand osteoarthritis (HOA) and meets the inclusion criteria, the affected hand should be documented at screening and used for all assessments. In cases where both hands are affected by HOA and both meet the inclusion criteria, then the dominant hand should be documented at screening and used for all assessments.
+* Subject is unwilling or unable to take non-opiate analgesics, or is inadequately controlled by non-opiate analgesics (non-opiate analgesics include Tramadol)
+* Subject must have negative titer rheumatoid factor (RF) and anti-CCP antibody
+* Subject must have a personally signed and dated written informed consent form prior to admission to the study
+* Subject must be verbally fluent and literate in English
+* Subject must be able to attend and participate in two 45 minute telephone or video call (Skype or Facetime) interviews (either on the same day or separate days)
+
+Inclusion criteria for subjects taking part in real-time data capture:
+
+* Subject owns/or has access to either a smartphone \[iPhone Operating System (iOS) or android\] or tablet which has video, audio/microphone and photographic capabilities and access to either the Apple app store or Google play store to download the app.
+* Subject is willing and able to take part in the real time data application task and respond to a series of questions/tasks fielded via the application over the course of seven days.\]
+* Subject would feel comfortable recording short videos of themselves and providing audio commentary in response to app questions/tasks.
+
+Exclusion Criteria:
+
+Exclusion Criteria for Erosive Hand OA
+
+* Subject has history of any clinically significant inflammatory disease other than inflammatory osteoarthritis, especially, but not limited to, rheumatoid arthritis or spondylarthropathies.
+* Subject has a diagnosis of rheumatoid arthritis, fibromyalgia, gout, calcium pyrophosphate deposition disease (CPPD), pseudogout, hemochromatosis or other inflammatory rheumatological or autoimmune disorders.
+* Subject has had a clinical suspicion of, or previous investigation for CPPD or pseudogout, or history of chondrocalcinosis.
+* Subject has any injury, medical or surgical procedure to the affected joint(s) that may interfere with evaluation of the target hand osteoarthritis joint(s).
+* Subject has great difficulty hearing, reading or speaking.
+* Subject has an uncontrolled psychiatric condition (example, schizophrenia,bipolar disorder) or mental condition rendering the subject unable to understand the nature, scope, and possible consequences of the study or likely to have difficulty participating in two 45 minute interviews.
+* Subject has severe physical, neurological or cognitive deficits that might prohibit the ability to participate in an interview about the experience of their hand osteoarthritis and completion of a questionnaire.
+* Subject is currently or has previously been enrolled in a clinical trial for OA in the past 6 months.
+
+Exclusion Criteria for Non-Erosive Hand OA
+
+* Subject has erosive disease on any proximal interphalangeal (PIP) or distal interphalangeal (DIP) joints as evidenced via X-ray, MRI or ultrasound
+* Subject has history of any clinically significant inflammatory disease other than inflammatory osteoarthritis, especially, but not limited to, rheumatoid arthritis or spondylarthropathies
+* Subject has a diagnosis of rheumatoid arthritis, fibromyalgia, gout, calcium pyrophosphate deposition disease (CPPD), pseudogout, hemochromatosis or other inflammatory rheumatological or autoimmune disorders
+* Subject has had a clinical suspicion of, or previous investigation for CPPD or pseudogout, or history of chondrocalcinosis
+* Subject has any injury, medical or surgical procedure to the affected joint(s) that may interfere with evaluation of the target hand osteoarthritis joint(s)
+* Subject has great difficulty hearing, reading or speaking
+* Subject has an uncontrolled psychiatric condition (e.g., schizophrenia, bipolar disorder) or mental condition rendering the patient unable to understand the nature, scope, and possible consequences of the study or likely to have difficulty participating in two 45 minute interviews
+* Subject has severe physical, neurological or cognitive deficits that might prohibit the ability to participate in an interview about the experience of their hand osteoarthritis and completion of a questionnaire
+* Subject is currently or has previously been enrolled in a clinical trial for hand OA in the past six months"
+eligible -> excluded,0.4121697531300517,40,NCT00816660,"Pharmacokinetic, Safety and Tolerability Study of Recombinant Von Willebrand Factor / Recombinant Factor VIII Complex in Type 3 Von Willebrand Disease",Von Willebrand Disease,"A 23-year-old female has prolonged oral bleeding immediately after a tooth extraction.  Despite several interventions, the bleeding persists for hours and stops only after desmopressin (DDAVP) administration.  The patient has heavy menstrual cycles each month.  She has no other medical problems and takes no medications.  Her mother and grandmother have also had excessive bleeding during menstrual period.  Review of systems is positive for mild bruising on his legs. Laboratory findings reveal a normal platelet count and an abnormal ristocetin cofactor assay, as well as CB <= 0.30 IU/mL and FVIII:C <= 0.40 IU/mL.","Inclusion Criteria:
+
+* Subject has voluntarily given written informed consent (before conduct of any study-related procedures)
+* The subject has hereditary type 3 VWD (\<= 3 IU/dL VWF:Ag)or severe type 1 or type 2A VWD (VWF:RCo \<= 10% and FVIII:C \<20%)
+* The subject has a medical history of at least 25 exposure days to VWF/FVIII coagulation factor concentrates
+* The subject has a Karnofsky score \>= 70%
+* The subject is between 18 to 60 years of age (on the day of signing the informed consent)
+* NOT APPLICABLE IN ITALY: Female subjects of child-bearing potential must have a negative pregnancy test and agree to practice contraception using a method of proven reliability from the day of screening until the study completion visit
+* APPLICABLE ONLY IN ITALY: Female subjects of child-bearing potential must have a negative pregnancy test and agree to practice non-hormonal-based contraception using a method of proven reliability (IUD acceptable) from the day of screening until 96 hours after the last investigational drug infusion
+* NOT APPLICABLE IN ITALY: The subject must agree not to be on any therapy (hormone-based contraception acceptable) interfering with coagulation factor pharmacokinetics until 96 hours after the last investigational drug infusion
+* APPLICABLE ONLY IN ITALY: The subject must agree not to be on any therapy interfering with coagulation factor pharmacokinetics until 96 hours after the last investigational drug infusion
+
+Exclusion Criteria:
+
+* The subject has been diagnosed with a hereditary or acquired coagulation disorder other than VWD (including qualitative and quantitative platelet disorders and/or an international normalized ratio (INR) \> 1.4)
+* The subject has been diagnosed with an ADAMTS13 deficiency with less than 10% ADAMTS13 activity
+* The subject has a history or presence of VWF inhibitor
+* The subject has a history or presence of FVIII inhibitor with a titer \>= 0.4 BU (by Nijmegen assay) or \>= 0.6 BU (by Bethesda assay)
+* The subject has a known hypersensitivity to mouse or hamster proteins
+* The subject has a medical history of immunological disorders, excluding seasonal allergic rhinitis/conjunctivitis, food allergies or animal allergies
+* The subject has a medical history of a thromboembolic event
+* The subject is HIV positive with an absolute CD4 count \< 200/mm3
+* The subject has been diagnosed with cardiovascular disease (New York Heart Association (NYHA) classes 1-4)
+* The subject has been diagnosed with insulin-dependent diabetes mellitus
+* The subject has an acute illness (e.g. influenza, flu-like syndrome, allergic rhinitis/conjunctivitis)
+* The subject has been diagnosed with liver disease, as evidenced by, but not limited to, any of the following: serum ALT three times the upper limit of normal, hypoalbuminemia, portal vein hypertension (e.g. presence of otherwise unexplained splenomegaly, history of esophageal varices)
+* The subject has been diagnosed with renal disease, with a serum creatinine level \>= 2 mg/dL
+* In the judgment of the investigator, the subject has another clinically significant concomitant disease (e.g. uncontrolled hypertension, diabetes type II) that may pose additional risks for the subject
+* The subject has been treated with an immunomodulatory drug, excluding topical treatment (e.g. ointments, nasal sprays) within 30 days before enrollment
+* The subject has been treated with drugs known to induce thrombotic thrombocytopenic purpura (TTP) (e.g. Adenosine diphosphate (ADP) receptor inhibitors (Clopidogrel, Ticlopidine)) within 60 days before enrollment
+* The subject is receiving or anticipates receiving another investigational and/or interventional drug within 30 days before enrollment
+* The subject is a lactating female
+* The subject has a history of drug or alcohol abuse within the last 5 years
+* The subject has a progressive fatal disease and/or life expectancy of less than 3 months
+* The subject is identified by the investigator as being unable or unwilling to cooperate with study procedures
+* The subject suffers from a mental condition rendering him/her unable to understand the nature, scope and possible consequences of the study and/or evidence of an uncooperative attitude
+* Subject is in prison or compulsory detention by regulatory and/or juridical order"
+eligible -> excluded,0.4026454092777676,11,NCT03588533,Herzuma-capecitabine/Cisplatin for Gastric Cancer,HER-2 Positive Gastric Cancer; Metastatic Cancer,A 63-year-old man comes to the clinic for recent unintentional weight loss. The patient also has epigastric discomfort after meals. He has no known medical problems and takes no medications. His blood pressure is 130/75 and pulse rate is 88/min. He is not febrile. Upper endoscopy shows a lesion in the stomach that shows typical features of diffuse-type adenocarcinoma presenting with signet ring cells that do not form glands.,"Inclusion Criteria:
+
+1. Gastric or gastroesophageal junction adenocarcinoma
+2. HER-2 immuno-histochemical (IHC) (3 +) stain or her-2 silver in situ hybridization(SISH)/fluorescence in situ hybridization(FISH) (+)
+3. Herzuma® -capecitabine/cisplatin combination regimen is planned as a first line treatment
+
+Exclusion Criteria:
+
+1. Other type of cancer of Gastric or gastroesophageal junction adenocarcinoma (e.g., lymphoma, sarcoma)
+2. HER-2 (0/1+) in IHC or her-2 SISH/FISH (-).
+3. Patients who previously performed stomach cancer treatment as a palliative setting."
+eligible -> excluded,0.3953036629674817,9,NCT00001220,Ultrasound and Videofluoroscopy for Diagnosing Swallowing Disorders,Deglutition Disorder; Motor Neuron Disease,"A 67-year-old woman comes to the clinic due to recent episode of choking, dysphagia, and cough.  Her other medical problems include hypertension, dyslipidemia, and osteoarthritis.  She does not smoke or use alcohol. She lives with her husband and she is able to do her own daily activities. She used to teach elementary school. Blood pressure is 135/80 mm Hg.  The patient's breath smells bad. Other physical examinations are normal.  A barium swallow study reveals an abnormality in the upper esophagus with an outpouching at the junction of the lower part of the throat and the upper portion of the esophagus.","INCLUSION CRITERIA:
+
+Any Clinical Center inpatients and outpatients with known or suspected dysphagia on any other NIH institute protocol can be included for study as well as patients who are admitted specifically for this protocol.
+
+Those patients at risk for oropharyngeal dysfunction will be screened initially by completing a self-assessment swallowing questionnaire, and by an interview with staff and/or family members. Patients who demonstrate appropriate signs and symptoms of dysphagia and oral motor impairment on the screening assessment will be considered for the protocol:
+
+Difficulty swallowing food or pills.
+
+Changed swallowing ability.
+
+Coughing or choking when eating.
+
+Shortness of breath during swallowing.
+
+Food backing up into the mouth or nasal passage.
+
+Fever or voice changes after swallowing.
+
+Pain when swallowing.
+
+Unexplained loss of weight.
+
+EXCLUSION CRITERIA:
+
+Patients who are severely demented or severely compromised will be excluded if they do not have sufficient cognitive ability to follow directions.
+
+Patients who are non-ambulatory will be excluded if they can not be braced or supported within the fluoroscopy unit.
+
+Highly agitated individuals will also be excluded if they are unable to remain confined in the equipment.
+
+Infants and children under age 3 will be excluded due to radiation risk on the developing visual system."
+eligible -> excluded,0.3907457025804902,6,NCT02627274,"A Study Evaluating Safety, Pharmacokinetics, and Therapeutic Activity of RO6874281 as a Single Agent (Part A) or in Combination With Trastuzumab or Cetuximab (Part B or C)",Solid Tumor; Breast Cancer; Cancer of Head and Neck,"A 61-year-old man comes to the clinic due to nonproductive cough and progressive dyspnea.  The patient's medical conditions include hypertension, hypercholesteremia and peptic ulcer disease.  He smokes 2 packs of cigarettes daily for the past 30 years.  On examination, there are decreased breath sounds and percussive dullness at the base of the left lung.  Other vital signs are normal. Abdomen is soft without tenderness. CT scan shows a left-sided pleural effusion and nodular thickening of the pleura. The plural fluid was bloody on thoracentesis. Biopsy shows proliferation of epithelioid-type cells with very long microvilli.","Inclusion Criteria:
+
+* Radiologically measurable and clinically evaluable disease
+* Absence of rapid disease progression or threat to vital organs or critical anatomical sites requiring urgent alternative medical intervention
+* Confirmed at least one tumor lesion with location accessible to safely biopsy per clinical judgment (special requirements apply for Part C; Participants with only one target lesion and no non-target lesions can enroll after documented agreement with the Medical Monitor).
+* Life expectancy of greater than or equal to (\>=12) weeks
+* Eastern Cooperative Oncology Group (ECOG) Performance Status 0-1
+* Participants with unilateral pleural effusion (other than non-small cell lung cancer \[NSCLC\] indication) should fulfill the following criteria for pulmonary and cardiac functions: Global Initiative for Chronic Obstructive Lung Disease (GOLD) classification 0 - 1 level and New York Heart Association (NYHA) classification class 1 or better
+* Forced expiratory volume 1 (FEV1) \>70% and forced vital capacity (FVC) \>70% of predicted value; participants with lung metastases should present with DLCO \>60% of predicted value
+* Adequate cardiovascular, hematological, liver and renal function
+* All acute toxic effects of any prior radiotherapy, chemotherapy, or surgical procedure must have resolved to grade less than or equal to (\<=) 1, except alopecia (any grade) and Grade 2 peripheral neuropathy
+* Negative serum pregnancy test within 7 days prior to study treatment in premenopausal women and women less than (\<) 12 months after menopause
+* For women who are not postmenopausal and have not undergone surgical sterilization: agreement to remain abstinent or use two adequate non-hormonal methods of contraception, including at least one method with a failure rate of \<1 percent (%) per year, during the treatment period and for a period of time after the last dose of study drug(s) as defined in the protocol
+* For men: agreement to remain abstinent or use contraceptive measures and agreement to refrain from donating sperm during the treatment period and for at least for at least 2 months after the last dose of study treatment
+* For Part A exclusively (RO6874281 monotherapy), confirmed advanced and/or metastatic solid tumor, with at least one tumor lesion of location accessible to biopsy per clinical judgment of the treating physician, and confirmed progression at baseline; for whom no standard therapy that would confer clinical benefit to the participant exists
+* For Part B exclusively (RO6874281 in combination with trastuzumab), participants with metastatic or recurrent or locally advanced human epidermal growth factor receptor 2 (HER2)-positive breast cancer, as defined by the College of American Pathologists HER2 testing guidelines, who have progressed on at least two lines of HER2-directed therapies in the metastatic setting and the last therapy prior to going on study has to contain a HER2-directed antibody; baseline left ventricular ejection fraction (LVEF) of \>=50% (measured by echocardiography) predose on Cycle 1 Day 1
+* For Part C exclusively (RO6874281 in combination with cetuximab), participants with recurrent, unresectable or metastatic squamous cell carcinoma of the head and neck. Participants can have had standard or experimental treatment, including but not limited to radiation therapy, chemotherapy, or immunotherapy
+* Participants with Gilbert's syndrome will be eligible for the study
+
+Exclusion Criteria:
+
+* History of, active, or suspicion of autoimmune disease (exceptions apply)
+* Adverse events from prior anti-cancer therapy that have not resolved to Grade 1, except for alopecia, vitiligo, or endocrinopathies managed with replacement therapy
+* Symptomatic or untreated central nervous system (CNS) metastases
+* History of treated asymptomatic CNS metastases with any of the following: Metastases to the brain stem, midbrain, pons, medulla, cerebellum, or within 10 millimeters (mm) of the optic nerves and chiasm; history of intracranial or spinal cord hemorrhage; lacking radiographic demonstration of improvement upon the completion of CNS-directed therapy and evidence of progression between completion of therapy and the baseline radiographic study; ongoing requirement for dexamethasone; stereotactic or whole brain radiation within 28 days before the start of study treatment; last CNS radiographic study less than 4 weeks since completion of radiotherapy and less than 2 weeks since the discontinuation of corticosteroids; CNS metastases treated by resection or brain biopsy performed within 28 days before the start of study treatment
+* Participants with an active second malignancy
+* Evidence of significant, uncontrolled concomitant diseases that could affect compliance with the protocol or interpretation of results, including diabetes mellitus, history of relevant pulmonary disorders, and known autoimmune diseases or other disease with ongoing fibrosis
+* Participants (all indications) with confirmed bilateral pleural effusion and NSCLC participants with confirmed uni- or bilateral pleural effusion by X-ray are not eligible
+* Significant cardiovascular/cerebrovascular disease within 6 months prior to Day 1 of study drug administration
+* Active or uncontrolled infections
+* Known human immunodeficiency virus (HIV) or known active hepatitis B virus or hepatitis C virus infection
+* History of chronic liver disease or evidence of hepatic cirrhosis
+* Any other diseases, metabolic dysfunction, physical examination finding, or clinical laboratory finding that give reasonable suspicion of a disease or condition that would contraindicate the use of an investigational drug
+* Major surgery or significant traumatic injury \<28 days prior to the first RO6874281 infusion (excluding biopsies) or anticipation of the need for major surgery during study treatment
+* Dementia or altered mental status that would prohibit informed consent
+* Pregnant or breastfeeding women
+* Known hypersensitivity to any of the components of RO6874281
+* Concurrent therapy with any other investigational drug
+* Immune-related endocrinopathies
+* Immunomodulating agents \<28 days prior to first dose of study drug
+* Treatment with systemic immunosuppressive medications
+* Severe dyspnea at rest due to complications of advanced malignancy or requiring supplementary oxygen therapy
+* For Part B exclusively, known hypersensitivity to any of the components of trastuzumab
+* For Part C exclusively, known hypersensitivity to any of the components of cetuximab
+* For Parts A, B, and C, eligibility of participants who require blood transfusion before and after the start of the study treatment should be discussed by the Sponsor and investigator
+* For Parts B and C, Participant eligibility for treatment with trastuzumab or cetuximab should be verified against trastuzumab or cetuximab labeling documents."
+eligible -> not_relevant,0.9419899198120584,5,NCT03414411,Boston Alcohol Research Collaboration on HIV/AIDS (ARCH) Cohort: The 4F Study,"HIV Infections; Alcohol Drinking; Substance-Related Disorders; Bone Diseases; Falls Injury; Fractures, Bone; Injuries","A 23-year-old man comes to the emergency department following an episode of syncope.  He was working out when he felt dizzy and passed out without head injury.  He has had 3 other episodes of light-headedness over the last year, all happening during physical activity. He never had this experience while resting. He has no other medical conditions.  The patient does not use tobacco, alcohol, or illicit drugs.  His father died suddenly at age 35.  Vital signs are within normal limits.  On physical examination, the patient has a harsh systolic murmur.  The lungs are clear with no peripheral edema. Echocardiography shows asymmetric interventricular septal hypertrophy.","Inclusion Criteria:
+
+* Ability to speak English (fluency)
+* Willing to provide information for \>1 contact person likely to know their whereabouts for follow-up.
+* Documented HIV antibody by ELISA confirmed by Western Blot or current HIV viral load greater than 10,000 (in any medical record); or HIV antibody by 4th generation ELISA confirmed by a ""Multi-Spot"" rapid test for discrimination of HIV-1 from HIV-2 infection and, if necessary in the case of discordant results, nucleic acid testing (NAT) for HIV-1; or any other confirmatory pathway approved by the Massachusetts Department of Public Health, U.S. Centers for Disease Control and Prevention or BMC Center for Infectious Diseases.
+* Any past 12 month use of illicit drugs, marijuana (not recommended by a healthcare provider), or nonmedical use of prescription medications (assessed using the Tobacco, Alcohol, Prescription Medication and Other Substances (TAPS) Tool); OR past 12 month alcohol use with positive AUDIT-C score (≥3 for females and ≥4 for males)
+* OR, an existing participant in the Boston ARCH Cohort
+
+Exclusion Criteria:
+
+* Inability to consent or understand interview (determined by trained research assistant)
+* Under age 18
+* Plans to leave Boston area in \<1 year"
+eligible -> not_relevant,0.922832890686766,20,NCT01253356,ACTIONS - Aortic Counterpulsation to Improve Outcomes in Noncardiac Surgery,Patients With History of Ischemic Heart Disease With LV Dysfunction Undergoing Noncardiac Surgery,"A 49-year-old man comes to the office because of the bulging in his groin.  Physical examination shows a swelling above the inguinal ligament. When the patient is asked to cough, the size of the bulge increases.  His medical history is significant for mild dyslipidemia, which is under control by lifestyle modifications. He does not smoke, but drinks alcohol occasionally. His vital signs and other physical examinations are unremarkable. He is referred to a surgeon and scheduled to undergo elective laparoscopic hernia repair.","Inclusion Criteria:
+
+* Patients \> 18 years with planned elective major abdominal, noncardiac thoracic, head and neck, vascular, or orthopedic surgery and guideline-treated iscehmic heart disease with left ventricular dysfunction (systolic ejection fraction \< or = 30%)
+
+Exclusion Criteria:
+
+* Unstable coronary syndromes Decompensated or NYHA Class IV heart failure Hemodynamic instability Cardiac biomarker instability Need for surgical procedure interfering with placement of IABP Cardiogenic shock Septic shock Contraindication to IABP use Clinical need for IABP ASA score \> or = 5 Pregnancy Inability to provide informed consent"
+eligible -> not_relevant,0.9145113388359064,40,NCT04785950,The Aim of This Study is to Estimate the Discontinuation Rate of Low-dose Levonorgestrel-releasing Intrauterine System Due to Self-reported Unacceptable Menstrual Bleeding Pattern in Spanish Women Who Are Using it for the First Time How Intrauterine System for Long Acting Contraception,Hormonal Intrauterine Contraception,"A 23-year-old female has prolonged oral bleeding immediately after a tooth extraction.  Despite several interventions, the bleeding persists for hours and stops only after desmopressin (DDAVP) administration.  The patient has heavy menstrual cycles each month.  She has no other medical problems and takes no medications.  Her mother and grandmother have also had excessive bleeding during menstrual period.  Review of systems is positive for mild bruising on his legs. Laboratory findings reveal a normal platelet count and an abnormal ristocetin cofactor assay, as well as CB <= 0.30 IU/mL and FVIII:C <= 0.40 IU/mL.","Inclusion Criteria:
+
+* Women aged 18 to 35 years.
+* Women who have freely chosen a low-dose LNG-IUS for the first time as contraceptive method and it has been successfully inserted previously to invite the woman to participate in the study.
+* Women capable of reading and writing.
+* Women who signed the informed consent form.
+* Women who are not participating in an investigational program with interventions outside of routine clinical practice.
+* Women without a mental illness and able to make decisions and follow instructions.
+* Women without contraindications to a low-dose LNG-IUS according to the local marketing authorization.
+* Women without concomitant medications that may lead to changes in the bleeding pattern (e.g. antiplatelet and/or anticoagulants).
+
+Exclusion Criteria:
+
+* None"
+eligible -> not_relevant,0.9009929922312878,16,NCT02690610,Value of Rapid on Site Evaluation During EBUS-guided TBNA in the Diagnosis of Mediastinal Lesions,Mediastinum,"A 39-year-old woman comes to the clinic complaining of arthralgias and nodules on her legs.  She has no fever or other skin rashes. The prior medical condition is unremarkable, and she takes no medications.  On physical examination, there is moderate hepatomegaly. The lesions on her legs are tender and present predominantly on the anterior surface of the lower extremities. She doesn't smoke and drinks alcohol occasionally. The patient has 2 male sexual partners. Vital signs are normal. Chest x-ray demonstrates enlarged hilar lymph nodes, and laboratory testing reveals an elevated ACE level. Biopsy of the skin lesion shows noncaseating granulomas that stain negative for fungi & acid-fast bacilli.","Inclusion Criteria:
+
+* Hilar/mediastinal lymph nodes with a short axis more than 1 cm on thoracic CT scan and/or PET-CT suspicious for malignancy with or without known lung malignancy.
+* Hilar and/or mediastinal lymph nodes positive on PET/CT scan without regarding the diameter suspicious for malignancy.
+* Recurrence or restaging of NSCLC after chemotherapy or radiation.
+* Diagnosis of lung cancer when there is no endobronchial lesion.
+* Diagnosis of both benign (especially tuberculosis and sarcoidosis) and malignant mediastinal lesions (eg. thymoma).
+
+Exclusion Criteria:
+
+* Cardiovascular instability.
+* Lack of patient cooperation, e.g. intractable cough, inability to remain motionless or altered consciousness.
+* Bleeding diathesis (activated partial thromboplastin time (APTT) ratio or international normalized ratio (INR) \<1.3 or platelet count of \<50000 per mm3).
+* Respiratory failure and patient on mechanical ventilation.
+* Severe chronic obstructive pulmonary disease (COPD) (FEV1\<1 liter or \<35% predicted)."
+eligible -> not_relevant,0.8363387429290459,15,NCT03824223,'Fitness To Fly' Tests In Children With Type II Respiratory Failure,Neuromuscular Diseases; Central Hypoventilation,An 8-year-old boy is brought to the clinic by his parents because of weakness and difficulty of standing up from a sitting position. The mother is healthy but had a brother who died in his 20th after being disabled and using wheelchairs in the last few years of his life. Physical examination shows 3/5 lower extremity muscle strength and enlarged calf muscles. The other physical examination and vital signs are unremarkable. Muscle biopsy showed absence of dystrophin protein. The patient is diagnosed with DMD.,"Inclusion Criteria:
+
+* ≤18 years
+* Neuromuscular weakness or central hypoventilation
+* Established nocturnal or intermittent daytime ventilatory support
+
+Exclusion Criteria:
+
+* Unable to sit in the plethysmograph
+* Cardiac anomaly with right-to-left shunt"
+eligible -> not_relevant,0.7919637629993168,40,NCT02021097,Study Evaluating Levonorgestrel and Ethinyl Estradiol for Oral Contraception,Oral Contraceptive,"A 23-year-old female has prolonged oral bleeding immediately after a tooth extraction.  Despite several interventions, the bleeding persists for hours and stops only after desmopressin (DDAVP) administration.  The patient has heavy menstrual cycles each month.  She has no other medical problems and takes no medications.  Her mother and grandmother have also had excessive bleeding during menstrual period.  Review of systems is positive for mild bruising on his legs. Laboratory findings reveal a normal platelet count and an abnormal ristocetin cofactor assay, as well as CB <= 0.30 IU/mL and FVIII:C <= 0.40 IU/mL.","Inclusion Criteria:
+
+* Healthy women,aged 20-35 years who wish to use a contraceptive.
+* Women without reproductive system infection complications.
+* Willingness to not use other forms of hormonal treatment.
+* Three regular menstrual cycles before the study(21-35 days per cycle with 3-7 day's bleeding period, without amenorrhea or irregular bleeding).
+* Signed informed consent prior to entry into the trial.
+
+Exclusion Criteria:
+
+* Any contraindication to the use of oral contraceptives.
+* Vascular, metabolic, hepatic, renal, oncologic and other diseases."
+eligible -> not_relevant,0.778117177089138,25,NCT01101204,The Effects of Hypolipemic and Antidiabetic Treatment on Cytokines,Diabetes; Dyslipidemia; Inflammation; Cytokines,"A 50-year-old woman comes to the clinic with intermittent ear discharge and sense of hearing loss on her left ear.  Past medical history is significant for obesity, hyperlipidemia, and diabetes mellitus.  Her medications include Metformin, Atorvastatin and Vit D supplement. Vital signs are normal. BMI is 37. Otoscopy shows a small perforation in the left tympanic membrane and a pearly mass behind the membrane.  Conduction hearing loss is noted in the left ear.  The remainder of the ear, nose, and throat examination is normal.","Inclusion Criteria:
+
+* Age (35-64yr)
+* Primary hyperlipidemia (Total cholesterol \>200mg/dl, Triglycerides \>150mg/dl)
+* Type 2 Diabetes
+* For women:
+* Menopause (\>12 months)
+* Post hysterectomy
+* Mechanical contraception
+* Obtained informed consent
+
+Exclusion Criteria:
+
+* Secondary hyperlipidemia
+* Morbid obesity (BMI\>40kg/m2)
+* Alcohol or drug abuse
+* Acute or chronic inflammation
+* Congestive Heart Failure (NYHA III or IV)
+* Unstable Ischaemic Heart Disease
+* Moderate or severe hypertension
+* Cancer in less than 5 years
+* Chronic kidney disease (stage III-V)
+* Liver failure
+* Oral contraception
+* Not compliant patient
+* Laboratory results:
+* alanine transferase (\>3xULN)
+* creatine kinase (\>5xULN)
+* haemoglobin (\<10/dl)
+* PLT (\<100G/l)
+* WBC (\<3,5G/l or \>10G/l)"
+eligible -> not_relevant,0.7581497133992259,25,NCT04690075,"Effect of Dietary Fiber on Metabolism, Inflammation and Nutritional Status in Patients With Chronic Diseases",Chronic Disease; Dietary Fiber,"A 50-year-old woman comes to the clinic with intermittent ear discharge and sense of hearing loss on her left ear.  Past medical history is significant for obesity, hyperlipidemia, and diabetes mellitus.  Her medications include Metformin, Atorvastatin and Vit D supplement. Vital signs are normal. BMI is 37. Otoscopy shows a small perforation in the left tympanic membrane and a pearly mass behind the membrane.  Conduction hearing loss is noted in the left ear.  The remainder of the ear, nose, and throat examination is normal.","Inclusion Criteria:
+
+* Age 18-70y
+* Be diagnosed with obesity, hyperlipemia or hyperglycemia
+* Fully understood and voluntarily signed the informed consent
+
+Exclusion Criteria:
+
+* Secondary hyperlipidemia or hyperglycemia
+* Multiple organ failure
+* Allergic or intolerant to dietary fiber(dietary supplement)
+* Have gastrointestinal diseases
+* Have a history of abdominal diseases
+* Experienced intra-abdominal surgery
+* Pregnant and lactating women"
+eligible -> not_relevant,0.7563242440170416,16,NCT00828828,Antibody Response to Influenza Vaccine in Patients With Sarcoidosis,Pulmonary Sarcoidosis,"A 39-year-old woman comes to the clinic complaining of arthralgias and nodules on her legs.  She has no fever or other skin rashes. The prior medical condition is unremarkable, and she takes no medications.  On physical examination, there is moderate hepatomegaly. The lesions on her legs are tender and present predominantly on the anterior surface of the lower extremities. She doesn't smoke and drinks alcohol occasionally. The patient has 2 male sexual partners. Vital signs are normal. Chest x-ray demonstrates enlarged hilar lymph nodes, and laboratory testing reveals an elevated ACE level. Biopsy of the skin lesion shows noncaseating granulomas that stain negative for fungi & acid-fast bacilli.","Inclusion Criteria:
+
+Sarcoidosis patients:
+
+* Patients with relevant clinical, radiologic and histologic features of sarcoidosis (all stages).
+* Signed informed consent.
+
+Exclusion Criteria:
+
+* Organ failure (kidney, heart, liver).
+* Collagen vascular diseases.
+* Diabetes.
+* Contraindications of vaccine (Egg allergy).
+* Patients who receive high dose (\> 60 mg/day) steroid therapy.
+* Any acute disease.
+* Conditions accompanied by immunosuppression (like organ transplantation, HIV).
+* Any psychological disease that interferes with regular follow-up.
+* Inoculation with influenza vaccine within the past 5 years."
+eligible -> not_relevant,0.6150302593439662,11,NCT00183911,Study of 5-Fluorouracil and Leucovorin and Intra-abdominal Floxuridine Chemoradiation in Patients With Fully Resected Locally Advanced Gastric Adenocarcinoma,Gastric Adenocarcinoma; Gastric Cancer,A 63-year-old man comes to the clinic for recent unintentional weight loss. The patient also has epigastric discomfort after meals. He has no known medical problems and takes no medications. His blood pressure is 130/75 and pulse rate is 88/min. He is not febrile. Upper endoscopy shows a lesion in the stomach that shows typical features of diffuse-type adenocarcinoma presenting with signet ring cells that do not form glands.,"Inclusion Criteria:
+
+* Histologic dx of locally advanced gastric adenocarcinoma (requires upper endoscopy with bx of lesion and CT scan of chest, abdomen, and pelvis with iv and oral contrast or other methods of imaging to confirm absence of metastatic dz) (Untreated patients with histologically documented gastric/GEJ ca stages IB-IV \[M0\] are eligible)
+* Based on post-op pathological findings, diagnosis and staging has to confirm stage IB-IV (M0) adenocarcinoma of stomach or GEJ.
+* Patients who underwent emergency surgery for indications such as GI obstruction, perforation, or hemorrhage, or patients with surgery already performed, are eligible provided surgery is considered curative
+* ECOG performance status 0-2
+* AGC greater than or equal to 1.5; platelets greater than or equal to 100,000; Hgb greater than or equal to 9.0· Total bilirubin less than or eqal to 2.0; SGOT/SGPT less than or equal to 2.5 x uln; alk phos less than or equal to 2.5 x uln
+* BUN less than or equal to 30; creatinine less than or equal to 1.5 or CrCl \>60 ml/min
+* Negative b-HCG pregnancy test (females with reproductive potential)
+* PT, aPTT, and thrombin time within range of normal
+* Evidence of at least unilateral renal function as established by CT scan with contrast or nephrogram. (If only one kidney is present, at least 2/3 of the functioning kidney must be excluded from any RT port)
+
+Exclusion Criteria:
+
+* Prior radiation therapy, chemotherapy or immunotherapy
+* Presence of another active invasive malignancy (Except for adequately treated basal cell or squamous cell skin ca, in-situ cervical ca, or other cancer for which patient has been disease-free for at least 5 yrs)
+* Active or uncontrolled infection, including HIV
+* Psychiatric disorders that would interfere with informed consent· Pregnant or nursing women (Patients of reproductive age must agree to use effective contraceptive method)
+* Any other severe concurrent disease, which in the judgment of MD would make patient inappropriate for study"
+eligible -> not_relevant,0.597221607519373,35,NCT01418924,Sex Hormones & Serum Sclerostin Level,"Bony Sclerosis; Testicular; Hormone, C","A 43-year-old woman, gravida 3 para 3, comes to the clinic complaining of recently painful menstrual cycles.  The patient's last menstrual period was 2 weeks ago. Urine β-hCG is negative. Menarche was at age 12, and menstrual periods occur every 28 days and lasts for 5 days.  She is sexually active with her husband and does not have pain with intercourse. BMI is 23 kg/m2 and Vital signs are normal.  On physical examination, the uterus is uniformly enlarged and tender. She is candidate for hysterectomy with the diagnosis of adenomyosis.","Inclusion Criteria:
+
+* premenopausal women
+* healthy
+* volunteer
+
+Exclusion Criteria:
+
+* Endocrinopathies
+* Bone disease (osteoporosis, osteomalacia, paget disease etc)
+* Women who used hormonal drug within last six months
+* Cognitive disorders"
+eligible -> not_relevant,0.5796151932307785,43,NCT00877409,Safety and Efficacy Study of Acnase Creme in the Treatment of Acne Vulgaris I and II,Acne Vulgaris,"A 27-year-old woman comes to the dermatology clinic with skin rash and oral ulcers.  The rashes are mildly itchy. The patient has no other medical conditions and takes no medications.  Vital signs are normal.  On examination, there are pink papules symmetrically distributed over the anterior surfaces of the shins and ankles. There are some white ulcerated papules on her buccal mucosa. She is in relationship with her boyfriend and has only one sexual partner. Her boyfriend uses condoms. She smokes 1 to 2 cigarettes a day and drinks a beer daily. Biopsy reveals prominent hyperkeratosis with a thickened granular layer.  There is an infiltration of mononuclear cells in the superficial dermis that involves the overlying epidermis. The rete ridges have a sawtooth appearance.","Inclusion Criteria:
+
+* Age: 12 to 35 years;
+* Oily skin with tendency to acne;
+* Presence of non-inflammatory lesions and inflammatory, acne vulgaris diagnosed as grade I or II, as the following: I) Comedones - only comedones; II) Papulopustular - comedones, papules and pustules; III) Nodulocystic - comedones, papules, pustules, nodules and cysts; IV) Conglobates - severe acne, usually affects other areas of the body, out of preference, giving comedones, papules, pustules, abscesses, confluent nodules, cysts and scars.
+* Agreement in compliance with the procedures of the trial and attend the clinic on certain days and times for medical evaluations and scores of injuries acne;
+* Signing of the Term of Free and Informed Consent and agreement of the lowest in the case of patients between 12 and 17 years.
+
+Exclusion Criteria:
+
+* Pregnancy (pregnancy test by urinary indication to women voluntary of childbearing age);
+* Nursing;
+* Nodulocystic and Conglobates acne;
+* Conditions associated hormone (tireoid disease, micropolicysts ovaries, adrenal or pituitary disorders);
+* Drug use systemic corticosteroids, anticonvulsants, photo-sensibility and / or new drugs for up to 01 months before the selection;
+* Use of topical therapy, systemic or physical (cleaning of the skin) for the treatment of acne at least 01 months before the selection;
+* History of atopic or allergic skin;
+* History of hypersensitivity to Benzoyl peroxide or sulfur;
+* Skin Conditions active (and / or spread) that may interfere with the outcome of the study;
+* Beginning or end-use of contraceptives; (for females)
+* Sunlight intense exposure until 01 months before the assessment;
+* Aesthetic treatments, skin up to 01 months before the selection;
+* Use of specific oily cosmetic for skin / acne and makeup, facial moisturizing, etc..;
+* Use of the drug Acnase prior to inclusion in the study."
+eligible -> not_relevant,0.5300249213647733,45,NCT03126734,"Effects of Infant Massage on Acceptance, Commitment and Conscience of Influence of Parents With Down Syndrome Babies",Parent-Child Relations,"A 15-week-old infant brought to the clinic for the follow up. The infant has flat facies, small ears, a single palmar crease, and upward slanting eyes. He was born on 39th week to a 39-year-old woman who didn't have prenatal care. The medical record confirms the trisomy of chromosome 21 (Down syndrome). The infant is otherwise healthy.","Inclusion Criteria:
+
+* Parents with babies with Down Syndrome between 4 and 8 months old.
+
+Exclusion Criteria:
+
+* Parents with babies without Down Syndrome."
+eligible -> not_relevant,0.4893440588798438,20,NCT01505686,MRI Findings in Inguinal Hernia,Inguinal Hernia; Pain,"A 49-year-old man comes to the office because of the bulging in his groin.  Physical examination shows a swelling above the inguinal ligament. When the patient is asked to cough, the size of the bulge increases.  His medical history is significant for mild dyslipidemia, which is under control by lifestyle modifications. He does not smoke, but drinks alcohol occasionally. His vital signs and other physical examinations are unremarkable. He is referred to a surgeon and scheduled to undergo elective laparoscopic hernia repair.","Inclusion Criteria:
+
+* age \< 50 years
+* painful inguinal hernia
+
+Exclusion Criteria:
+
+* conditions that do not allow the use of MRI
+* conditions that prevent general anesthesia"
+excluded -> eligible,0.771294518408345,14,NCT01549210,Italian Observational Study Assessing the Impact of Gout on Patients Disability and Quality of Life,Gout,"A 39-year-old man comes to the emergency department with an acute onset of severe left toe pain.  The toe is red and exhibits swelling. The patient is not febrile, and does not remember any recent trauma. Medical history is not significant except for the similar attacks and the diagnosis of gouty arthritis. His medication history includes Allopurinol to prevent gouty attacks. His father has the same medical condition. However, his older brother who is 41 years old is healthy with no history of gouty arthritis. Physical examination shows a swollen, tender first metatarsophalangeal joint.  Aspiration of the joint showed high leukocyte count, negative Gram stain, and numerous needle-shaped crystals, which is compatible with gouty arthritis.","Inclusion Criteria:
+
+* Clinical diagnosis of gout
+* Must be able to understand questionnaires
+
+Exclusion Criteria:
+
+* Diagnosis not validated by rheumatologist
+* Not able to sign informed consent"
+excluded -> eligible,0.621474885543717,7,NCT03449368,Lifetime Impact of Achondroplasia Study in Europe-LIAISE,Achondroplasia,"A 3-year-old girl is brought to the clinic by her parents for assessment of her short stature. Physical examination reveals short limbs and a relatively large head. She has a flat nasal bridge and a small midface. The girl's father exhibits similar physical features; however, her mother looks normal. The genetic testing reveals an autosomal dominant point mutation in the fibroblast growth factor receptor 3 (FGFR3) gene consistent with achondroplasia in both father and the child. The girl has not received any treatment yet, and it is her first visit after immigration to the US. The other mental and developmental examinations are unremarkable.","Inclusion Criteria:
+
+1. Individuals with a documented diagnosis of achondroplasia based on:
+
+   1. Genetic confirmation of achondroplasia and/or
+   2. Clinical diagnosis of achondroplasia (clinical examination or radiological assessment)
+2. ≥ five years of age at the time of enrolment
+3. Has the cognitive and linguistic capacities necessary to complete questionnaires in the language of his/her country (and/or parents/legally acceptable representatives, as applicable)
+4. Agrees to participate in the study and has read, understood, completed and signed:
+
+   1. Informed Consent Form (ICF) - for adult subjects
+   2. Informed Assent Form (IAF) - for minor subjects, accompanied by a parental ICF completed by their parents/legally acceptable representatives. The age at which the minor subjects sign the IAF will be subject to local requirements.
+5. Has medical records available for at least the five years prior to the date of enrolment.
+
+Exclusion Criteria:
+
+1. Currently participating, or participated within the last six months, in
+
+   1. a clinical trial of a medicinal product or medical device or,
+   2. other non-clinical, low interventional studies
+2. Currently participating or participated in any BioMarin study at any time."
+excluded -> eligible,0.5273531193495422,5,NCT02971163,Syncope Decision Aid for Emergency Care,Syncope,"A 23-year-old man comes to the emergency department following an episode of syncope.  He was working out when he felt dizzy and passed out without head injury.  He has had 3 other episodes of light-headedness over the last year, all happening during physical activity. He never had this experience while resting. He has no other medical conditions.  The patient does not use tobacco, alcohol, or illicit drugs.  His father died suddenly at age 35.  Vital signs are within normal limits.  On physical examination, the patient has a harsh systolic murmur.  The lungs are clear with no peripheral edema. Echocardiography shows asymmetric interventricular septal hypertrophy.","Inclusion Criteria:
+
+* Emergency Department patient
+* Age 30 years or above
+* Chief complaint of syncope
+* Capacity to make medical decisions
+* Speak and read English
+* Working phone number and fixed address
+
+Exclusion Criteria:
+
+* Altered Mental Status
+* Cognitive Impairment
+* Serious acute diagnosis:
+
+  (e.g. clinically significant cardiac dysrhythmia, structural heart disease, gastrointestinal hemorrhage, myocardial infarction, pulmonary embolism, pneumonia, arterial dissection, serious infection, ectopic pregnancy, subarachnoid hemorrhage, or stroke.)
+* Hemodynamic instability
+* Inability to read or speak English
+* Major communication barrier
+* Lack of phone number or fixed address
+* Too high risk as per physician judgment"
+excluded -> eligible,0.5166188684943936,39,NCT01535027,Combined Administration of Teripapartide and Antiresorptive Agents in Postmenopausal Osteoporosis,Osteoporosis,"A 55-year-old white woman comes for a routine checkup.  She has no significant medical history and does not use tobacco, alcohol, or illicit drugs.  The patient's only medication is an over-the-counter multivitamin.  Family history is notable for a hip fracture in her mother.  Blood pressure is 130/80 mm Hg and pulse is 112/min. She has occasional back pain and lives a sedentary lifestyle with the BMI of 24 Kg/m2. Plain X-ray of the spine shows mild compression fracture at the level of T10. X-ray absorptiometry studies demonstrate abnormally low bone density in the lumbar vertebrae and T-score values below -2.5, which confirms the diagnosis of osteoporosis.","Inclusion Criteria:
+
+* Ambulatory postmenopausal women at least 55 years of age
+* Patients with ""unsatisfactory clinical response to previous antiresorptive therapy"" according to the national reimbursement criteria of Austria (either new clinical or radiographic fragility fracture on ≥ 2 years and/or accelerated bone loss of ≥ 3.5%/year on antiresorptive treatment; discontinuation of oral antiresorptive treatment due to side-effects and substantial risk for osteoporotic fracture defined by a T-Score ≤ -2.5 or ≥ 2 clinical risk factors according to the FRAX™-algorithm)and consequently started with teriparatide treatment
+* Patients treated with teriparatide (20 ug/day) currently and since 9 months for postmenopausal osteoporosis
+* Lumbar spine, femoral neck, and total hip evaluable by dual energy x ray absorptiometry (DXA)
+* Normal or clinically non-significant abnormal laboratory values (as defined by the investigator)
+* Without language barrier, cooperative, expected to return for all follow-up procedures, and who give informed consent before entering the study and after being informed of the medications and procedures to be used in this study
+
+Exclusion Criteria:
+
+* History of bone metabolic diseases, Paget's disease, renal osteodystrophy, osteomalacia, any secondary causes of osteoporosis, hyperparathyroidism (uncorrected), and intestinal malabsorption
+* History of malignant neoplasms in the prior 5 years, with the exception of superficial basal cell carcinoma or squamous cell carcinoma of the skin that has been definitively treated. If malignant neoplasm was ever diagnosed, patient must presently be free of disease
+* History of nephrolithiasis or urolithiasis in the prior 2 years. Patients with any documented history of nephro- or uro-lithiasis must have had an appropriate imaging procedure within the prior 6 months, such as, an intravenous pyleogram (IVP), supine radiograph of the kidney ureter bladder, or renal ultrasound, which must document the absence of stones
+* Abnormal thyroid function at any time in the prior 6 months. Patients with chronic hypothyreosis and adequate substitution therapy are permitted
+* Active liver disease (liver enzymes more than three times the upper limit of normal) or clinical jaundice
+* Significantly impaired renal function. This is defined as serum creatinine \>1.8 mg/dL
+* Treatment with bone active agent other than teriparatide in the prior 9 months"
+excluded -> eligible,0.5131376356841313,23,NCT01268735,The Effect of Ocular Lubricant Eyedrops on Lid Parallel Conjunctival Folds and Other Signs and Symptoms of Dry Eye,Dry Eye Syndromes,A 40-year-old woman comes to the clinic complaining of gritty sensation in her eyes. She also has difficulty swallowing dry foods with no pain or heartburn.  The patient is a schoolteacher and must drink water frequently during lectures due to her mouth dryness.  She also reports occasional joint pain.  Medical history is not significant other than the confirmed Sjogren disease with no other rheumatologic disease.  She is sexually active with her husband and has 2 children both delivered by natural vaginal delivery. She has no history of any kind of surgery. Physical examination shows conjunctival erythema and cracking of the lips. The remainder of the examination and history is normal. Her lab result shows elevated ESR (50 mm/h),"Inclusion Criteria:
+
+Ocular foreign body sensation, burning or stinging, complaints more pronounced in winter, windy conditions, during computer work, being bilateral, of the duration longer than three months, visual acuity fluctuations depending on blinking after longer reading or computer work, and tearing in cold weather, in the morning, after longer reading or computer work. Patients were also asked whether the symptoms were more pronounced in the morning or evening. The main enrollment criterion was the score of the above listed symptoms 15 or higher.
+
+Exclusion Criteria:
+
+Pregnant women, children, chronic eye patients on continuous topical therapy during previous month (i.e.glaucoma) and patients suffering from any acute eye disease and therefore on topical or systemic therapy in the previous month were excluded from the study."
+excluded -> eligible,0.4975241962257768,9,NCT03907566,The Turkish Oropharyngeal Dysphagia Screening Test for Patients and Professionals,Swallowing Disorder,"A 67-year-old woman comes to the clinic due to recent episode of choking, dysphagia, and cough.  Her other medical problems include hypertension, dyslipidemia, and osteoarthritis.  She does not smoke or use alcohol. She lives with her husband and she is able to do her own daily activities. She used to teach elementary school. Blood pressure is 135/80 mm Hg.  The patient's breath smells bad. Other physical examinations are normal.  A barium swallow study reveals an abnormality in the upper esophagus with an outpouching at the junction of the lower part of the throat and the upper portion of the esophagus.","Inclusion Criteria:
+
+* Willing to participate
+* Having swallowing problems
+
+Exclusion Criteria:
+
+* Being under the age of 20 years, and above the age of 60 years
+* Not willing to participate
+* No swallowing problems"
+excluded -> eligible,0.4974865904646626,46,NCT01418287,Characterization of Influenza-like Illness in Mexico,Influenza-like Illness,The patient is a 38-year-old man with cough and body ache that started 3 days ago.  He had fever and chills at the beginning and has low grade fever at the time of visit. He feels tired and sleepy. His body ache and myalgia get better after using Tylenol. The PCR test for Covid is positive. His vital signs are within normal limits with a body temperature of 37.9 C. There is no lymphadenopathy or white exudates in the pharynx.,"Inclusion Criteria:
+
+* Signed informed consent by participant, or for pediatric participants, signed informed consent by parent/legal guardian and, where appropriate, signed assent by participant
+* At least one respiratory symptom (e.g., shortness of breath, postnasal drip, cough) and
+* One of the following criteria:
+* Fever (≥ 38 °C by any method: oral, axillary, etc.) on examination or participant-reported fever (≥ 38° C) or feverishness in the past 24 hours
+* One or more non-respiratory symptoms (e.g., malaise, headache, myalgia,chest pain)
+* Consenting to provide aspirate or naso-pharyngeal swab
+
+Exclusion Criteria
+
+* The onset of illness is more than 48 hours after hospitalization.
+* Participants previously included in this study within the last 30 days."
+excluded -> eligible,0.4801030109431031,44,NCT01647958,The EndoGastric Solutions TEMPO Trial,Gastroesophageal Reflux Disease (GERD),"A 48-year-old man comes to the office complaining of heartburn and acid reflux.  He has taken over-the-counter antacids but sees no relief.  Other medical history is unremarkable.  The patient does not use tobacco, alcohol, or illicit drugs.  Vital signs are within normal limits.  BMI is 31 kg/m2.  Physical examination is  positive for mild tenderness in upper stomach. Chest x-ray shows an air-fluid opacity behind the heart.  A barium swallow study reveals approximately 1/3 of the stomach herniating through the esophageal hiatus.","Inclusion Criteria:
+
+1. Age 18-80 years;
+2. GERD for \> 1 year;
+3. History of daily PPIs for \> 6 months;
+4. At least daily bothersome medically refractory GERD symptom(s) other than heartburn on PPIs;
+5. Hill grade I and II at gastroesophageal junction;
+6. Proven gastroesophageal reflux by either endoscopy, ambulatory pH or barium swallow testing;
+7. Willingness to undergo pH testing;
+8. Willingness to cooperate with the postoperative diet;
+9. Availability for follow-up visits at 6, 12, 24, and 36 months;
+10. Willingly and cognitively signed inform consent
+
+Exclusion Criteria:
+
+1. BMI \> 35 Hiatal hernia \> 2c m in axial height and \> 2 cm in greatest transverse dimension;
+2. Esophagitis grade C and D;
+3. Barrett's esophagus \> 2 cm;
+4. Esophageal ulcer;
+5. Fixed esophageal stricture or narrowing;
+6. Portal hypertension and/or varices;
+7. Active gastro-duodenal ulcer disease; Gastric outlet obstruction or stenosis;
+8. Gastroparesis;
+9. Coagulation disorders;
+10. History of any of the following: resective gastric or esophageal surgery, antireflux surgery with anatomy unsuitable for TIF procedure per physician judgment, cervical spine fusion, Zenker's diverticulum, esophageal epiphrenic diverticulum, achalasia, scleroderma or dermatomyositis, eosinophilic esophagitis, or cirrhosis;
+11. Pregnancy or plans of pregnancy in the next 12 months;
+12. Enrollment in another device or drug study that may confound the results"
+excluded -> eligible,0.4538582850907999,44,NCT02211105,Registry to Compare Two Surgical Treatments for GERD,GastroEsophageal Reflux Disease,"A 48-year-old man comes to the office complaining of heartburn and acid reflux.  He has taken over-the-counter antacids but sees no relief.  Other medical history is unremarkable.  The patient does not use tobacco, alcohol, or illicit drugs.  Vital signs are within normal limits.  BMI is 31 kg/m2.  Physical examination is  positive for mild tenderness in upper stomach. Chest x-ray shows an air-fluid opacity behind the heart.  A barium swallow study reveals approximately 1/3 of the stomach herniating through the esophageal hiatus.","Inclusion Criteria:
+
+* GERD symptoms (heartburn, defined by a sub-sternal burning discomfort arising from the upper abdomen into the chest, and or regurgitation, defined as the effortless arising of liquid material into the chest or mouth) two or more times a week (when not on anti-secretory medication) that adversely affects the patient's quality of life. Additionally, patients will have to have responded to medical therapy (adequate relief of symptoms) as indicated by GERD-HRQL and regurgitation scores on medical therapy. In this context, scores ≤ 2 on each GERD-HRQL and regurgitation question (while on medication) indicate absence of daily bothersome symptoms and therefore these patients are considered responsive to medical therapy. Furthermore, patients will have to have objective evidence of GERD documented (esophagitis on endoscopy or pathological intraesophageal acid exposure on prolonged ambulatory esophageal pH monitoring).
+* Age 18-80 years
+* Ability to give informed consent
+* Regular access to a telephone
+* Meet the clinical criteria for treatment of GERD with TIF or LNF and undergo TIF or LNF within 90 days of providing consent.
+
+  * Dependent upon PPIs for control of heartburn for \> six months or patient determined to have an inadequate response of regurgitation symptoms despite heartburn control with PPIs
+  * Hiatal hernia axial length is no larger than 2 cm and the transverse dimension should not exceed 2.0 cm
+  * Gastroesophageal junction with a Hill Grade I-II
+
+    \--- Patient willing to provide informed consent, cooperate with post-operative dietary recommendations and follow-up assessment tests
+  * Objective documentation of pathological acid-reflux by either a) increased intraesophageal acid exposure on prolonged ambulatory esophageal pH monitoring (pH\<4 for 4.5% or greater of the time) with or without impedance b) or the presence of erosive esophagitis (LA Grade A or B) on endoscopy
+  * Absence of a severe esophageal motility disorder (note: mild abnormalities in esophageal motility are common in GERD such as small breaks, etc.) including achalasia, esophagogastric junction outflow obstruction, frequent failed peristalsis, diffuse esophageal spasm, nutcracker or jackhammer esophagus etc. on high-resolution esophageal manometry using the Chicago classification system or evidence of incomplete bolus clearance on 30% or more of swallows by impedance testing.
+
+Exclusion Criteria:
+
+* Hiatal hernia \> 2 cm (defined as longitudinal length measured endoscopically between the proximal margin of the gastric folds and the diaphragmatic pinch)
+* Esophagitis LA Grade C or D
+* Presence of troublesome atypical symptoms
+* Barrett's esophagus greater than 2 cm in length or with any dysplasia
+* Esophageal stricture or severe esophageal motility disorder
+* History of previous resective gastric or esophageal surgery, cervical spine fusion, Zenker's diverticulum, esophageal epiphrenic diverticulum, achalasia, scleroderma or dermatomyositis, eosinophilic esophagitis, cirrhosis or any other uncontrolled systemic disease
+
+  --. Active gastro-duodenal ulcer disease
+* Gastric outlet obstruction or stenosis
+* Gastroparesis or delayed gastric emptying confirmed by a four hour solid-phase gastric emptying study
+* Body Mass Index (BMI) \> 35
+* Pregnancy or plans for pregnancy within 12 months of the procedure
+* Portal hypertension and/or varices
+* New York Heart Association classification of III or IV.
+* Coagulation disorders
+* Intraprocedural determination of anatomical presentation which in the opinion of the surgeon does not allow safe performance of the procedure
+* Enrollment in another device or drug study that may confound result"
+excluded -> not_relevant,0.9732568064285886,35,NCT00004451,Randomized Study of the Effects of Glucose on Cognition in Healthy Young and Elderly People and Parkinson's Disease Patients,Parkinson Disease,"A 43-year-old woman, gravida 3 para 3, comes to the clinic complaining of recently painful menstrual cycles.  The patient's last menstrual period was 2 weeks ago. Urine β-hCG is negative. Menarche was at age 12, and menstrual periods occur every 28 days and lasts for 5 days.  She is sexually active with her husband and does not have pain with intercourse. BMI is 23 kg/m2 and Vital signs are normal.  On physical examination, the uterus is uniformly enlarged and tender. She is candidate for hysterectomy with the diagnosis of adenomyosis.","Inclusion Criteria:
+
+* Three groups of subjects are eligible for this study: Healthy young adults between ages 18 and 30; Healthy elderly adults between ages 60 and 90; AND Anyone diagnosed with Parkinson's disease
+
+Exclusion Criteria:
+
+* Prior surgery to remove part of the stomach
+* Diabetes, Addison's, or Cushing's diseases"
+excluded -> not_relevant,0.9614651421729864,35,NCT02644213,Evaluation of Physical and Cognitive Performance After Simulated Road March Combines Physical and Cognitive Load Using a Virtual Reality Environment,Physical Examination,"A 43-year-old woman, gravida 3 para 3, comes to the clinic complaining of recently painful menstrual cycles.  The patient's last menstrual period was 2 weeks ago. Urine β-hCG is negative. Menarche was at age 12, and menstrual periods occur every 28 days and lasts for 5 days.  She is sexually active with her husband and does not have pain with intercourse. BMI is 23 kg/m2 and Vital signs are normal.  On physical examination, the uterus is uniformly enlarged and tender. She is candidate for hysterectomy with the diagnosis of adenomyosis.","Inclusion Criteria:
+
+* aged 18-30
+* healthy civilians volunteers
+* with no background illnesses
+* with history of combat unit service in the IDF.
+* fit to perform 10 Km moderate march while carrying load.
+
+Exclusion Criteria:
+
+* The existence or suspicion of existing cardiac or respiratory disease.
+* Hypertension.
+* Diabetes.
+* Any muscles or skeleton condition.
+* Any hormonal disease or any other chronic illness that may inhibit participation in the experiment.
+* Infectious disease 3 days prior to the experiment."
+excluded -> not_relevant,0.9514833106037272,35,NCT04233762,Effect of Sex Hormone During the Menstrual Cycle on Capsaicin Evoked Cough Responses,Asthma,"A 43-year-old woman, gravida 3 para 3, comes to the clinic complaining of recently painful menstrual cycles.  The patient's last menstrual period was 2 weeks ago. Urine β-hCG is negative. Menarche was at age 12, and menstrual periods occur every 28 days and lasts for 5 days.  She is sexually active with her husband and does not have pain with intercourse. BMI is 23 kg/m2 and Vital signs are normal.  On physical examination, the uterus is uniformly enlarged and tender. She is candidate for hysterectomy with the diagnosis of adenomyosis.","Inclusion Criteria:
+
+1. Subjects must be aged between 18 to 35 years
+2. Have a diagnosis of atopic asthma (based on at least one positive skin prick test and methacholine PC20 ≤16 mg/ml)
+3. FEV1 ≥ 70% of predicted
+4. Demonstrate a cough response to capsaicin with a minimum of 3 coughs during the screening capsaicin challenge
+
+Exclusion Criteria:
+
+1. Subjects who are in a pollen season that affects their asthma
+2. Subjects who report allergies to capsaicin or bronchoconstrict at the end of the full dose capsaicin cough challenge and require short acting bronchodilator therapy (assess after visit 1)
+3. Subjects who do not display evidence of airway hyper-responsiveness (methacholine PC20\>16mg/ml) (assess after visit 1)
+4. Symptoms of upper respiratory tract infection in the last 1 month which have not resolved.
+5. Lower respiratory tract infection or pneumonia in the last 6 weeks.
+6. Current smoker or ex-smoker with ≥10 pack year smoking history and abstinence of ≤6 months
+7. Asthma exacerbation in the previous month requiring a start of inhaled or oral corticosteroids.
+8. Any asthma medication with the exception of infrequent (less than twice weekly) short-acting β2-agonist.
+9. Subjects who have changed asthma medication within the past 4 weeks prior to screening
+10. A previous asthma exacerbation requiring Intensive Care Unit admission.
+11. Significant other primary pulmonary disorders in particularly; pulmonary embolism, pulmonary hypertension, interstitial lung disease, lung cancer, cystic fibrosis, emphysema or bronchiectasis.
+12. Pregnancy or breast-feeding
+13. Use of ACE inhibitors
+14. Any centrally acting medication (opioids, gapapentin, pregabalin, amitriptyline) which in the view of the investigator could alter the sensitivity of the cough reflex
+15. History of psychiatric illness, drug or alcohol abuse which may interfere in the participation of the trial.
+16. History of current or previous anabolic steroid use in men.
+17. For the natural cycle group, the female patients must have regular (24 to 35 day) natural cycles and no oral contraceptive use for ≥6 months
+18. For female's taking the oral contraceptive pill they must be taking this ≥6 months
+19. Use of B-blockers
+20. Patients with clinically significant cardiovascular disease
+21. Patients with known allergy to any of the study medications or excipients
+22. Patients with a known potentially life threatening allergy (e.g. food allergy, stinging insect allergy), history of anaphylaxis, mastocytosis, angioedema"
+excluded -> not_relevant,0.9172977071559644,10,NCT04836091,"Acceptability, Feasibility and Preliminary Impact of OurPlan, an mHealth HIV Prevention Intervention for Male Couples",HIV/AIDS,"A 19-year-old girl comes to the clinic due to a left wrist mass.  She noticed swelling on the top of her wrist about 4 months ago and came to the clinic due to cosmetic concerns.  Examination shows a nontender, rounded mass on the dorsal wrist that transilluminates with a penlight. Vital signs are normal. The patient needs to type on her computer almost all day. She is left-handed. She does not smoke or use illicit drugs. She is in sexual relationship with two male partners and uses condoms.","Inclusion Criteria for both partners of the male couple:
+
+* self-reported that currently self-identifies as a male
+* self-reported in a sexual relationship with another self-identified male
+* self-reported relationship length between 1 and 12 months
+* self-reported anal sex with relationship partner in past 2 months
+* owns and uses an Internet-connected smartphone or tablet
+* resides in the U.S.
+* self-reported ability to read and understand English-language
+
+Exclusion Criteria:
+
+* Does not meet one or more the inclusion criteria"
+excluded -> not_relevant,0.9079611742228576,2,NCT03998098,A Single Center Study to Demonstrate the Safety and Performance of Lifelight® First Software Application,Vital Signs,"A 32-year-old woman comes to the hospital with vaginal spotting.  Her last menstrual period was 10 weeks ago. She has regular menses lasting for 6 days and repeating every 29 days. Medical history is significant for appendectomy and several complicated UTIs. She has multiple male partners, and she is inconsistent with using barrier contraceptives. Vital signs are normal.  Serum β-hCG level is 1800 mIU/mL, and a repeat level after 2 days shows an abnormal rise to 2100 mIU/mL.  Pelvic ultrasound reveals a thin endometrium with no gestational sac in the uterus.","Inclusion Criteria:
+
+1. Subject is informed and has been given ample time and opportunity to think about his/her participation and has given his/her written informed consent
+2. Subject is ≥18 years of age
+3. Subject's health status: individual is considered to be healthy (hypertension and hypotension is permissible. Other stable diseases at the time of testing are also permissible)
+4. Subject is capable of undergoing controlled hypoxaemia to the levels called for the in the protocol with minimal medical risk (unless only participating in the blood pressure study).
+
+Exclusion Criteria:
+
+1. Subject cannot expose their face fully for a reading to be taken
+2. Subject is unable to give informed consent
+3. Subject is outside of the specified age range
+4. Subject has already taken part in the study (all 4 sub studies)
+5. Subject with significant irregular heart rhythm or any disease that might affect the results of the study
+6. Subject is not capable of undergoing controlled hypoxia and would be placed at undue medical risk if this occurred
+7. Subject has any contraindications identified that would deem them unsuitable to take part"
+excluded -> not_relevant,0.902353654947562,32,NCT03284710,Safety and Immunogenicity of Clade C ALVAC and gp120 HIV Vaccine,HIV Infections,"A 30-year-old man who is a computer scientist came to the clinic with the lab result stating azoospermia.  The patient is sexually active with his wife and does not use any contraception methods.  They have been trying to conceive for the past year with no success.  The patient has a past medical history of recurrent pneumonia, shortness of breath, and  persistent cough that produces large amounts of thick sputum. The patient had multiple lung infections during childhood. He does not smoke, use illicit drugs or alcohol.  The patient has no history of other medical conditions including allergies or any kind of surgery.  On physical examination, the digits show clubbing.  An ultrasound shows bilateral absence of the vas deferens, and FEV1 was 75% on the respiratory function test.","Inclusion Criteria:
+
+General and Demographic Criteria
+
+1. Age of 18 to 40 years
+2. Access to a participating HVTN CRS and willingness to be followed for the planned duration of the study
+3. Ability and willingness to provide informed consent
+4. Assessment of understanding: volunteer demonstrates understanding of this study; completes a questionnaire prior to first vaccination with verbal demonstration of understanding of all questionnaire items answered incorrectly
+5. Agrees not to enroll in another study of an investigational research agent
+6. Good general health as shown by medical history, physical exam, and screening laboratory tests
+
+   HIV-Related Criteria:
+7. Willingness to receive HIV test results
+8. Willingness to discuss HIV infection risks and amenable to HIV risk reduction counseling.
+9. Assessed by the clinic staff as being at ""low risk"" for HIV infection and committed to maintaining behavior consistent with low risk of HIV exposure through the last required protocol clinic visit.
+
+   Laboratory Inclusion Values
+
+   Hemogram/Complete blood count (CBC)
+10. Hemoglobin ≥ 11.0 g/dL for volunteers who were born female, ≥ 13.0 g/dL for volunteers who were born male
+11. White blood cell count = 3,300 to 12,000 cells/mm\^3
+12. Total lymphocyte count ≥ 800 cells/mm\^3
+13. Remaining differential either within institutional normal range or with site physician approval
+14. Platelets = 125,000 to 550,000/mm\^3
+
+    Chemistry
+15. Chemistry panel: ALT, AST, and ALP \< 1.25 times the institutional upper limit of normal; creatinine ≤ institutional upper limit of normal.
+
+    Virology
+16. Negative HIV-1 and -2 blood test: Sites may use locally available assays that have been approved by HVTN Laboratory Operations.
+17. Negative Hepatitis B surface antigen (HBsAg)
+18. Negative anti-Hepatitis C virus antibodies (anti-HCV), or negative HCV polymerase chain reaction (PCR) if the anti-HCV is positive Urine
+19. Normal urine:
+
+    * Negative urine glucose, and
+    * Negative or trace urine protein, and
+    * Negative or trace urine hemoglobin (if trace hemoglobin is present on dipstick, a microscopic urinalysis with red blood cells levels within institutional normal range).
+
+    Reproductive Status
+20. Volunteers who were born female: negative serum or urine beta human chorionic gonadotropin (β-HCG) pregnancy test performed prior to vaccination on the day of initial vaccination. Persons who are NOT of reproductive potential due to having undergone total hysterectomy or bilateral oophorectomy (verified by medical records), are not required to undergo pregnancy testing.
+21. Reproductive status: A volunteer who was born female must:
+
+    * Agree to consistently use effective contraception for sexual activity that could lead to pregnancy from at least 21 days prior to enrollment through the last required protocol clinic visit. Effective contraception is defined as using condoms (male or female), or diaphragm or cervical cap, PLUS 1 of the following methods: Intrauterine device (IUD), Hormonal contraception (in accordance with Republic of South Africa: National Contraception Clinical Guidelines), successful vasectomy in the male partner (considered successful if a volunteer reports that a male partner has \[1\] documentation of azoospermia by microscopy, or \[2\] a vasectomy more than 2 years ago with no resultant pregnancy despite sexual activity postvasectomy); or any other contraceptive method approved by the HVTN 107 Protocol Safety Review Team
+    * Or not be of reproductive potential, such as having reached menopause (no menses for 1 year) or having undergone hysterectomy, bilateral oophorectomy, or tubal ligation;
+    * Or be sexually abstinent.
+22. Volunteers who were born female must also agree not to seek pregnancy through alternative methods, such as artificial insemination or in vitro fertilization until after the last required protocol clinic visit
+
+    Other
+23. Volunteers who were born female consenting to provide cervical samples: pap smear within the 3 years prior to enrollment, with the latest result reported as normal or ASCUS (atypical squamous cells of undetermined significance); for those 21 years and older that have not had a pap smear within the last 3 years prior to enrollment, must be willing to undergo a pap smear with the result reported as normal or ASCUS prior to sample collection.
+
+Exclusion Criteria:
+
+General
+
+1. Blood products received within 120 days before first vaccination
+2. Investigational research agents received within 30 days before first vaccination
+3. Body mass index (BMI) ≥ 40; or BMI ≥ 35 with 2 or more of the following: systolic blood pressure \> 140 mm Hg, diastolic blood pressure \> 90 mm Hg, current smoker, known hyperlipidemia
+4. Intent to participate in another study of an investigational research agent or any other study that requires non-HVTN HIV antibody testing during the planned duration of the HVTN 107 study
+5. Pregnant or breastfeeding
+
+   Vaccines and other Injections
+6. HIV vaccine(s) received in a prior HIV vaccine trial. For volunteers who have received control/placebo in an HIV vaccine trial, the HVTN 107 PSRT will determine eligibility on a case-by-case basis.
+7. Non-HIV experimental vaccine(s) received within the last 5 years in a prior vaccine trial. Exceptions may be made for vaccines that have subsequently undergone licensure in a volunteer's country of residence. For volunteers who have received control/placebo in an experimental vaccine trial, the HVTN 107 PSRT will determine eligibility on a case-by-case basis. For volunteers who have received an experimental vaccine(s) greater than 5 years ago, eligibility for enrollment will be determined by the HVTN 107 PSRT on a case-by-case basis.
+8. Live attenuated vaccines other than influenza vaccine received within 30 days before first vaccination or scheduled within 14 days after injection (eg, measles, mumps, and rubella \[MMR\]; oral polio vaccine \[OPV\]; varicella; yellow fever)
+9. Influenza vaccine or any vaccines that are not live attenuated vaccines and were received within 14 days prior to first vaccination (eg, tetanus, pneumococcal, Hepatitis A or B)
+10. Allergy treatment with antigen injections within 30 days before first vaccination or that are scheduled within 14 days after first vaccination
+
+    Immune System
+11. Immunosuppressive medications received within 168 days before first vaccination. (Not exclusionary: \[1\] corticosteroid nasal spray; \[2\] inhaled corticosteroids; \[3\] topical corticosteroids for mild, uncomplicated dermatitis; or \[4\] a single course of oral/parenteral corticosteroids at doses \< 2 mg/kg/day and length of therapy \< 11 days with completion at least 30 days prior to enrollment.)
+12. Serious adverse reactions to vaccines or to vaccine components such as eggs, egg products, or neomycin, including history of anaphylaxis and related symptoms such as hives, respiratory difficulty, angioedema, and/or abdominal pain. (Not excluded from participation: a volunteer who had a nonanaphylactic adverse reaction to pertussis vaccine as a child.)
+13. Immunoglobulin received within 60 days before first vaccination
+14. Autoimmune disease
+15. Immunodeficiency
+
+    Clinically significant medical conditions
+16. Untreated or incompletely treated syphilis infection
+17. Clinically significant medical condition, physical examination findings, clinically significant abnormal laboratory results, or past medical history with clinically significant implications for current health. A clinically significant condition or process includes but is not limited to:
+
+    * A process that would affect the immune response,
+    * A process that would require medication that affects the immune response,
+    * Any contraindication to repeated injections or blood draws,
+    * A condition that requires active medical intervention or monitoring to avert grave danger to the volunteer's health or well-being during the study period,
+    * A condition or process for which signs or symptoms could be confused with reactions to vaccine, or
+    * Any condition specifically listed among the exclusion criteria below.
+18. Any medical, psychiatric, occupational, or other condition that, in the judgment of the investigator, would interfere with, or serve as a contraindication to, protocol adherence, assessment of safety or reactogenicity, or a volunteer's ability to give informed consent
+19. Psychiatric condition that precludes compliance with the protocol. Specifically excluded are persons with psychoses within the past 3 years, ongoing risk for suicide, or history of suicide attempt or gesture within the past 3 years.
+20. Current anti-tuberculosis (TB) prophylaxis or therapy
+21. Asthma other than mild, well-controlled asthma. (Symptoms of asthma severity as defined in the most recent National Asthma Education and Prevention Program (NAEPP) Expert Panel report).
+
+    Exclude a volunteer who:
+    * Uses a short-acting rescue inhaler (typically a beta 2 agonist) daily, or
+    * Uses moderate/high dose inhaled corticosteroids, or
+    * In the past year has either of the following:
+
+      * Greater than 1 exacerbation of symptoms treated with oral/parenteral corticosteroids;
+      * Needed emergency care, urgent care, hospitalization, or intubation for asthma.
+22. Diabetes mellitus type 1 or type 2, including cases controlled with diet alone. (Not excluded: history of isolated gestational diabetes.)
+23. Thyroidectomy, or thyroid disease requiring medication during the last 12 months
+24. Hypertension:
+
+    * If a person has been found to have elevated blood pressure or hypertension during screening or previously, exclude for blood pressure that is not well controlled. Well-controlled blood pressure is defined as consistently ≤ 140 mm Hg systolic and ≤ 90 mm Hg diastolic, with or without medication, with only isolated, brief instances of higher readings, which must be ≤ 150 mm Hg systolic and ≤ 100 mm Hg diastolic. For these volunteers, blood pressure must be ≤ 140 mm Hg systolic and ≤ 90 mm Hg diastolic at enrollment.
+    * If a person has NOT been found to have elevated blood pressure or hypertension during screening or previously, exclude for systolic blood pressure ≥ 150 mm Hg at enrollment or diastolic blood pressure ≥ 100 mm Hg at enrollment.
+25. Bleeding disorder diagnosed by a doctor (eg, factor deficiency, coagulopathy, or platelet disorder requiring special precautions)
+26. Malignancy (Not excluded from participation: Volunteer who has had malignancy excised surgically and who, in the investigator's estimation, has a reasonable assurance of sustained cure. or who is unlikely to experience recurrence of malignancy during the period of the study)
+27. Seizure disorder: History of seizure(s) within past three years. Also exclude if volunteer has used medications in order to prevent or treat seizure(s) at any time within the past 3 years.
+28. Asplenia: any condition resulting in the absence of a functional spleen
+29. History of hereditary angioedema, acquired angioedema, or idiopathic angioedema."
+excluded -> not_relevant,0.8754763717156332,2,NCT04531644,Double Stimulation in Women With Low Prognosis in ART,Assisted Reproductive Techniques,"A 32-year-old woman comes to the hospital with vaginal spotting.  Her last menstrual period was 10 weeks ago. She has regular menses lasting for 6 days and repeating every 29 days. Medical history is significant for appendectomy and several complicated UTIs. She has multiple male partners, and she is inconsistent with using barrier contraceptives. Vital signs are normal.  Serum β-hCG level is 1800 mIU/mL, and a repeat level after 2 days shows an abnormal rise to 2100 mIU/mL.  Pelvic ultrasound reveals a thin endometrium with no gestational sac in the uterus.","Inclusion Criteria:
+
+* Age ≤ 40.
+* AMH ≥ 0.3 ng/ml and ≤ 1.2 ng/ml.
+* OR 3 ≤ AFC ≤7.
+* Normal shape of uterus (based on ultrasound).
+* Body mass index within 28 - 37 kg/m2
+
+Exclusion Criteria:
+
+* Asherman's syndrome.
+* Endometriosis.
+* Leiomyomas distorting the endometrium
+* Sperm extracted from surgical procedures (i.e. PESA, TESE).
+* Patients refuse to continue participating in the study.
+* Patients injected with wrong dose of gonadotropins during the treatment.
+* Serious complications or accidents arise forcing the patients to discontinue the treatments.
+* Ovarian surgery
+* Previous chemotherapy or pelvic irradiation"
+excluded -> not_relevant,0.8417175982377418,10,NCT00873262,Evaluation of Safety/Efficacy of Diagnostic Skin Test Panel and Desensitization Hormone Kit for Treatment of Premenstrual Syndrome (PMS),Premenstrual Syndrome,"A 19-year-old girl comes to the clinic due to a left wrist mass.  She noticed swelling on the top of her wrist about 4 months ago and came to the clinic due to cosmetic concerns.  Examination shows a nontender, rounded mass on the dorsal wrist that transilluminates with a penlight. Vital signs are normal. The patient needs to type on her computer almost all day. She is left-handed. She does not smoke or use illicit drugs. She is in sexual relationship with two male partners and uses condoms.","Inclusion Criteria:
+
+1. Person is over the age of 20 but not older than age 45.
+2. Person is willing to participate as evidenced by signing the written informed consent form.
+3. Suffers from known dominant severe symptom of breast swelling and tenderness (level 7-10 according to standard scale of PMS symptoms severity)
+4. Other severe symptoms of Premenstrual syndrome (based on WHO and ACOG criteria). This may include one or more of PMS symptoms with level 7-10 according to standard scale of PMS symptoms severity.
+5. At work, school, home, or in daily routine, at least one of the PMS symptoms caused reduction of productivity or inefficiency
+6. At least one of the PMS symptoms caused avoidance of or less participation in hobbies or social activities
+7. At least one of the PMS symptoms interfere with relationships with others
+
+   * Timing of PMS symptom(s): during the 14 days prior to onset of menstrual flow (rather than spotting) and up to 5 days during the menstrual flow.
+   * Pattern and length of PMS symptomatic period: minimum of 2 days, up to 14 days.
+   * For PMS diagnosis two out of last three consecutive menstrual cycles were monitored by daily monitoring of symptoms.
+   * Timing and length of asymptomatic phase: day 6 to at least day 10 of the menstrual cycle.
+   * Cyclicity - presentation of the 'off-on' phenomenon: there should be a clear shift from no PMS symptoms to PMS symptoms.
+   * Reliable non hormonal contraception.
+
+Exclusion Criteria:
+
+1. Pregnant or lactating woman
+2. Oral contraceptives during last three months, including hormonal IUD (trade name mirena).
+3. Serious health problems.
+4. Unexplained menstrual disorders.
+5. Treated by hormones (estrogen and progesterone)."
+excluded -> not_relevant,0.8261733371563128,48,NCT04406519,Evaluation of Static Postural Balance in Children With Hemophilia and Its Relationship With Joint Health,Hemophilia; Arthropathy of Knee; Arthropathy of Ankle or Foot,A 20-year-old man comes to the emergency due to bleeding after a tooth extraction.  The bleeding has persisted for approximately 30 minutes despite constant direct pressure.  He is a known case of Hemophilia type A treated with FVIII. Blood pressure is 95/60 mm Hg and pulse is 105/min. His weight is 70 Kg. Family history is positive for Hemophilia type A in his maternal uncle. He also has a lipoma on his left arm which he plans to remove surgically. His FVIII activity is 40%.,"Inclusion Criteria:
+
+* Aged 6 to 18 years
+* Participants do not perform regular physical activity and sports.
+* For hemophilia group who developed hemophilic arthropathy in at least one of the lower limb joints due to severe hemophilia (total lower limb hemophilia joint health score ≥3).
+* For hemophilia group patients to be receiving prophylaxis but have no major bleeding that could affect the musculoskeletal system in the past two weeks
+
+Exclusion Criteria:
+
+* Have any auditory and visual impairment
+* Undergo any orthopedic injuries including lower limb
+* Have any neurological or cognitive disorders"
+excluded -> not_relevant,0.8175745706543603,35,NCT01546454,Relationship Between the Menstrual Cycle and Heart Disease in Women,Coronary Heart Disease,"A 43-year-old woman, gravida 3 para 3, comes to the clinic complaining of recently painful menstrual cycles.  The patient's last menstrual period was 2 weeks ago. Urine β-hCG is negative. Menarche was at age 12, and menstrual periods occur every 28 days and lasts for 5 days.  She is sexually active with her husband and does not have pain with intercourse. BMI is 23 kg/m2 and Vital signs are normal.  On physical examination, the uterus is uniformly enlarged and tender. She is candidate for hysterectomy with the diagnosis of adenomyosis.","Inclusion Criteria:
+
+* Normal menstrual cycles of 25-35 days in length for at least previous 3 cycles
+* 21-40 years of age
+* BMI \> 18, \< 30
+* Serum P4 \> 9 ng/ml on single sample collected between days 18-25 of self-reported menstrual cycle
+* Flexible schedule allowing morning blood draws on less than 48 hour notice
+* In good general health
+* Commit to remain on stable diet during study period (no changes to normal dietary habits)
+* Commit to using non-hormonal contraceptive methods during study period except those prescribed in the experimental protocol
+* No objections to taking study drugs
+
+Exclusion Criteria:
+
+* Oral contraceptive use or other hormone supplement within the preceding 2 months
+* Long-acting hormonal contraceptive use in the past 12 months (e.g., Depo-Provera®)
+* Contraindications to study drugs
+* Current or past pregnancy within the previous 6 months or currently trying to conceive
+* Desiring to conceive in the next 8 months
+* Breastfeeding in the past 2 months
+* Diagnosed Diabetes or Metabolic Syndrome
+* Current or previous use of cholesterol lowering drugs within the preceding 12 months
+* Diagnosed Polycystic Ovary Syndrome
+* History of, or self-reported, substance abuse
+* Smoker
+* Previous infertility treatment excluding male factor issues
+* Use of an investigational drug within the past 2 months"
+excluded -> not_relevant,0.7979059530115112,20,NCT03352362,"Comparison of the Effect of Propacetamol, Ibuprofen or Their Combination on Postoperative Pain and Quality of Recovery After Laparoscopic Hernia Repair in Children",Inguinal Hernia,"A 49-year-old man comes to the office because of the bulging in his groin.  Physical examination shows a swelling above the inguinal ligament. When the patient is asked to cough, the size of the bulge increases.  His medical history is significant for mild dyslipidemia, which is under control by lifestyle modifications. He does not smoke, but drinks alcohol occasionally. His vital signs and other physical examinations are unremarkable. He is referred to a surgeon and scheduled to undergo elective laparoscopic hernia repair.","Inclusion Criteria:
+
+* scheduled to undergo laparoscopic inguinal hernia surgery
+* American Society of Anesthesiologists physical status classification 1 or 2
+* Children aged 6 months to 6 years
+
+Exclusion Criteria:
+
+* history of Gastrointestinal bleeding
+* history or laboratory finding of suspected renal or hepatic dysfunction
+* bronchial asthma
+* bleeding disorder
+* hypersensitivity to NSAID or propacetamol
+* disagreement of investigation
+* The researcher determines that participation is inappropriate due to other reasons."
+excluded -> not_relevant,0.7882724317474362,32,NCT00448851,Study of Dust Mite Inhalation in Humans,Mild Asthma; Allergy,"A 30-year-old man who is a computer scientist came to the clinic with the lab result stating azoospermia.  The patient is sexually active with his wife and does not use any contraception methods.  They have been trying to conceive for the past year with no success.  The patient has a past medical history of recurrent pneumonia, shortness of breath, and  persistent cough that produces large amounts of thick sputum. The patient had multiple lung infections during childhood. He does not smoke, use illicit drugs or alcohol.  The patient has no history of other medical conditions including allergies or any kind of surgery.  On physical examination, the digits show clubbing.  An ultrasound shows bilateral absence of the vas deferens, and FEV1 was 75% on the respiratory function test.","Inclusion Criteria:
+
+1. A history of episodic wheezing, chest tightness, or shortness of breath consistent with asthma, or physician diagnosed asthma.
+2. Specific allergy to house dust mite Dermatophagoides farinae confirmed by positive immediate skin test response.
+3. Provocative concentration of methacholine of 10 mg/ml or less producing a 20% fall in FEV1 (PC20 methacholine) by the method used in a separate screening protocol (98-CEMLB-293) that is already approved by the UNC IRB.
+4. FEV1 of at least 80% of predicted and FEV1/FVC ratio of at least .70 (without use of bronchodilating medications for 12 hours), consistent with lung function of persons with mild episodic or mild persistent asthma.
+
+Exclusion Criteria:
+
+1. Any chronic medical condition considered by the PI as a contraindication to the exposure study including significant cardiovascular disease, diabetes requiring medication, chronic renal disease, or chronic thyroid disease.
+2. Subjects with a history of immunologic disease, or undergoing therapeutic immune suppression for cancer or other diseases.
+3. Physician directed emergency treatment for an asthma exacerbation within the preceding 12 months.
+4. Use of systemic steroid therapy within the preceding 12 months for asthma or the following asthma symptoms; cough, wheeze, shortness of breath.
+5. Use of inhaled steroids, cromolyn or leukotriene inhibitors (Montelukast or Zafirlukast) within the past month (except for use of cromolyn exclusively prior to exercise).
+6. Use of daily theophylline within the past month.
+7. Use of medications that might alter the response to methacholine or antigen challenge including anti-inflammatory and anti-histamine agents within one week of challenge.
+8. Subjects using tricyclic antidepressants such as doxepin and MAO inhibitors.
+9. Subjects using beta-adrenergic blockers or any other medications known to interfere with the treatment of anaphylaxis.
+10. Inability to withhold inhaled or oral bronchodilating medications for 12 hours prior to allergen challenge.
+11. Pregnancy (positive urine pregnancy test at the baseline visit) or nursing a baby. Pregnant women are excluded due to the risk of fetal exposure to radiation.
+12. Women of child bearing potential who are not using dependable contraception (such as birth control pill, IUD, estrogen patches) or who are not completely abstinent.
+13. Cigarette smoking \>0.5 packs per week within the past 12 months.
+14. Nighttime symptoms of cough or wheeze greater than 1x/week at baseline (not during a clearly recognized viral induced asthma exacerbation) which would be characteristic of a person of moderate or severe persistent asthma as outlined in the current NHLBI guidelines for diagnosis and management of asthma.
+15. Exacerbation of asthma more than 2x/week which would be characteristic of a person of moderate or severe persistent asthma as outlined in the current NHLBI guidelines for diagnosis and management of asthma.
+16. Daily requirement for albuterol due to asthma symptoms (cough, wheeze, chest tightness) which would be characteristic of a person of moderate or severe persistent asthma as outlined in the current NHLBI guidelines for diagnosis and management of asthma. (Not to include prophylactic use of albuterol prior to exercise).
+17. Viral upper respiratory tract infection within 4 weeks of challenge.
+18. Any acute infection requiring antibiotics within 2 weeks of challenge (or 4 weeks in the case of azithromycin due to the prolonged half-life).
+19. Participating in any study utilizing an investigational agent within 4 weeks of this challenge."
+excluded -> not_relevant,0.7817103325691924,1,NCT00144391,Testosterone Gel Applied to Women With Pituitary Gland Problems,Panhypopituitarism,"A 19-year-old male came to clinic with some sexual concern.  He recently engaged in a relationship and is worried about the satisfaction of his girlfriend. He has a ""baby face"" according to his girlfriend's statement and he is not as muscular as his classmates.  On physical examination, there is some pubic hair and poorly developed secondary sexual characteristics. He is unable to detect coffee smell during the examination, but the visual acuity is normal. Ultrasound reveals the testes volume of 1-2 ml. The hormonal evaluation showed serum testosterone level of 65 ng/dL with low levels of GnRH.","Inclusion Criteria:
+
+* Women age 18-55
+* Hypopituitarism with central adrenal and/or gonadal deficiencies. To qualify patients will need to have either 1 or 2 and they need to have 3:
+
+  1. To diagnose central adrenal deficiency, patients not on glucocorticoid replacement will have an insulin tolerance test (ITT) (patients with cardiovascular disease will be excluded) in which 0.1U/kg of insulin will be given by iv and a peak cortisol value of less than 20ug/dl, associated with a glucose level of less than 40mg/dL will be considered consistent with central adrenal insufficiency. Patients on glucocorticoid replacement will be evaluated by examining their prior workup and if it is determined that they had evidence of central adrenal deficiency, an ITT will not be required to document central adrenal deficiency (an ITT will still be performed to determine GH deficiency).
+  2. To diagnose central gonadal deficiency, patients will be asked if they had amenorrhea or oligomenorrhea prior to estrogen replacement. An FAH of less than 5 MIU/ML will be used to confirm that they have central and not primary gonadal deficiency. In select patients in which the diagnosis of central gonadal deficiency is unclear, we may perform an LHRH stimulation test, in which 100 ug iv of LHRH (Factrel) will be given and a peak LH response of less than 15 MIU/ML will be considered consistent with central gonadotropin insufficiency.
+  3. Serum testosterone level on transdermal estrogen replacement of less than 20 ng/dL or free testosterone of less than 1.5 pg/ml.
+* No other significant medical condition
+* Weight between 80 and 150% of ideal body weight
+* Able to provide informed consent
+* All races and ethnicities
+* All patients regardless of marital status and relationship status.
+
+Exclusion Criteria:
+
+* Physical disabilities that would prevent them from participating in the study.
+* Current use of testosterone or other androgenic steroids. Patients who are taking testosterone, DHEA or other androgen precursors will discontinue these medications/supplements three months prior to the study.
+* Significant cardiopulmonary disease (prior myocardial infarction causing ventricular dysfunction, angina, arrhythmias, congestive heart failure, valvular problem), venous thrombotic event (pulmonary embolism or deep vein thrombosis), renal disease (creatinine greater than 1.5 mg/dL), diabetes mellitus on insulin, uncontrolled hypertension, malignancy (other than basal cell skin carcinoma) or major psychiatric disease. Patients with depression or anxiety on a stable dose of medication will be allowed to enroll.
+* Current abuse of illicit drugs or heavy ethanol use.
+* History of breast cancer or abnormal mammogram at entry. If patients with an abnormal mammogram or PAP smear are appropriately evaluated and found not to have cancer, they will be allowed to participate in the study.
+* Those with significant liver function abnormalities defined as SGOT, SGPT or alkaline phosphatase value of greater than one and one-half the upper limit of normal in our Clinical Pathology Laboratory or serum bilirubin levels of greater than 2 mg/dL will be excluded.
+* Those with history of hyperandrogenic disorders such as hirsutism and polycystic ovary disease will be excluded. These conditions are rare in women with hypopituitarism. Testosterone administration to these patients may exacerbate the underlying disorder.
+* Women who are pregnant, seeking to become pregnant in the next 6 months, or breast-feeding.
+* Those who have previously experienced intolerance to other transdermal systems or gels
+* Drugs known to alter testosterone production such as megace or ketoconazole.
+* Patients with untreated hyperprolactinemia or active Cushing's disease. Patients with treated prolactinoma or Cushing's disease will be allowed to participate in the study.
+* Hematocrit of greater than 50%
+* Male sex
+* Not willing to answer all questions on surveys
+* EKG showing ischemia or prior myocardial infarction
+* Patients with extensive brain surgery, severe head injury, brain tumors or other conditions that profoundly affect CNS function.
+* Patients not willing to be placed on a standardized hormonal replacement regimen including transdermal estrogen and growth hormone."
+excluded -> not_relevant,0.7812916890259457,6,NCT02807077,"PK of Pacritinib in Patients With Mild, Moderate, Severe Renal Impairment and ESRD Compared to Healthy Subjects",Myelofibrosis,"A 61-year-old man comes to the clinic due to nonproductive cough and progressive dyspnea.  The patient's medical conditions include hypertension, hypercholesteremia and peptic ulcer disease.  He smokes 2 packs of cigarettes daily for the past 30 years.  On examination, there are decreased breath sounds and percussive dullness at the base of the left lung.  Other vital signs are normal. Abdomen is soft without tenderness. CT scan shows a left-sided pleural effusion and nodular thickening of the pleura. The plural fluid was bloody on thoracentesis. Biopsy shows proliferation of epithelioid-type cells with very long microvilli.","Inclusion Criteria:
+
+All Study Participants
+
+1. Male and/or female participants aged 18 to 85 years (inclusive)
+2. Male, non-fertile female or female of childbearing potential using a medically approved birth control method
+
+   * Females must be non-pregnant and non-lactating, and females not of childbearing potential must be postmenopausal for at least 1 year or surgically sterile (e.g., tubal ligation, hysterectomy) for at least 90 days, or agree to use contraception from the time of signing the informed consent or 10 days prior to Check-in (Day -1) until 30 days after Study Completion. One of the following forms of contraception must be used from the time of signing the informed consent or 10 days prior to Check-in (Day -1) until 14 days after the final dose administration: non-hormonal intrauterine device (IUD) with spermicide; female condom with spermicide; contraceptive sponge with spermicide; intravaginal system (e.g.,NuvaRing®); diaphragm with spermicide; cervical cap with spermicide; male sexual partner who agrees to use a male condom with spermicide; sterile sexual partner; or abstinence. Oral, implantable, transdermal, or injectable contraceptives may not be used from the time of signing the informed consent or 10 days prior to Check-in (Day -1) until 14 days after the final dose administration. For all females, the pregnancy test result must be negative at Screening and Check-in (Day -1)
+   * Males will be sterile, or completely abstain from sexual intercourse, or agree to use, from Check-in (Day -1) until 90 days following Study Completion/ET, one of the following approved methods of contraception: male condom with spermicide; sterile sexual partner; or use by female sexual partner of an IUD with spermicide; a female condom with spermicide; a contraceptive sponge with spermicide; an intravaginal system; a diaphragm with spermicide; a cervical cap with spermicide; or oral, implantable, transdermal, or injectable contraceptives. Participants will refrain from sperm donation from Check-in (Day -1) until 90 days following Study Completion
+3. Body mass index (BMI) 18-33kg/m2 (inclusive) at Screening
+4. Negative test for selected drugs of abuse (including alcohol) at Screening and at Check-in (Day - 1) for Groups 1-3 and 5. Negative test for selected drugs of abuse (including alcohol) is only required at Screening in Group 4
+5. Negative hepatitis panel (including hepatitis B surface antigen \[HBsAg\] and hepatitis C virus antibody \[anti HCV\]) and negative human immunodeficiency virus (HIV) antibody screens
+6. Able to communicate well with the investigator, to understand and comply with the requirements of the study. Understand and sign the written informed consent. Legal authorized representatives are not permitted
+
+   Patients with Renal Impairment Only
+
+   In addition to the inclusion criteria specified for ""All Study Participants"" above, patients with renal impairment must meet the following criteria:
+7. Have stable renal disease without evidence of progressive renal disease (i.e. no known significant change of eGFR for 12 weeks)
+
+   * mild renal impairment: eGFR 60-89 mL/min/1.73 m2
+   * moderate renal impairment: eGFR 30-59 mL/min/1.73 m2
+   * severe renal impairment: CrCl from eGFR 15-29 mL/min/1.73 m2
+   * ESRD: requiring dialysis and have been on a stable dialysis regimen for at least 6 months
+
+   Renal function will be determined from Screening serum creatinine value using the MDRD Study equation
+8. Vital signs (after 5 minutes resting measured in the supine position) within the following ranges as guidance for the Investigator:
+
+   * oral body temperature between 35.0-37.8 °C
+   * systolic blood pressure, 95-180 mm Hg
+   * diastolic blood pressure, 55-95 mm Hg
+   * pulse rate, 50-95 bpm
+
+   Blood pressure and pulse will be taken again in a standing position. After 3 minutes standing, there shall be no more than a 20 mm Hg drop in systolic or 10 mm Hg drop in diastolic blood pressure associated with symptomatic postural hypotension
+
+   Healthy Subjects Only
+
+   In addition to the inclusion criteria specified for ""All Study Participants"" above, healthy subjects must meet the following criteria:
+9. No history or clinical manifestation of clinically significant cardiovascular, pulmonary, hepatic, renal, hematologic, gastrointestinal (e.g., celiac disease, peptic ulcer, gastro esophageal reflux, inflammatory bowel disease), metabolic, allergic, dermatological, neurological, or psychiatric disorder (as determined by the Investigator; appendectomy and cholecystectomy are not considered to be clinically significant disease)
+10. Normal renal function, eGFR ≥90 mL/min/1.73m2 (determined by Screening serum creatinine using the MDRD Study equation)
+11. Matched with all enrolled patients with renal impairment for age classes in the 0-25, 26-50, 51-75, and 76-100 percentiles of age distribution
+12. Matched with all enrolled patients with renal impairment for weight (BMI) classes in the 0-25, 26-50, 51-75, and 76-100 percentiles of BMI distribution
+13. Matched according to the sex distribution of all enrolled patients with renal impairment
+14. Vital signs (after 5 minutes resting measured in the supine position) within the following ranges as guidance for the Investigator:
+
+    * oral body temperature between 35.0-37.5 °C
+    * systolic blood pressure, 90-160 mm Hg
+    * diastolic blood pressure, 50-100 mm Hg
+    * pulse rate, 45-90 bpm
+
+Blood pressure and pulse will be taken again in a standing position. After 3 minutes standing, there shall be no more than a 20 mm Hg drop in systolic or 10 mm Hg drop in diastolic blood pressure associated with symptomatic postural hypotension
+
+Exclusion Criteria:
+
+All Study Participants
+
+Participants meeting any of the following criteria will be excluded from entry into or continuation in the study unless sponsor approval is obtained:
+
+1. Pregnant or lactating female
+2. Renal transplant at any time
+3. Liver cirrhosis or a positive Hepatitis B surface antigen (HBsAg) or Hepatitis C antibody test result
+4. History of immunodeficiency diseases, including a positive HIV antibody test result
+5. Acute renal failure
+6. History of chronic or recurrent urinary tract infection active within the past 30 days
+7. History of pelvic irradiation within the past 30 days
+8. Alcohol related hepatic disease
+9. History of malignancy except the following: cancers determined to be cured or in remission for ≥5 years, curatively resected basal cell or squamous cell skin cancers, cervical cancer in situ, or resected colonic polyps
+10. Any of the following within the past 6 months:
+
+    * myocardial infarction (MI) (if the Screening ECG reveals patterns consistent with a MI and the date of the event cannot be determined, then the subject can enter the study at the discretion of the Investigator and/or local medical monitor, with sponsor's permission)
+    * coronary artery bypass surgery or percutaneous coronary intervention
+    * unstable angina or stroke
+11. Past medical history of clinically significant ECG abnormalities, presence of an abnormal ECG (which in the Investigator's opinion is clinically significant), QTcF\>450 msec, or has concomitant conditions that increase risk for QTc interval prolongation (e.g., heart failure, hypokalemia \[defined as serum potassium \<3.0mEq/L that is persistent and refractory to correction\], or family history of long QT interval syndrome)
+12. History of significant hypersensitivity, intolerance, or allergy to any drug compound, food, or other substance, unless approved by the Investigator
+13. Any medical or surgical conditions that might significantly interfere with the gastrointestinal absorption, distribution, metabolism, or excretion of the investigational drug. This includes any history of a significant disease of the gastrointestinal tract, pancreas, liver, kidneys, and/or blood-forming organs. It does not include appendectomy, cholecystectomy, hernia repair, or underlying renal disease or abnormalities that occur as a direct result of renal disease in the renal impairment patients or abnormalities that occur as a direct result of renal disease
+14. History of drug or alcohol abuse within the last 6 months, or evidence of recent drug or alcohol abuse as indicated by laboratory assays conducted during screening or baseline evaluations
+15. Heavy use of tobacco- or nicotine-containing products within 6 months prior to Check-in (Day -1) and during the entire study, defined as urinary cotinine \> 150 ng/mL
+16. Consumption of alcohol- or caffeine-containing foods and beverages for 72 hours prior to screening and during the entire study
+17. Consumption of grapefruit-containing foods and beverages or other potent cytochrome P450 (CYP)3A4 inhibitors or inducers for 7 days prior to Check-in (Day -1) and during the entire study
+18. Participation in any other investigational study drug trial in which receipt of an investigational study drug occurred within 5 half-lives or 30 days prior to Check-in (Day -1), whichever is longer, and during the entire study
+19. Use of oral, implantable, injectable, or transdermal contraceptives within 10 days prior to Check-in (Day -1) or from the time of signing the informed consent (females only) until 14 days after the final dose administration
+20. Use of any over-the-counter, non-prescription medications, vitamins, or minerals (except as prescribed by a physician), within 14 days prior to Check-in (Day -1) and during the entire study
+21. Use of phytotherapeutic/herbal/plant-derived preparations within 14 days prior to Check-in (Day -1) of and during the entire study
+22. Use of potent inducers of CYP3A4 within 30 days of Check-in (Day -1)
+23. Use of potent inhibitors of CYP3A4 within 15 days of Check-in (Day -1)
+24. Poor peripheral venous access
+25. Donation or loss of 400 mL or more of blood or plasma within 8 weeks prior to Check-in (Day -1) and through entire study
+26. Receipt of blood products within 2 months prior to Check-in (Day -1)
+27. Any diarrhea or vomiting during the Screening period or at Check-in (Day -1)
+28. Any acute or chronic condition that, in the opinion of the Investigator, would limit the subject's ability to complete and/or participate in this clinical study
+29. Any of the following concomitant medications within 30 days of Check-in (Day -1) (unless cited otherwise below):
+
+    * potassium-sparing diuretics e.g. spironolactone, triamterene, amiloride (within 14 days of Check-in)
+    * class Ia, Ib and Ic or III anti-arrhythmics
+    * probenecid
+    * any medication that is contraindicated in moderate or severe renally impaired population
+    * any drug with a known and frequent toxicity to a major organ system within 3 months of Screening (i.e., cytostatic drugs)
+30. Any of the following (repeated and confirmed) laboratory abnormalities at Screening or Check-in:
+
+    * Clinically significant (as judged by the Investigator in consultation with the Sponsor) laboratory abnormalities except elevated blood urea nitrogen (BUN), elevated serum creatinine, hyperglycemia, and/or glycosuria
+    * Alanine aminotransferase (ALT)\>1.5xULN
+    * Aspartate aminotransferase (AST)\>1.5xULN
+    * Total bilirubin \>1.3x ULN (unless due to Gilbert's Syndrome)
+    * Hemoglobin \< 8 g/dL
+
+    Laboratory testing may be repeated once prior to dosing (to rule out any possible laboratory error)
+31. Planned surgery during the study period
+32. Subjects who are deemed vulnerable by way of imprisonment, remand or detention
+
+    Patients with Renal Impairment Only
+
+    In addition to the exclusion criteria specified for ""All Subjects"" above, any patient with renal impairment who meets the following criteria will be excluded from entry into the study:
+33. Any condition that would compromise patients' safety during study participation
+34. Participants in Groups 1-3: Difficulty voiding or urinary tract obstruction at Check-in or undergoing any method of dialysis (hemodialysis, peritoneal dialysis)
+35. Screening physical exam or ECG finding considered of clinical significance by the Investigator, or a laboratory evaluation outside of the normal reference range with the exception of values that are related to renal impairment
+36. Any significant acute or chronic disease (except renal impairment) which is unstable or can interfere with the objectives of the study
+37. Any change in stable dose regimens, either over-the-counter or prescription, for chronic medical conditions (e.g. diabetes, dyslipidemia, renal impairment) within 4 weeks preceding dosing
+
+    Healthy Subjects Only
+
+    In addition to the exclusion criteria specified for ""All Study Participants"" above, any healthy subject who meets the following criteria will be excluded from entry into the study:
+38. Any screening or baseline physical exam, EKG, or laboratories outside the normal range and deemed clinically significant by the Investigator. Results deemed not clinically significant by the Investigator in consultation with the Sponsor are allowable.
+39. Use of any prescription medications and/or products within 14 days prior to Check-in (Day -1) and during the entire study
+40. History of renal impairment"
+excluded -> not_relevant,0.7782482367217841,28,NCT02023801,A Single Arm Clinical Study of the Safety and Efficacy of the AURORA™ Endometrial Ablation System,Menorrhagia Due to Benign Causes,A 23-year-old woman comes to the emergency department with a history of nosebleeds lasting for 1 hour. She has a history of heavy menses as well as occasional gum bleeding following dental procedures. Her mother also has a history of menorrhagia. Laboratory tests reveal increased bleeding time and slightly increased partial thromboplastin time. She has no other medical conditions and is otherwise healthy. Her coagulation study shows CB = 0.30 IU/mL and FVIII:C = 0.37 IU/mL. She is not smoking or using any kind of illicit drugs. She uses alcohol occasionally and is in ra elationship with her boyfriend for the past 2 years.,"Inclusion Criteria:
+
+1. Refractory menorrhagia with no definable organic cause
+2. Female subject from age 25 to 50 years
+3. Uterine sound measurement of 6.0cm to 10.0cm (external os to internal fundus)
+4. One of the following criteria:
+
+   A. Documented history of menorrhagia secondary to dysfunctional uterine bleeding (DUB).
+
+   B. If a pictorial blood loss assessment chart (PBLAC) scoring systems is used; a minimum PBLAC score of ≥150 for 3 months prior to study enrollment; OR, A minimum PBLAC score ≥150 for one month for women who either i. had at least 3 prior months documented failed medical therapy; or ii. had a contraindication to medical therapy; or iii. refused medical therapy
+5. Premenopausal at enrollment as determined by FSH measurement ≤ 40 IU/ml
+6. Not pregnant and no desire to be pregnant in the future
+7. Patient agrees not to use hormonal contraception or any other medical intervention for bleeding during the study
+8. Able to provide written informed consent using a form that has been approved by the reviewing IRB/EC
+9. Subject agrees to follow-up exams and data collection, including ability to accurately use menstrual diaries
+10. Subject who is literate or demonstrates an understanding on how to use menstrual diaries or how to collect and provide used sanitary products
+
+Exclusion Criteria:
+
+1. Pregnancy or subject with a desire to conceive
+2. Endometrial hyperplasia as confirmed by histology
+3. Presence of active endometritis
+4. Active pelvic inflammatory disease
+5. Active sexually transmitted disease (STD), at the time of ablation. Note: Treatment of STD documented in the chart serves as sufficient evidence of infection resolution. Patient may be considered for study enrollment.
+6. Presence of bacteremia, sepsis, or other active systemic infection
+7. Active infection of the genitals, vagina, cervix, uterus or urinary tract at the time of the procedure
+8. Known/suspected gynecological malignancy within the past 5 years
+9. Known clotting defects or bleeding disorders
+10. Untreated/unevaluated cervical dysplasia (except CIN I)
+11. Known/suspected abdominal/pelvic cancer
+12. Prior uterine surgery (except low segment cesarean section) that interrupts the integrity of the uterine wall (e.g., myomectomy or classical cesarean section)
+13. Previous endometrial ablation procedure
+14. Currently on medications that could thin the myometrial muscle, such as long-term steroid use (except inhaler or nasal therapy for asthma)
+15. Currently on anticoagulants
+16. Abnormal or obstructed cavity as confirmed by hysteroscopy or SIS, specifically:
+
+    1. Septate or bicornuate uterus or other congenital malformation of the uterine cavity
+    2. Pedunculated or submucosal myomas distorting the uterine cavity
+    3. Polyps likely to be the cause of the subject's menorrhagia
+    4. Intramural or subserosal myomas that distort the uterine cavity
+17. Presence of an intrauterine device (IUD) which the patient is unwilling to have removed at the time of the operative visit
+18. Presence of an implantable contraceptive device (e.g. Essure or Adiana).
+19. Subject currently on hormonal birth control therapy or unwilling to use a non-hormonal birth control post-ablation (including a Mirena device).
+20. Subject who is within 6-weeks post partum.
+21. Any general health condition which, in the opinion of the Investigator, could represent an increased risk for the subject
+22. Any subject who is currently participating or considers future participation in any other research of an investigational drug or device."
+excluded -> not_relevant,0.7670165336026191,25,NCT02740322,Validating the Hum Test,Hearing Loss,"A 50-year-old woman comes to the clinic with intermittent ear discharge and sense of hearing loss on her left ear.  Past medical history is significant for obesity, hyperlipidemia, and diabetes mellitus.  Her medications include Metformin, Atorvastatin and Vit D supplement. Vital signs are normal. BMI is 37. Otoscopy shows a small perforation in the left tympanic membrane and a pearly mass behind the membrane.  Conduction hearing loss is noted in the left ear.  The remainder of the ear, nose, and throat examination is normal.","Inclusion Criteria:
+
+* Age 18-35
+* Subjective normal hearing and no previous complaints or history of hearing problems or otologic disorders
+* Subjects will be NYU medical students, NYU resident physicians, or patients from the Long Island Cochlear Implant Center
+
+Exclusion Criteria:
+
+* Has not had a URI (assessed by asking patient if they have had fever, cough, sore throat, nasal congestion, or runny nose) within one month of study session"
+excluded -> not_relevant,0.7610002267618535,11,NCT03788109,"Relationship Between Gastric Accommodation, TLESRs and Reflux in HV and in GERD With or Without Overlapping Dyspepsia",Gastro-esophageal Reflux Disease; Functional Dyspepsia; Health,A 63-year-old man comes to the clinic for recent unintentional weight loss. The patient also has epigastric discomfort after meals. He has no known medical problems and takes no medications. His blood pressure is 130/75 and pulse rate is 88/min. He is not febrile. Upper endoscopy shows a lesion in the stomach that shows typical features of diffuse-type adenocarcinoma presenting with signet ring cells that do not form glands.,"Inclusion Criteria:
+
+* GERD patients:
+
+  * typical symptoms of reflux, such as heartburn and/or regurgitation;
+  * gastro-esophageal reflux assessed by 24-h pH-impedance monitoring or a positive symptom association or;
+  * esophagitis assessed by upper GI endoscopy with careful evaluation of the presence and extent of a hiatal hernia (HH).
+* GERD/FD overlap:
+
+  * FD symptoms according to the Rome III criteria. The symptoms of FD include one or more of: bothersome postprandial fullness occurring after normal sized meals, early satiation that prevents finishing a regular meal, epigastric pain, and epigastric burning at least several times per week during the last 6 months.
+
+Exclusion Criteria:
+
+* Healthy volunteers:
+
+  * history of any upper gastrointestinal (GI) symptoms or GI surgery;
+  * psychological disorders;
+  * any drug history;
+  * use of medication altering GI motility;
+  * pregnant or nursing women.
+* GERD patients:
+
+  * psychological disorders;
+  * any drug history;
+  * use of medication affecting GI motility;
+  * pregnant or nursing women;
+  * history of GI surgery."
+excluded -> not_relevant,0.7585363621507453,35,NCT04168892,Anti-Müllerian Hormone (AMH) Measured With Fully Automated Assay Versus AFC in the Prediction of Ovarian Response,Ovarian Response,"A 43-year-old woman, gravida 3 para 3, comes to the clinic complaining of recently painful menstrual cycles.  The patient's last menstrual period was 2 weeks ago. Urine β-hCG is negative. Menarche was at age 12, and menstrual periods occur every 28 days and lasts for 5 days.  She is sexually active with her husband and does not have pain with intercourse. BMI is 23 kg/m2 and Vital signs are normal.  On physical examination, the uterus is uniformly enlarged and tender. She is candidate for hysterectomy with the diagnosis of adenomyosis.","Inclusion Criteria:
+
+BMI between 18 and 30 kg/m2, basal serum day 3 FSH ≤ 15 IU/l, normal regular menstrual cycles, ranging from 25 to 33 days in length, normal thyroid-stimulating hormone (TSH) and prolactin levels, normal uterine cavity as assessed by hysteroscopy or sonohysterography or three-dimensional ultrasound and presence of both ovaries.
+
+Exclusion Criteria:
+
+irregular menstrual cycles, severe endometriosis, defined as stage III-IV of the American Society for Reproductive Medicine (ASRM) revised classification, previous ovarian surgery, presence of ovarian cysts, polycystic ovary syndrome, use of hormonal contraception in the previous 3 months and use of gonadotrophins in the previous 3 months, any known metabolic or endocrinological disease"
+excluded -> not_relevant,0.6583806039103957,1,NCT03687606,Efficacy and Safety of Long Term Use of hCG or hCG Plus hMG in Males With Isolated Hypogonadotropic Hypogonadism (IHH),Isolated Hypogonadotropic Hypogonadism; Kallmann Syndrome; Infertility,"A 19-year-old male came to clinic with some sexual concern.  He recently engaged in a relationship and is worried about the satisfaction of his girlfriend. He has a ""baby face"" according to his girlfriend's statement and he is not as muscular as his classmates.  On physical examination, there is some pubic hair and poorly developed secondary sexual characteristics. He is unable to detect coffee smell during the examination, but the visual acuity is normal. Ultrasound reveals the testes volume of 1-2 ml. The hormonal evaluation showed serum testosterone level of 65 ng/dL with low levels of GnRH.","Inclusion Criteria:
+
+1. Age ≥ 18, ≤ 45 years old;
+2. Adolescent dysplasia or loss of puberty: Genital Tanner score ﹤ 5, pubic hair Tanner score ﹤ 5;
+3. Serum FSH and LH levels are low or in normal low value, testosterone was lower than normal range (1.75ng / ml, the lower limit of the normal blood testosterone reference range of Tongji Hospital affiliated to Tongji Medical College, Huazhong University of Science and Technology);
+4. With or without olfactory loss/reduction;
+5. Other pituitary hormone levels are normal;
+6. Head MRI examination is normal;
+7. Fertility is desired currently or will be desired in the future;
+8. Understand and sign the informed consent form.
+
+Exclusion Criteria:
+
+1. Primary hypogonadism;
+2. Acquired hypogonadotrophic hypogonadism;
+3. A history of treatment with pulsed GnRH, hCG and FSH related hormones;
+4. Receive testosterone replacement therapy for more than 6 months;
+5. History of cryptorchidism or cryptorchidism;
+6. The sperm density before treatment ≥1×10\^6/ml;
+7. Moderate or severe liver and kidney dysfunction (ALT\>120IU/L, AST\>80IU/L, CR\>115μmol/L);
+8. The karyotype is 45,X or 47,XXY and 48, XXXY and other abnormal karyotypes;
+9. True hermaphroditism and pseudohermaphroditism;
+10. Sex hormone abnormalities caused by adrenal lesions;
+11. Hypogonadism secondary to other systemic diseases;
+12. Abnormal secretion of hormones caused by brain lesions (such as pituitary tumors);
+13. There are other hormone abnormalities in the pituitary;
+14. There are contraindications for the treatment with hCG or hMG."
+excluded -> not_relevant,0.6498439029811472,2,NCT02466204,Efficacy of Corifollitropin Alfa Versus Follitropin Beta in Aged IVF (In-vitro Fertilization) Patients,Infertility,"A 32-year-old woman comes to the hospital with vaginal spotting.  Her last menstrual period was 10 weeks ago. She has regular menses lasting for 6 days and repeating every 29 days. Medical history is significant for appendectomy and several complicated UTIs. She has multiple male partners, and she is inconsistent with using barrier contraceptives. Vital signs are normal.  Serum β-hCG level is 1800 mIU/mL, and a repeat level after 2 days shows an abnormal rise to 2100 mIU/mL.  Pelvic ultrasound reveals a thin endometrium with no gestational sac in the uterus.","Inclusion Criteria:
+
+* Each subject must be willing and able to provide written informed consent for the study.
+* Each subject must be female with years of age ≥35 to ≤42 at the time of recruitment..
+* Each subject must have an indication for controlled ovarian stimulation and IVF
+* Each subject must have a body weight ≥ 50.0 kg, with a body mass index (BMI) ≥18.0 to ≤32.0 kg/m2.
+* Each subject must have a regular spontaneous menstrual cycle with an intra-individual variation not outside the 24 to 35 days range.
+* For each subject, ejaculatory sperm must be available (use of donated and/or cryopreserved sperm is allowed; sperm obtained via surgical sperm retrieval is not allowed).
+* Each subject must have results of clinical laboratory test (complete blood count, blood chemistries, and urinalysis) within normal limits or clinically acceptable to the investigator, as measured by the local laboratory at screening. A normal cervical smear result, obtained within 12 months, otherwise it must be obtained during screening.
+* Each subject must have results of a physical examination, including blood pressure, within normal limits or clinically acceptable limits to the investigator.
+* Each subject must have normal ovarian reserve, based on anti-Mullerian hormon (AMH) of 1.38 - 3.25ng/ml or an antral follicle count (AFC) of 7-20, taken within 2 months prior to corifollitropin alfa start.
+* Each subject must be able to adhere to dose and visit schedules and willing to disclose any medical events to the investigator.
+
+Exclusion Criteria:
+
+* The subject has a recent (ie, within 3 years) history of/ or any current endocrine abnormality (irrespective whether the patient is stabilized on treatment).
+* The subject has a history of ovarian hyper-response (ie, previous IVF cycle with more than 30 follicles ≥11 mm on ultrasound) or ovarian hyperstimulation syndrome (OHSS).
+* The subject has a history of/or current polycystic ovary syndrome (PCOS)
+* The subject has more 20 basal antral follicles \<11 mm (both ovaries combined) as measured on ultrasound in the early follicle phase (menstrual cycle day 2-5).
+* The subject has less than 2 ovaries in any other ovarian abnormality (including endometrioma \> 10 mm; visible on ultrasound).
+* The subject has unilateral or bilateral hydrosalpinx (visible on ultrasound, less clipped).
+* The subject has any intra-uterine fibroids \>5 cm or any clinically relevant pathology, which could impair embryo implantation or pregnancy continuation.
+* The subject has more than three unsuccessful treatment cycles for IVF/ICSI.
+* The subject has a history of non- or low avarian response to FSH / Human Menopausal Gonadotropin (hMG) treatment (ie, previous COS cycle cancelled due to insufficient ovarian response or ≤3 oocytes obtained).
+* The subject has a history of current miscarriage (3 or more, even when explained).
+* The subject has FSH \> 15.0 IU/L or LH \> 12 .0 IU/L as measured by the local laboratory (sample taken during the early follicle phase: menstrual cycle day 2 to 5).
+* The subject has tested positive for human immunodeficiency virus (HIV) or Hepatitis B (results obtained within one year) .
+* The subject has contra-indications for the use of gonadotropins (eg, tumors, pregnancy/lactation, undiagnosed vaginal bleeding, hypersensitivity, or ovarian cysts) or GnRH antagonist (eg, hypersensitivity, pregnancy/lactation).
+* The subject has a concomitant use of either LH or hMG/urinary FSH preparations in study cycle.
+* The subject has a recent history of/or current epilepsy, thrombophilia, diabetes, cardiovascular, gastro-intestinal, hepatic, renal or pulmonary or auto-immune disease requiring regular treatment.
+* The subject or the sperm donor has known gene defects, genetic abnormalities, or abnormal karyotyping, relevant for the current indications or for the health of the offspring.
+* The subject smokes or has recently stopped smoking (ie, within the last 3 months prior to signing ICF).
+* The subject has a history or presence of alcohol or drug abuse within 12 months prior to signing informed consent.
+* The subject has an allergy/ sensitivity to investigational drugs or their excipients.
+* The subject has used any experimental drugs within 3 months prior to signing informed consent.
+* The subject is participating in any other clinical study (excluding surveys)."
+excluded -> not_relevant,0.6415870033185118,2,NCT00745563,Effects of Intra-uterine Slow-Release Insemination on Pregnancy Rate in Women Designated for Artificial Insemination,Infertility,"A 32-year-old woman comes to the hospital with vaginal spotting.  Her last menstrual period was 10 weeks ago. She has regular menses lasting for 6 days and repeating every 29 days. Medical history is significant for appendectomy and several complicated UTIs. She has multiple male partners, and she is inconsistent with using barrier contraceptives. Vital signs are normal.  Serum β-hCG level is 1800 mIU/mL, and a repeat level after 2 days shows an abnormal rise to 2100 mIU/mL.  Pelvic ultrasound reveals a thin endometrium with no gestational sac in the uterus.","Inclusion Criteria:
+
+* Primary or secondary infertility designated for IUI treatment.
+* Age of candidates: 20-40 years.
+* Normal uterus x-ray.
+* Women suffering from infertility on a background of non-ovulation.
+* Infertility on a background of male problems (over 10 million of motile sperm cells per sample).
+* Infertility on background of unexplained problem
+* Same sex patients / single patient
+* Written informed consent
+
+Exclusion Criteria:
+
+* Woman under the age of 20 or over the age of 40 years.
+* Female infertility on mechanical background (different blockages, irregular uterus).
+* Infertility on male background of medium to very low level of spermatozoa - less than 10 million motile sperm cells per sample.
+* Men and women who are opposed to the random spermatozoa insemination method.
+* Participants who are not willing to sign the Consent Form."
+excluded -> not_relevant,0.5851934449709902,11,NCT02388269,"A Randomized, Single Centre, Double-blind, Parallel, Sham-controlled Pilot Study Using gammaCore®-G",Dyspepsia; Irritable Bowel Syndrome,A 63-year-old man comes to the clinic for recent unintentional weight loss. The patient also has epigastric discomfort after meals. He has no known medical problems and takes no medications. His blood pressure is 130/75 and pulse rate is 88/min. He is not febrile. Upper endoscopy shows a lesion in the stomach that shows typical features of diffuse-type adenocarcinoma presenting with signet ring cells that do not form glands.,"Inclusion Criteria:
+
+The subjects have to meet all of the following criteria to be eligible to enter the investigation:
+
+1. Signed Informed Consent Form
+2. Age \>18
+3. Diagnose with FD or IB Rome III criteria
+4. Is able to complete the diary, use the device and to follow study procedures
+5. Dyspepsia inclusion criteria, functional dyspepsia according to Rome III Diagnostic Criteria for Functional Gastrointestinal Disorders, one or more of the following:
+
+   * Bothersome postprandial fullness
+   * Early satiation
+   * Epigastric pain
+   * Epigastric burning
+   * No evidence of structural disease (including at upper endoscopy) that is likely to explain the symptoms \* Criteria fulfilled for the last 3 months with symptom onset at least 6 months prior to diagnosis
+6. IBS inclusion criteria, Irritable Bowel Syndrome\* according to Rome III Diagnostic Criteria for Functional Gastrointestinal Disorders
+7. Recurrent abdominal pain or discomfort\*\* at least 3 days/month in the previous 3 months associated with two or more of the following:
+
+   * Improvement with defecation
+   * Onset associated with a change in frequency of stool
+   * Onset associated with a change in form (appearance) of stool
+   * Criterion fulfilled for the last 3 months with symptom onset at least 6 months prior to diagnosis \*\* ""Discomfort"" means an uncomfortable sensation not described as pain.
+8. In pathophysiology research and clinical trials, a pain/discomfort frequency of at least 2 days a week during screening evaluation is recommended for subject eligibility.
+
+Exclusion Criteria:
+
+Subjects meeting any of the following criteria will not be permitted to enter the investigation:
+
+1. Any positive endoscopic findings such as abnormal biopsy findings and/or any other abnormal finding judged by the Investigator
+2. Any positive findings after sigmoidoscopy or colonoscopy such as diverticulosis, inflammatory bowel disease or other abnormal finding judged by the Investigator.
+3. Vagotomy at any location
+4. Has a neck lesion (including lymphadenopathy), dysaesthesia, previous surgery or abnormal anatomy at the site gammaCore®-G treatment
+5. Has known or suspected severe atherosclerotic cardiovascular disease, severe carotid artery disease (e.g. bruits or history of transient ischemic attack (TIA) or cerebral vascular accident CVA), congestive heart failure (CHF), known severe coronary artery disease or recent (5 years) myocardial infarction
+6. Has an abnormal baseline ECG (e.g. second and third degree heart block, atrial fibrillation, atrial flutter, recent history of ventricular tachycardia or ventricular fibrillation, or clinically significant premature ventricular contraction
+7. Has uncontrolled hypertension
+8. Is currently implanted with an electrical and/or neurostimulator device, including but not limited to cardiac pacemaker or defibrillator, vagal neurostimulator, deep brain stimulator, spinal stimulator, bone growth stimulator, gastric stimulator or cochlear implant
+9. Has a history of carotid endarterectomy or vascular neck surgery
+10. Has been implanted with metal cervical spine hardware or has a metallic implant near the GammaCore®-G stimulation site
+11. Has a recent (within 12 months) or repeated history of syncope
+12. Has a recent (within 12 months) or repeated history of seizures
+13. Has psychiatric or cognitive disorder and/or behavioural problems which in the opinion of the clinician may interfere with the study
+14. Is pregnant, nursing, thinking of becoming pregnant during the study period
+15. Is participating in any other therapeutic clinical investigation or has participated in a clinical trial within 30 days period prior to this study
+16. Is a relative of or an employee of the investigator or the clinical study site
+17. Used gammaCore®-G previously"
+excluded -> not_relevant,0.5845991506746879,29,NCT01534065,Barricaid EU Post Market Study for Primary Lumbar Disc Herniation,Lumbar Disc Herniation,A 57-year-old man comes to the emergency department due to constipation.  His last bowel movement was 2 days ago. He complains of spending about 30 minutes once attempting to defecate. He also has lower back pain.  There is no history of trauma. The pain is not relieved with over-the-counter pain medications.  His vital signs are within normal limits.  Examination shows low back pain that is worse with back flexion and raising of the legs; it radiates into his left leg.  Pinprick in the perianal area does not cause rapid contraction of the anal sphincter.  The rest of the neurologic examination is normal. He is suspected of Cauda Equina syndrome and referred to a spinal MRI.,"Inclusion Criteria:
+
+1. Age 18 to 75 years old (male or female).
+2. Patients with posterior or posterolateral disc herniations at one or two levels between L1 and S1 with radiographic confirmation of neural compression using CT and/or MRI.
+3. At least six (6) weeks of failed, conservative treatment prior to surgery, including physical therapy, use of anti-inflammatory medications at maximum specified dosage and/or administration of epidural/facet injections.;
+4. Minimum posterior disc height of 3mm at the index level(s).
+5. Lower back pain and/or sciatica with or without spinal claudication.
+6. Oswestry Questionnaire score of at least 40/100 at baseline.
+7. VAS leg pain of at least 40/100 at baseline.
+
+Exclusion Criteria:
+
+1. Spondylolisthesis Grade II or higher
+2. Subject requires uni or bilateral facetectomy to treat leg/back pain
+3. Subject has back or non-radicular leg pain of unknown etiology.
+4. Prior fusion (with or without instrumentation), motion preservation, facetectomy or IDET surgery at the index lumbar vertebral level
+5. Subject's requiring a spine DEXA (i.e., patients with SCORE of ≥ 6) with a T Score less than -2.0 at the index level.
+6. Subject has clinically compromised vertebral bodies at the index level(s) due to any traumatic, neoplastic, metabolic, or infectious pathology.
+7. Subject has sustained pathologic fractures of the vertebra or multiple fractures of the vertebra or hip.
+8. Subject has scoliosis of greater than ten (10) degrees (both angular and rotational).
+9. Any metabolic disease bone disease that has not been stabilized for at least three months (e.g., Paget's disease, osteomalacia, osteogenesis imperfecta, thyroid and/or parathyroid gland disorder, etc.).
+10. Subject has an active infection either systemic or local.
+11. Subject has cauda equine syndrome or neurogenic bowel/bladder dysfunction.
+12. Subject has severe arterial insufficiency of the legs (Screening on physical examination= patients with diminution or absence of dorsalis pedis or posterior tibialis pulses. If diminished or absent by palpation, then an arterial ultrasound is required with vascular plethysmography. If the absolute arterial pressure is below 50mm of Hg at the calf or ankle level, then the patient is to be excluded) or other peripheral vascular disease).
+13. Subject has significant peripheral neuropathy, patient defined as a patient with Type I or Type II diabetes or similar systemic metabolic condition causing decreased sensation in a stocking-like or non-radicular and non-dermatomal distribution in the lower extremities.
+14. Subject has insulin-dependent diabetes mellitus.
+15. Subject is morbidly obese (defined as a body mass index \>40, or weighs more than 100 lbs over ideal body weight).
+16. Subject has been diagnosed with active hepatitis, AIDS, or HIV.
+17. Subject has been diagnosed with rheumatoid arthritis or other autoimmune disease.
+18. Subject has a known allergy to titanium, polyethylene or polyester materials.
+19. Subject is pregnant or interested in becoming pregnant in the next three (3) years.
+20. Subject has active tuberculosis or has had tuberculosis in the past three (3) years.
+21. Subject has a history of active malignancy: A patient with a history of any invasive malignancy (except non-melanoma skin cancer), unless he/she has been treated with curative intent and there have been no signs or symptoms of the malignancy for at least two (2) years.
+22. Subject is immunologically suppressed, received steroids \>1 month over the past year.
+23. Currently taking anticoagulants, other than aspirin, unless the patient can be taken off the anticoagulant for surgery
+24. Subject has a current chemical/alcohol dependency or significant psychosocial disturbance.
+25. Subject has a life expectancy of less than three (3) years."
+excluded -> not_relevant,0.5759225058399503,25,NCT04823195,Development Cellular Models of the Ear and Nose to Study the Mechanisms of Hearing,"Hearing Loss, GJB2, Cis Regulation, DFNB1","A 50-year-old woman comes to the clinic with intermittent ear discharge and sense of hearing loss on her left ear.  Past medical history is significant for obesity, hyperlipidemia, and diabetes mellitus.  Her medications include Metformin, Atorvastatin and Vit D supplement. Vital signs are normal. BMI is 37. Otoscopy shows a small perforation in the left tympanic membrane and a pearly mass behind the membrane.  Conduction hearing loss is noted in the left ear.  The remainder of the ear, nose, and throat examination is normal.","Inclusion Criteria:
+
+* Hearing loss Presbycusis Exostosis
+
+Exclusion Criteria:
+
+* Genetic hearing loss"
+excluded -> not_relevant,0.549330477664981,26,NCT04588688,Mifepristone Dynamic Testing for Diagnosis for Central Adrenal Insufficiency,Central Adrenal Insufficiency; Mifepristone,"A 33-year-old woman comes to clinic complaining of progressive fatigue, decreased appetite, and 11-lb weight loss in the past 2 months.  She uses levothyroxine because of the previously diagnosed Hashimoto disease. She has no other medical conditions and does not use tobacco, alcohol, or illicit drugs.  Physical examination shows a generalized increase in pigmentation of the skin.  Measurement of serum cortisol before and after administration of exogenous adrenocorticotropic hormone (ACTH) shows no difference in the levels. Stable glucocorticoid replacement therapy starts for her with the diagnosis for primary adrenal insufficiency (Addison disease)","Inclusion Criteria (1 of the following):
+
+* Completed insulin tolerance testing (ITT) at University of Michigan from 2012 to present.
+* Are scheduled to complete ITT.
+* Are clinically suspected to have adrenal insufficiency but have not undergone ITT.
+
+Exclusion Criteria:
+
+* Female patients who are of child-bearing potential (defined as a sexually mature woman who has not undergone hysterectomy, bilateral oophorectomy bilateral salpingectomy or bilateral tubal ligation/occlusion, at least 12 weeks prior to screening, or who has not been naturally postmenopausal for at least 24 consecutive months prior to study enrollment) and not using non-hormonal contraception.
+* Female patients not willing to use non-hormonal contraception for one month following treatment.
+* Women who are pregnant or breast feeding.
+* Patients with an existing diagnosis of adrenal insufficiency who are on any glucocorticoid replacement other than oral hydrocortisone or prednisone.
+* Patients on medications that are strong CYP3A
+* Patients taking other medications metabolized by CYP3A
+* Patients who have a history of QT prolongation and patients with any recent abnormal electrocardiogram (ECG)."
+excluded -> not_relevant,0.5043546038063598,25,NCT03666676,Hearing Study: Sensitivity to Features of Speech Sounds,"Hearing Loss, Sensorineural","A 50-year-old woman comes to the clinic with intermittent ear discharge and sense of hearing loss on her left ear.  Past medical history is significant for obesity, hyperlipidemia, and diabetes mellitus.  Her medications include Metformin, Atorvastatin and Vit D supplement. Vital signs are normal. BMI is 37. Otoscopy shows a small perforation in the left tympanic membrane and a pearly mass behind the membrane.  Conduction hearing loss is noted in the left ear.  The remainder of the ear, nose, and throat examination is normal.","Inclusion Criteria:
+
+* Normal hearing, mild or moderate symmetric sensorineural hearing loss.
+
+Exclusion Criteria:
+
+* Asymmetric hearing thresholds (more than 15 decibels (dB) threshold difference between the two ears at any frequency up to 4 kHz).
+* Severe hearing loss (greater than 60 dB hearing thresholds at any frequency up to 4 kHz)."
+excluded -> not_relevant,0.4954942495790508,37,NCT03708900,"Pharmacokinetic (PK), Pharmacodynamic (PD) and Tolerability of Osilodrostat in Pediatric Patients With Cushing's Syndrome",Cushing Syndrome,"A 47-year-old man comes to the office due to weight gain and fatigue.  He is not able to lift heavy objects or climb stairs. Family history is positive for DM type 2 and HTN in his father.  Blood pressure is 165/90 mm Hg and pulse is 85/min.  On physical examination, there is symmetric proximal muscle weakness of the upper and lower extremities.  Fasting plasma glucose level is 138 mg/dL and 24-hour urinary cortisol is twice the upper normal limit.  Further evaluation reveals that high-dose, but not low-dose, dexamethasone suppresses serum cortisol levels.  Serum ACTH levels are high-normal. This patient's findings are consistent with endogenous Cushing Syndrome.","Inclusion criteria
+
+1. Male and female children and adolescents from 2 to \< 18 years of age with Cushing's syndrome of endogenous origin: Who have failed surgery (or) who are awaiting surgery (or) for whom surgery is not an immediate option. For patients who are awaiting surgery, the study treatment could be less than 12 weeks.
+2. Patients must weigh \> 10 kg.
+3. The diagnosis of Cushing's syndrome must be confirmed by each of the following:
+
+3a) The clinical criterion of decreasing growth percentiles with increasing weight (as evidenced by the presence of a contrast in height and BMI SD scores, for example a SDS \< 0 and BMI SDS \> 0, or a strong clinical suspicion of Cushing's syndrome, such as photographic evidence of a change in facial appearance); 3b) Abnormal low-dose (0.5 mg Q6h x 48 hours, or overnight 15mcg/kg \[max 1 mg\]) dexamethasone suppression test, defined as plasma cortisol levels \> 1.8 mcg/dl, at time point 48 hours (0.5 mg Q6h x 48 hours) or 9 to 12 hours (overnight 15mcg/kg \[max 1 mg\]) after the first dose of dexamethasone; (OR) Midnight serum cortisol levels \> ULN, assessed while the patient is sleeping and after pre-cannulation (OR) two samples of late-night salivary cortisol greater than ULN for the assay. 3c)Two 24-hour urinary free cortisol values \> 1.3 x ULN;
+
+4\. Able to swallow study drug tablets (not crushed or split) or the content of the capsules mixed with water.
+
+5\. Parents or legal guardians able to provide consent/assent.
+
+Exclusion Criteria
+
+1. Patients with macroadenoma complicated by compressive symptoms (requiring urgent surgical intervention) or at high risk for compressive symptoms due to mass effect of tumor (concern of corticotroph tumor progression).
+2. Insufficient washout period from any other medication used to lower cortisol levels (5 half-lives of any drug).
+3. Use of other investigational drugs at the time of enrollment, or within 30 days, or prior to completion of a wash-out duration that is at least 5 half- lives of the drug, at the time of enrollment, whichever is longer. Local regulations may require a longer wash-out period or specify other limitations for participation in an investigational trial, in which case they will be applicable as well.
+4. History of hypersensitivity to drugs of the same or similar chemical classes as osilodrostat.
+5. History of malignancy of any organ system (other than localized basal cell carcinoma of the skin), treated or untreated, within the past 5 years, regardless of whether there is evidence of local recurrence or metastases.
+6. Patients with moderate to severe renal impairment (estimated GFR \< 60 mL/min by the Creatinine-based ""Bedside Schwartz"" equation).
+7. Patients with serum ALT and/or AST \> 3 x ULN, or total bilirubin \> 1.5 x ULN.
+8. History of thrombosis.
+9. Patients with risk factors for QTc prolongation or Torsade de Pointes, including: 9a) patients with a baseline QTcF \> 450 ms 9b) personal or family history of long QT syndrome 9c) concomitant medications known to prolong the QT interval 9d) patients with hypokalemia, hypocalcaemia, or hypomagnesaemia, if not corrected before pre-dose Day 0. In case of uncorrected hypokalemia (\<3.5 mEq/L), the screening period may be used to correct hypokalemia prior to starting study drug. Use of potassium supplements and/or mineralocorticoid antagonists is permitted during the study. 9e) Patients with a history of significant cardiovascular disease (based on the opinion of the investigator) such as: structural cardiovascular abnormalities, arrhythmia,
+10. Hypertensive patients with uncontrolled blood pressure defined as SBP \> 150 and/or DBP \> 100 or not optimally treated for hypertension as judged by the investigator.
+11. Patients who have undergone any major surgery within 1 month.
+12. Patients who have undergone trans-sphenoidal pituitary surgery within 6 weeks prior to screening are not eligible, unless they have clear evidence of persistent hypercortisolism or persistent biochemical changes consistent with Cushing's syndrome.
+13. Use of or anticipated use of systemic glucocorticoid medications 1 month prior to screening.
+14. Uncontrolled hypothyroidism as evidenced by Free T4 \< 0.8 ng/dl.
+15. Uncontrolled hyper thyroidism.
+16. Diabetic patients with poorly controlled diabetes as evidenced by HbA1c \> 8.5 % or not optimally treated for diabetes mellitus as judged by the investigator.
+17. Positive pregnancy test in females of childbearing potential.
+18. Female patients of childbearing potential who do not agree to use highly effective birth control methods .
+19. Pregnant or nursing (lactating) women.
+20. Any medical condition that would, in the investigator's judgment, prevent the patient's participation in the clinical study due to safety concerns or compliance with clinical study procedures. Any severe, acute, or chronic medical or psychiatric condition or laboratory abnormality that may increase the risk associated with study participation or study treatment administration or that may interfere with the interpretation of study results and, in the judgment of the investigator, would make the patient inappropriate for the study.
+21. Use of concomitant prohibited medications"
+excluded -> not_relevant,0.4158381032199036,32,NCT03851406,Woodsmoke Particulate + Hypertonic Saline,Airway Inflammation,"A 30-year-old man who is a computer scientist came to the clinic with the lab result stating azoospermia.  The patient is sexually active with his wife and does not use any contraception methods.  They have been trying to conceive for the past year with no success.  The patient has a past medical history of recurrent pneumonia, shortness of breath, and  persistent cough that produces large amounts of thick sputum. The patient had multiple lung infections during childhood. He does not smoke, use illicit drugs or alcohol.  The patient has no history of other medical conditions including allergies or any kind of surgery.  On physical examination, the digits show clubbing.  An ultrasound shows bilateral absence of the vas deferens, and FEV1 was 75% on the respiratory function test.","Inclusion Criteria:
+
+* Age 18-45 years, inclusive, of both genders
+* Negative pregnancy test for females who are not s/p hysterectomy with oophorectomy
+* No history of episodic wheezing, chest tightness, or shortness of breath consistent with asthma, or physician-diagnosed asthma.
+* forced expiratory volume at one second (FEV1) of at least 80% of predicted and FEV1/forced vital capacity (FVC) ratio of \>0.70.
+* Oxygen saturation of \>93%
+* Ability to provide an induced sputum sample.
+* Subject must demonstrate a \>10% increase in sputum %PMNs 6 hours following inhaled WSP exposure, when compared to baseline sputum (to be completed in a separate protocol #15-1775).
+* Proof of vaccination to SARS-CoV-2 based on public health guidelines at time of inclusion
+
+Exclusion Criteria:
+
+* Clinical contraindications:
+* Any chronic medical condition considered by the PI as a contraindication to the exposure study including significant cardiovascular disease, diabetes, chronic renal disease, chronic thyroid disease, history of chronic infections/immunodeficiency.
+* Viral upper respiratory tract infection within 4 weeks of challenge.
+* Any acute infection requiring antibiotics within 4 weeks of exposure or fever of unknown origin within 4 weeks of challenge.
+* Abnormal physical findings at the baseline visit, including but not limited to abnormalities on auscultation, temperature of 37.8° C, Systolic BP \> 150mm Hg or \< 85 mm Hg; or Diastolic BP \> 90 mm Hg or \< 50 mm Hg, or pulse oximetry saturation reading less than 93%.
+* Physician diagnosis of asthma
+* If there is a history of allergic rhinitis, subjects must be asymptomatic of allergic rhinitis at the time of study enrollment.
+* Mental illness or history of drug or alcohol abuse that, in the opinion of the investigator, would interfere with the participant's ability to comply with study requirements.
+* Medications which may impact the results of the WSP exposure, interfere with any other medications potentially used in the study (to include steroids, beta antagonists, non-steroidal anti-inflammatory agents)
+* Cigarette smoking \> 1 pack per month
+* Unwillingness to use reliable contraception if sexually active (IUD, birth control pills/patch, condoms).
+* Use of immunosuppressive or anticoagulant medications including routine use of NSAIDS. Oral contraceptives are acceptable, as are antidepressants and other medications may be permitted if, in the opinion of the investigator, the medication will not interfere with the study procedures or compromise safety and if the dosage has been stable for 1 month.
+* Orthopedic injuries or impediments that would preclude bicycle or treadmill exercise.
+* Inability to avoid NSAIDS, Multivitamins, Vitamin C or E or herbal supplements.
+* Allergy/sensitivity to study drugs or their formulations
+* Positive COVID-19 test in the past 90 days.
+* Pregnant/lactating women and children (\< 18 years as this is age of majority in North Carolina) will also be excluded since the risks associated with WSP exposure to the fetus or child, respectively, are unknown and cannot be justified for this non-therapeutic protocol. Individuals over 45 years of age will not be included due to the increased possibility of co-morbidities and need for prohibited medications.
+* Inability or unwillingness of a participant to give written informed consent"
+excluded -> not_relevant,0.3471152493020166,6,NCT03868579,Rapid On Site Evaluation of Pleural Touch Preparations in Diagnosing Malignant Pleural Effusion in Patients Undergoing Pleuroscopy,Malignant Neoplasm; Malignant Respiratory Tract Neoplasm; Malignant Thoracic Neoplasm,"A 61-year-old man comes to the clinic due to nonproductive cough and progressive dyspnea.  The patient's medical conditions include hypertension, hypercholesteremia and peptic ulcer disease.  He smokes 2 packs of cigarettes daily for the past 30 years.  On examination, there are decreased breath sounds and percussive dullness at the base of the left lung.  Other vital signs are normal. Abdomen is soft without tenderness. CT scan shows a left-sided pleural effusion and nodular thickening of the pleura. The plural fluid was bloody on thoracentesis. Biopsy shows proliferation of epithelioid-type cells with very long microvilli.","Inclusion Criteria:
+
+* Patients who will undergo pleuroscopy with biopsy
+
+Exclusion Criteria:
+
+* Patients with known malignant pleural effusion
+* Inability or unwillingness to give informed consent"
+not_relevant -> excluded,0.460254690215463,47,NCT02073448,Efficacy and Safety Study of GK530G Versus CD0271 0.1% Gel and CD1579 2.5% Gel in the Treatment of Acne Vulgaris.,Acne Vulgaris,"A 41-year-old woman comes to the dermatology clinic complaining of facial redness, especially on her forehead and cheeks. She noticed that the redness gets worse in the summer and after sun exposure. She is otherwise healthy. On physical examination, she has multiple papules and pustules present on her forehead, cheeks, and nose on a background of erythema and telangiectasias. There are no other lesions or nodules. The patient is married and has 2 children who are 5 and 9 years old. She has IUD and doesn't wish to have more kids. She does not smoke or drink alcohol. Her vital signs are normal, and BMI is 21.","Inclusion Criteria:
+
+* Men and women at the age of 12 or older at the Screening visit.
+* Those with clinical diagnosis of acne vulgaris with more than 20 noninflammatory lesions (open and closed comedones) and 12 to 100 (inclusive) inflammatory lesions (papules, pustules and nodules) on the face (forehead, both cheeks, nose and chin).
+
+Exclusion Criteria:
+
+* Those with more than two nodular acne lesions or any cysts.
+* Those with the diagnosis of any acne conglobata, any acne fulminans, any chloracne, or any drug induced acne.
+* Those who have clinically significant abnormal findings or conditions on skin other than acne such as atopic dermatitis, perioral dermatitis, or rosacea that potentially interfere with study assessments according to Investigator's judgment."
+not_relevant -> excluded,0.4288536238855454,41,NCT03632187,Abatacept in earLy Onset Polymyalgia Rheumatica: Study ALORS,Polymyalgia Rheumatica,"A 61-year-old man comes to the emergency department complaining of an acute vision disturbance. He had an episode of vision disturbance in the right eye that occurred suddenly and resolved spontaneously in 15 minutes. He also has right jaw pain while chewing.  He also complains of fatigue and hip muscle aches over the last several months.  The patient has a history of mild hyperlipidemia that has been controlled by diet and lifestyle modifications.  On examination, his blood pressure is 130/70 mm Hg and pulse is 66/min.  Neurological examination is unremarkable.  Visual examination is also normal. ESR is 103 mm/h. Temporal artery biopsy shows multinuclear giant cells and internal elastic membrane fragmentation.","Inclusion Criteria:
+
+* Age older than 50 years
+* Fulfilling ACR/EULAR criteria
+* Disease duration≤6 months
+* No steroid since 2 weeks prior randomization
+* PMR-AS≥ 17
+* Absence of signs or symptoms of other musculoskeletal or connective tissue conditions
+* Able to give informed consent
+* Concomitant treatments with methotrexate or hydroxychloroquine are not permitted.
+
+Exclusion Criteria:
+
+* Clinical symptoms of giant cell arteritis
+* Uncontrolled high blood pressure or cardiovascular disease
+* Clinical evidence of significant unstable or uncontrolled acute or chronic diseases not due to PMR
+* Planned surgical procedure or medical history, blood abnormalities or any clinical condition that compromises inclusion
+* History of malignant neoplasm within the last 5 years.
+* Current active infection not controlled
+* Detailed exclusion criteria related to prior or concomitant therapy, general safety and laboratory data are reported in the protocol"
+not_relevant -> excluded,0.3886327315954146,49,NCT01697891,A Pilot Study of ALTENS in Improving Dysphagia Induced by IMRT for Head and Neck Cancers,Head and Neck Cancer; Dysphagia,"A 50-year-old woman comes to the clinic complaining of difficulty swallowing both liquids and solid foods, as well as occasional cough while eating.  She also has difficulty lifting her arms above her head and getting up from a chair. The weakness seems to get worse gradually. The patient has no prior medical problems and takes no medications.  Vital signs are normal.  Physical examination shows an erythematous rash on the upper eyelids. There are some red papules over joints of her hands. The rest of the physical examination is unremarkable. Antinuclear antibodies, anti-Jo-1 antibodies and anti-MDA5 antibody are positive.  Muscle biopsy shows perifascicular inflammation and atrophy of the fascicle and surrounding blood vessels.","Inclusion Criteria:This study will recruit patients with head and neck cancers treated with radiation+/- chemotherapy and who meet the following criteria (EAT-10 assessment will be used for screening):
+
+Inclusion Criteria
+
+1. present with dysphagia symptoms
+2. with no evidence of residue cancer
+3. are within 3 months (but past 1 month) after treatment completion
+4. show positive dysphagia (EAT-10 score of \> 3) and/ or aspiration on barium swallow study
+5. are over 18 years old
+6. are able to read and write fluent English
+7. can give informed consent
+
+Exclusion Criteria:
+
+1. have unstable heart disease
+2. have infectious disease transmissible by blood or body fluid, including hepatitis and HIV
+3. have skin disease at site of study acupuncture points that prevents the application of electrodes"
