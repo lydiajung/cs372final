@@ -1,7 +1,6 @@
 """Data loading for the eligibility-assessment half of TrialMatch.
 
-AI attribution: this file was generated with the help of Claude Code (Claude Opus 5.5)
-and then reviewed and tested by the eligibility owner. See ATTRIBUTION.md.
+Written with AI assistance; see ATTRIBUTION.md.
 
 What this module gives you
 --------------------------

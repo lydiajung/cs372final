@@ -1,7 +1,6 @@
 """Fast unit tests for the eligibility package (no model download needed).
 
-AI attribution: this file was generated with the help of Claude Code (Claude Opus 5.5)
-and then reviewed by the eligibility owner. See ATTRIBUTION.md.
+Written with AI assistance; see ATTRIBUTION.md.
 
 Run with:  python -m pytest tests/ -q
 """

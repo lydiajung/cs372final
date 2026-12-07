@@ -1,7 +1,6 @@
 """Zero-shot trial-level eligibility classification.
 
-AI attribution: this file was generated with the help of Claude Code (Claude Opus 5.5)
-and then reviewed and tested by the eligibility owner. See ATTRIBUTION.md.
+Written with AI assistance; see ATTRIBUTION.md.
 
 "Zero-shot" means the model gets instructions but no worked examples. Given a
 patient note and one trial, it answers with one of the TREC labels:

@@ -1,7 +1,6 @@
 """Label scoring with calibration, for zero-shot, few-shot or chain-of-thought prompts.
 
-AI attribution: this file was generated with Claude Code (Claude Opus 5.5)
-and then reviewed and tested by the eligibility owner. See ATTRIBUTION.md.
+Written with AI assistance; see ATTRIBUTION.md.
 
 Steps (identical for every prompt, so the comparison is controlled):
 1. Score a balanced sample of TREC 2021 pairs (development set) and average the

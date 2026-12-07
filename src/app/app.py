@@ -1,7 +1,6 @@
 """TrialMatch web demo (Gradio): type a patient description, get ranked trials.
 
-AI attribution: this file was generated with Claude Code (Claude Opus 5.5)
-and then reviewed and tested by the eligibility owner. See ATTRIBUTION.md.
+Written with AI assistance; see ATTRIBUTION.md.
 
 Run on a GPU machine (Duke OnDemand), from the repository root:
     USE_HUB_KERNELS=NO python -u -m src.app.app --share

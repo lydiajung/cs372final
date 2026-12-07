@@ -1,6 +1,6 @@
 """Tests for the TrialMatch demo pipeline, with fake models (no GPU, no downloads).
 
-AI attribution: generated with Claude Code (Claude Opus 5.5); see ATTRIBUTION.md.
+Written with AI assistance; see ATTRIBUTION.md.
 """
 
 import pytest

@@ -1,7 +1,6 @@
 """In-context learning for eligibility: few-shot examples and chain-of-thought.
 
-AI attribution: this file was generated with Claude Code (Claude Opus 5.5)
-and then reviewed and tested by the eligibility owner. See ATTRIBUTION.md.
+Written with AI assistance; see ATTRIBUTION.md.
 
 Both methods keep the model, the scoring and the calibration identical to
 zero-shot label scoring; only the prompt changes. That makes the comparison

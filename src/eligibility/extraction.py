@@ -1,7 +1,6 @@
 """Extract structured facts (age, sex, conditions) from a patient description.
 
-AI attribution: this file was generated with Claude Code (Claude Opus 5.5)
-and then reviewed and tested by the eligibility owner. See ATTRIBUTION.md.
+Written with AI assistance; see ATTRIBUTION.md.
 
 Example:
     "A 45-year-old man with anaplastic astrocytoma and hypertension ..."

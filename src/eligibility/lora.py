@@ -1,7 +1,6 @@
 """LoRA supervised fine-tuning (SFT) of the eligibility model.
 
-AI attribution: this file was generated with Claude Code (Claude Opus 5.5)
-and then reviewed and tested by the eligibility owner. See ATTRIBUTION.md.
+Written with AI assistance; see ATTRIBUTION.md.
 
 Idea
 ----

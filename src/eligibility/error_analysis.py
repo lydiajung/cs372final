@@ -1,7 +1,6 @@
 """Error analysis for the eligibility classifier (no model needed).
 
-AI attribution: this file was generated with Claude Code (Claude Opus 5.5)
-and then reviewed and tested by the eligibility owner. See ATTRIBUTION.md.
+Written with AI assistance; see ATTRIBUTION.md.
 
 Reads the saved predictions of the main methods on the same 150 TREC 2022
 test pairs and produces:

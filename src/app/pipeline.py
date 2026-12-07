@@ -1,7 +1,6 @@
 """TrialMatch pipeline: patient description -> ranked trials with eligibility.
 
-AI attribution: this file was generated with Claude Code (Claude Opus 5.5)
-and then reviewed and tested by the eligibility owner. See ATTRIBUTION.md.
+Written with AI assistance; see ATTRIBUTION.md.
 
 This is the full system the demo shows, as one object:
 

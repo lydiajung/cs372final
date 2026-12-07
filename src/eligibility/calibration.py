@@ -1,7 +1,6 @@
 """Correct a model's constant bias toward some labels ("label bias").
 
-AI attribution: this file was generated with Claude Code (Claude Opus 5.5)
-and then reviewed and tested by the eligibility owner. See ATTRIBUTION.md.
+Written with AI assistance; see ATTRIBUTION.md.
 
 The problem: our zero-shot models prefer one label for almost every pair
 (0.5B: "eligible", 1.5B: "excluded"), no matter what the patient looks like.

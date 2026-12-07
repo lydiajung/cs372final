@@ -1,7 +1,6 @@
 """Compare three extraction prompt designs against hand-labeled patient notes.
 
-AI attribution: this file was generated with Claude Code (Claude Opus 5.5)
-and then reviewed and tested by the eligibility owner. See ATTRIBUTION.md.
+Written with AI assistance; see ATTRIBUTION.md.
 
 Step A (once, laptop is fine, no model needed): create the labeling sheet
     python -m src.eligibility.run_extraction --make-template --n 15

@@ -1,7 +1,6 @@
 """Fine-tune the eligibility model with LoRA on TREC 2021, then test on TREC 2022.
 
-AI attribution: this file was generated with Claude Code (Claude Opus 5.5)
-and then reviewed and tested by the eligibility owner. See ATTRIBUTION.md.
+Written with AI assistance; see ATTRIBUTION.md.
 
 Data split (all by patient, so no patient appears in two splits):
     train      : 2021 pairs from 60 patients, balanced per label (400 each by default)

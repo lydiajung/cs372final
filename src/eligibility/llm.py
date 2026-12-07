@@ -1,7 +1,6 @@
 """A small wrapper around a pretrained, instruction-tuned language model.
 
-AI attribution: this file was generated with the help of Claude Code (Claude Opus 5.5)
-and then reviewed and tested by the eligibility owner. See ATTRIBUTION.md.
+Written with AI assistance; see ATTRIBUTION.md.
 
 Why a wrapper? Every eligibility method in this project (zero-shot, few-shot,
 chain-of-thought, and later the LoRA fine-tuned model) needs the same three

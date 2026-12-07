@@ -1,7 +1,6 @@
 """Run the zero-shot eligibility classifier on a balanced sample and score it.
 
-AI attribution: this file was generated with Claude Code (Claude Opus 5.5)
-and then reviewed and tested by the eligibility owner. See ATTRIBUTION.md.
+Written with AI assistance; see ATTRIBUTION.md.
 
 Example (laptop, quick check):
     python -m src.eligibility.run_zero_shot --year 2022 --n-per-label 10
