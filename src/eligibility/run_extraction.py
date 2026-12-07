@@ -9,6 +9,10 @@ Step A (once, laptop is fine, no model needed): create the labeling sheet
 
 Step B (GPU): run all three prompt designs and compare
     python -m src.eligibility.run_extraction --model Qwen/Qwen2.5-1.5B-Instruct
+
+Step C (laptop is fine, no model needed): after correcting labels or the
+scoring code, re-score the replies saved by step B
+    python -m src.eligibility.run_extraction --rescore --model Qwen/Qwen2.5-1.5B-Instruct
 """
 
 from __future__ import annotations
@@ -59,26 +63,64 @@ def main():
     parser.add_argument("--n", type=int, default=15, help="number of notes in the labeling sheet")
     parser.add_argument("--seed", type=int, default=0)
     parser.add_argument("--model", default="Qwen/Qwen2.5-1.5B-Instruct")
+    parser.add_argument("--rescore", action="store_true",
+                        help="re-score saved replies against the current labels (no model needed)")
     args = parser.parse_args()
 
     if args.make_template:
         make_template(args.n, args.seed)
         return
 
-    from .llm import LocalLLM   # imported here so --make-template never loads torch
-
     sheet = load_gold()
-    gold = [gold_record(row) for _, row in sheet.iterrows()]
-    print(f"Evaluating {len(gold)} hand-labeled notes")
-    llm = LocalLLM(args.model)
+    tag = args.model.split("/")[-1]
+    out_dir = DATA_DIR / "results"
+    predictions_path = out_dir / f"extraction_predictions_{tag}.csv"
 
+    if args.rescore:
+        # Reuse the model replies saved by an earlier run; no model is loaded.
+        saved = pd.read_csv(predictions_path, dtype=str).fillna("")
+        replies = {d: dict(zip(saved.loc[saved["design"] == d, "topic_id"], saved.loc[saved["design"] == d, "reply"]))
+                   for d in PROMPT_DESIGNS if d in set(saved["design"])}
+        # Keep the timings measured during the original model run.
+        old_summary = pd.read_csv(out_dir / f"extraction_summary_{tag}.csv", index_col="design")
+        seconds = old_summary["seconds_per_note"].to_dict()
+        print(f"Re-scoring saved replies from {predictions_path.relative_to(DATA_DIR.parent)}")
+    else:
+        from .llm import LocalLLM   # imported here so --make-template / --rescore never load torch
+        llm = LocalLLM(args.model)
+        replies, seconds = {}, {}
+        for design in PROMPT_DESIGNS:
+            replies[design], times = {}, []
+            for _, row in sheet.iterrows():
+                start = time.time()
+                replies[design][row["topic_id"]] = llm.chat(build_messages(row["patient_text"], design),
+                                                            max_new_tokens=150)
+                times.append(time.time() - start)
+            seconds[design] = sum(times) / len(times)
+            print(f"  finished design '{design}'")
+
+    table, rows = score_replies(sheet, replies, seconds)
+    print(f"\nPrompt design comparison ({len(sheet)} hand-labeled notes):")
+    print(table.round(3).to_string())
+
+    out_dir.mkdir(parents=True, exist_ok=True)
+    table.to_csv(out_dir / f"extraction_summary_{tag}.csv")
+    pd.DataFrame(rows).to_csv(predictions_path, index=False)   # replies unchanged; parsed fields refreshed
+    print(f"\nSaved results to data/results/extraction_*_{tag}.csv")
+
+
+def score_replies(sheet: pd.DataFrame, replies: dict, seconds: dict):
+    """Parse every saved reply and score each design against the hand labels.
+
+    replies: {design: {topic_id: model reply text}}
+    Returns (summary table, per-note rows).
+    """
+    gold = [gold_record(row) for _, row in sheet.iterrows()]
     summary, rows = [], []
-    for design in PROMPT_DESIGNS:
-        predictions, n_valid, seconds = [], 0, []
+    for design, by_topic in replies.items():
+        predictions, n_valid = [], 0
         for (_, row), g in zip(sheet.iterrows(), gold):
-            start = time.time()
-            reply = llm.chat(build_messages(row["patient_text"], design), max_new_tokens=150)
-            seconds.append(time.time() - start)
+            reply = by_topic[row["topic_id"]]
             raw = parse_json(reply)
             n_valid += raw is not None
             pred = normalize(raw)
@@ -88,21 +130,9 @@ def main():
                          "pred_sex": pred["sex"], "gold_sex": g["sex"],
                          "pred_conditions": "; ".join(pred["conditions"]),
                          "gold_conditions": "; ".join(g["conditions"])})
-        metrics = score_extractions(predictions, gold)
-        summary.append({"design": design, "valid_json": n_valid / len(gold), **metrics,
-                        "seconds_per_note": sum(seconds) / len(seconds)})
-        print(f"  finished design '{design}'")
-
-    table = pd.DataFrame(summary).set_index("design")
-    print("\nPrompt design comparison:")
-    print(table.round(3).to_string())
-
-    out_dir = DATA_DIR / "results"
-    out_dir.mkdir(parents=True, exist_ok=True)
-    tag = args.model.split("/")[-1]
-    table.to_csv(out_dir / f"extraction_summary_{tag}.csv")
-    pd.DataFrame(rows).to_csv(out_dir / f"extraction_predictions_{tag}.csv", index=False)
-    print(f"\nSaved summary and per-note predictions to data/results/extraction_*_{tag}.csv")
+        summary.append({"design": design, "valid_json": n_valid / len(gold),
+                        **score_extractions(predictions, gold), "seconds_per_note": seconds[design]})
+    return pd.DataFrame(summary).set_index("design"), rows
 
 
 if __name__ == "__main__":

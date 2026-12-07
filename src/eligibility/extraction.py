@@ -10,10 +10,14 @@ Example:
 Why: age and sex drive simple, transparent rule checks against a trial's age
 range and sex (step 5), and the app can show the user what was understood.
 
-We compare three prompt designs (rubric: prompt engineering with >= 3 designs):
+We compare four prompt designs (rubric: prompt engineering with >= 3 designs):
     minimal         - one sentence asking for JSON
     schema          - exact JSON schema plus rules (types, "unknown", no guessing)
     schema_example  - the schema prompt plus one worked example
+    schema_full_names - the schema prompt, but asking for full disease names
+                        instead of abbreviations. Added after error analysis:
+                        the schema prompts wrote "chf", "copd", "bph", which do
+                        not match the hand labels or the wording of trial criteria.
 """
 
 from __future__ import annotations
@@ -40,6 +44,16 @@ Rules:
 - Output only the JSON object, nothing else."""
 
 # A made-up note (not from TREC) so the example never leaks test data.
+# Same rules, but full names instead of abbreviations (see module docstring).
+_SCHEMA_RULES_FULL_NAMES = _SCHEMA_RULES.replace(
+    '- Use short names, e.g. "type 2 diabetes", "hypertension".',
+    # Example abbreviations deliberately do NOT occur in the hand-labeled notes,
+    # so the prompt gives no answers for the notes it is scored on.
+    '- Write full disease names and expand abbreviations, e.g. "multiple sclerosis" not "MS",\n'
+    '  "systemic lupus erythematosus" not "SLE".',
+)
+assert _SCHEMA_RULES_FULL_NAMES != _SCHEMA_RULES
+
 _EXAMPLE_NOTE = (
     "A 62-year-old woman with a history of type 2 diabetes and hypertension presents "
     "with two days of fever and productive cough. She was treated for breast cancer "
@@ -56,6 +70,8 @@ def build_messages(patient: str, design: str) -> list[dict]:
         user = f"Extract the patient's age, sex and medical conditions from this note as JSON.\n\nNote:\n{patient}"
     elif design == "schema":
         user = f"{_SCHEMA_RULES}\n\nNote:\n{patient}"
+    elif design == "schema_full_names":
+        user = f"{_SCHEMA_RULES_FULL_NAMES}\n\nNote:\n{patient}"
     elif design == "schema_example":
         user = (f"{_SCHEMA_RULES}\n\nExample note:\n{_EXAMPLE_NOTE}\nExample answer:\n{_EXAMPLE_ANSWER}"
                 f"\n\nNote:\n{patient}")
@@ -64,7 +80,7 @@ def build_messages(patient: str, design: str) -> list[dict]:
     return [{"role": "system", "content": SYSTEM_PROMPT}, {"role": "user", "content": user}]
 
 
-PROMPT_DESIGNS = ("minimal", "schema", "schema_example")
+PROMPT_DESIGNS = ("minimal", "schema", "schema_example", "schema_full_names")
 
 # ---------------------------------------------------------------------------
 # Parsing the model's reply
@@ -112,12 +128,28 @@ def normalize_sex(value) -> str:
     return "unknown"
 
 
+_NAME_KEYS = ("condition", "condition_name", "name", "diagnosis", "disease")
+
+
+def _condition_name(item) -> str:
+    """A condition may come back as a plain string or, from loosely prompted
+    models, as an object like {"condition": "copd", "duration": "2 years"}.
+    For objects keep only the name; turning the whole object into one string
+    would let the lenient matcher hit words in unrelated fields."""
+    if isinstance(item, dict):
+        for key in _NAME_KEYS:
+            if isinstance(item.get(key), str):
+                return item[key]
+        return ""
+    return str(item)
+
+
 def normalize_conditions(value) -> list[str]:
     if isinstance(value, str):
         value = re.split(r"[;,]", value)
     if not isinstance(value, list):
         return []
-    cleaned = [re.sub(r"\s+", " ", str(v)).strip().lower() for v in value]
+    cleaned = [re.sub(r"\s+", " ", _condition_name(v)).strip().lower() for v in value]
     return [c for c in dict.fromkeys(cleaned) if c]   # drop blanks and duplicates
 
 

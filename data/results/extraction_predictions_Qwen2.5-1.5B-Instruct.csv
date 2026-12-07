@@ -46,7 +46,7 @@ minimal,9,"```json
     }
   ]
 }
-```",41.0,41,male,male,"{'condition': 'seizures', 'onset_age': 13, 'medication': 'dilantin'}; {'condition': 'chf (congestive heart failure)', 'onset_age': none}; {'condition': 'epilepsy', 'onset_age': 13, 'medications': ['phenobarbital']}",intellectual disability; congestive heart failure; epilepsy; anoxic brain injury; depression
+```",41.0,41,male,male,seizures; chf (congestive heart failure); epilepsy,intellectual disability; congestive heart failure; epilepsy; anoxic brain injury; depression
 minimal,18,"```json
 {
   ""patient_age"": 78,
@@ -62,7 +62,7 @@ minimal,18,"```json
     }
   ]
 }
-```",,78,male,male,"{'condition_name': 'benign prostatic hyperplasia (bph)', 'surgery': 'multiple urological procedures'}; {'condition_name': 'severe 2cm bulbar urethral stricture', 'treatment': 'flexible cystoscopy followed by surgical intervention'}",benign prostatic hyperplasia; urethral stricture
+```",,78,male,male,benign prostatic hyperplasia (bph); severe 2cm bulbar urethral stricture,benign prostatic hyperplasia; urethral stricture
 minimal,19,"```json
 {
   ""age"": ""65"",
@@ -90,7 +90,7 @@ minimal,19,"```json
     }
   ]
 }
-```",65.0,65,male,male,"{'condition': 'coronary artery disease (cad)', 'type': 'history'}; {'condition': 'prior myocardial infarction (mi)', 'type': 'history'}; {'condition': 'hypertension (hld)', 'type': 'history'}; {'condition': 'ventricular tachycardia (vt)', 'type': 'current'}; {'condition': 'syncope', 'type': 'current'}",coronary artery disease; myocardial infarction; hyperlipidemia; hypertension; ventricular tachycardia
+```",65.0,65,male,male,coronary artery disease (cad); prior myocardial infarction (mi); hypertension (hld); ventricular tachycardia (vt); syncope,coronary artery disease; myocardial infarction; hyperlipidemia; hypertension; ventricular tachycardia
 minimal,28,"```json
 {
   ""age"": 60,
@@ -106,7 +106,7 @@ minimal,28,"```json
     }
   ]
 }
-```",60.0,60,male,male,"{'condition': 'copd (chronic obstructive pulmonary disease)', 'duration': 'since 2 years'}; {'condition': 'bph (benign prostatic hyperplasia)', 'medication': 'flomax'}",chronic obstructive pulmonary disease; benign prostatic hyperplasia; obesity
+```",60.0,60,male,male,copd (chronic obstructive pulmonary disease); bph (benign prostatic hyperplasia),chronic obstructive pulmonary disease; benign prostatic hyperplasia; obesity
 minimal,34,"```json
 {
   ""age"": 47,
@@ -141,7 +141,7 @@ minimal,39,"```json
     }
   ]
 }
-```",,0,female,female,{'condition_name': 'neonatal jaundice'},neonatal jaundice
+```",,0,female,female,neonatal jaundice,neonatal jaundice
 minimal,46,"```json
 {
   ""age"": 30,
@@ -169,7 +169,7 @@ minimal,46,"```json
     }
   ]
 }
-```",30.0,30,male,male,"{'condition': 'cough', 'duration': '10 days'}; {'condition': 'profuse nocturnal sweating', 'duration': '10 days'}; {'condition': 'loss of appetite', 'duration': '10 days'}; {'condition': 'traveling to india', 'date': '1 month ago'}; {'condition': 'tb vaccination negative', 'reason': 'not vaccinated'}",
+```",30.0,30,male,male,cough; profuse nocturnal sweating; loss of appetite; traveling to india; tb vaccination negative,
 minimal,49,"```json
 {
   ""patient_age"": ""12 years"",
@@ -186,7 +186,7 @@ minimal,49,"```json
     }
   ]
 }
-```",,12,female,female,{'condition_name': 'turner syndrome'}; {'condition_name': 'obesity'}; {'condition_name': 'mental retardation'},turner syndrome; obesity; intellectual disability
+```",,12,female,female,turner syndrome; obesity; mental retardation,turner syndrome; obesity; intellectual disability
 minimal,50,"```json
 {
   ""patient_age"": ""5 months"",
@@ -197,7 +197,7 @@ minimal,50,"```json
     }
   ]
 }
-```",,0,male,male,{'condition_name': 'abdominal undescended testis'},undescended testis
+```",,0,male,male,abdominal undescended testis,undescended testis
 minimal,52,"```json
 {
   ""patient_age"": 34,
@@ -223,7 +223,7 @@ minimal,52,"```json
     }
   ]
 }
-```",,34,male,male,{'condition_name': 'v. cholerae infection'}; {'condition_name': 'severe diarrhea'}; {'condition_name': 'abdominal pain'}; {'condition_name': 'bloating'}; {'condition_name': 'nausea'}; {'condition_name': 'loose bowel movements'},
+```",,34,male,male,v. cholerae infection; severe diarrhea; abdominal pain; bloating; nausea; loose bowel movements,
 minimal,54,"```json
 {
   ""age"": 57,
@@ -264,7 +264,7 @@ minimal,62,"```json
     }
   ]
 }
-```",46.0,46,male,male,{'condition': 'cad'}; {'condition': 'frequent headaches'},carotid artery stenosis
+```",46.0,46,male,male,cad; frequent headaches,carotid artery stenosis
 minimal,63,"```json
 {
   ""age"": 54,
@@ -278,7 +278,7 @@ minimal,63,"```json
     }
   ]
 }
-```",54.0,54,female,female,{'condition': 'hypercholesterolemia'}; {'condition': '2 nvds'},obesity; hypercholesterolemia; gallstones; common bile duct stones
+```",54.0,54,female,female,hypercholesterolemia; 2 nvds,obesity; hypercholesterolemia; gallstones; common bile duct stones
 minimal,66,"```json
 {
   ""patient_age"": 16,

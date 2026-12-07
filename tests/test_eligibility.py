@@ -121,3 +121,14 @@ def test_score_extractions():
 def test_three_extraction_designs_exist_and_differ():
     designs = [build_extraction_messages("note", d)[1]["content"] for d in ("minimal", "schema", "schema_example")]
     assert len(set(designs)) == 3 and "Example note" in designs[2]
+
+
+def test_nested_condition_objects_keep_only_the_name():
+    raw = {"conditions": [{"condition": "COPD (chronic obstructive pulmonary disease)", "duration": "2 years"},
+                          {"condition_name": "BPH", "medication": "flomax"}, "asthma"]}
+    assert normalize(raw)["conditions"] == ["copd (chronic obstructive pulmonary disease)", "bph", "asthma"]
+
+
+def test_full_names_design_replaces_the_short_names_rule():
+    text = build_extraction_messages("note", "schema_full_names")[1]["content"]
+    assert "expand abbreviations" in text and "Use short names" not in text
