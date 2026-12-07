@@ -169,7 +169,7 @@ minimal,46,"```json
     }
   ]
 }
-```",30.0,30,male,male,cough; profuse nocturnal sweating; loss of appetite; traveling to india; tb vaccination negative,
+```",30.0,30,male,male,cough; profuse nocturnal sweating; loss of appetite; traveling to india; tb vaccination negative,tuberculosis
 minimal,49,"```json
 {
   ""patient_age"": ""12 years"",
@@ -223,7 +223,7 @@ minimal,52,"```json
     }
   ]
 }
-```",,34,male,male,v. cholerae infection; severe diarrhea; abdominal pain; bloating; nausea; loose bowel movements,
+```",,34,male,male,v. cholerae infection; severe diarrhea; abdominal pain; bloating; nausea; loose bowel movements,cholera
 minimal,54,"```json
 {
   ""age"": 57,
@@ -250,7 +250,7 @@ minimal,54,"```json
       ""score"": ""above 4""
     },
     {
-      ""condition_name"":",,57,unknown,female,,wegener's granulomatosis
+      ""condition_name"":",,57,unknown,male,,wegener's granulomatosis
 minimal,62,"```json
 {
   ""age"": 46,
@@ -373,7 +373,7 @@ schema,46,"```json
     ""TB""
   ]
 }
-```",30.0,30,male,male,tb,
+```",30.0,30,male,male,tb,tuberculosis
 schema,49,"```json
 {
   ""age"": 12,
@@ -400,7 +400,7 @@ schema,52,"```json
     ""V. cholerae infection""
   ]
 }
-```",34.0,34,male,male,v. cholerae infection,
+```",34.0,34,male,male,v. cholerae infection,cholera
 schema,54,"```json
 {
   ""age"": 57,
@@ -409,7 +409,7 @@ schema,54,"```json
     ""Wegener's granulomatosis""
   ]
 }
-```",57.0,57,male,female,wegener's granulomatosis,wegener's granulomatosis
+```",57.0,57,male,male,wegener's granulomatosis,wegener's granulomatosis
 schema,62,"```json
 {
   ""age"": 46,
@@ -521,7 +521,7 @@ schema_example,46,"```json
     ""TB""
   ]
 }
-```",30.0,30,male,male,tb,
+```",30.0,30,male,male,tb,tuberculosis
 schema_example,49,"```json
 {
   ""age"": 12,
@@ -548,7 +548,7 @@ schema_example,52,"```json
     ""V. cholerae infection""
   ]
 }
-```",34.0,34,male,male,v. cholerae infection,
+```",34.0,34,male,male,v. cholerae infection,cholera
 schema_example,54,"```json
 {
   ""age"": 57,
@@ -557,7 +557,7 @@ schema_example,54,"```json
     ""Wegener's granulomatosis""
   ]
 }
-```",57.0,57,male,female,wegener's granulomatosis,wegener's granulomatosis
+```",57.0,57,male,male,wegener's granulomatosis,wegener's granulomatosis
 schema_example,62,"```json
 {
   ""age"": 46,
@@ -578,6 +578,154 @@ schema_example,63,"```json
 }
 ```",54.0,54,unknown,female,hypercholesterolemia; 2 nvds,obesity; hypercholesterolemia; gallstones; common bile duct stones
 schema_example,66,"```json
+{
+  ""age"": 16,
+  ""sex"": ""female"",
+  ""conditions"": [
+    ""Hashimoto disease""
+  ]
+}
+```",16.0,16,female,female,hashimoto disease,hashimoto disease
+schema_full_names,6,"```json
+{
+  ""age"": 55,
+  ""sex"": ""female"",
+  ""conditions"": [
+    ""ESRD on HD"",
+    ""peritoneal dialysis"",
+    ""C difficile infection"",
+    ""leukocytosis""
+  ]
+}
+```",55.0,55,female,female,esrd on hd; peritoneal dialysis; c difficile infection; leukocytosis,end-stage renal disease; clostridium difficile infection
+schema_full_names,9,"```json
+{
+  ""age"": 41,
+  ""sex"": ""male"",
+  ""conditions"": [
+    ""severe intellectual disability"",
+    ""CHF"",
+    ""epilepsy""
+  ]
+}
+```",41.0,41,male,male,severe intellectual disability; chf; epilepsy,intellectual disability; congestive heart failure; epilepsy; anoxic brain injury; depression
+schema_full_names,18,"```json
+{
+  ""age"": 78,
+  ""sex"": ""male"",
+  ""conditions"": [
+    ""BPH""
+  ]
+}
+```",78.0,78,male,male,bph,benign prostatic hyperplasia; urethral stricture
+schema_full_names,19,"```json
+{
+  ""age"": 65,
+  ""sex"": ""male"",
+  ""conditions"": [
+    ""CAD"",
+    ""prior MI"",
+    ""HLD"",
+    ""HTN"",
+    ""ventricular tachycardia"",
+    ""syncope""
+  ]
+}
+```",65.0,65,male,male,cad; prior mi; hld; htn; ventricular tachycardia; syncope,coronary artery disease; myocardial infarction; hyperlipidemia; hypertension; ventricular tachycardia
+schema_full_names,28,"```json
+{
+  ""age"": 60,
+  ""sex"": ""male"",
+  ""conditions"": [
+    ""COPD""
+  ]
+}
+```",60.0,60,male,male,copd,chronic obstructive pulmonary disease; benign prostatic hyperplasia; obesity
+schema_full_names,34,"```json
+{
+  ""age"": 47,
+  ""sex"": ""female"",
+  ""conditions"": [
+    ""major depressive disorder"",
+    ""anorexia nervosa"",
+    ""menopause-related depression""
+  ]
+}
+```",47.0,47,female,female,major depressive disorder; anorexia nervosa; menopause-related depression,
+schema_full_names,39,"```json
+{
+  ""age"": 0,
+  ""sex"": ""female"",
+  ""conditions"": [
+    ""neonatal jaundice""
+  ]
+}
+```",0.0,0,female,female,neonatal jaundice,neonatal jaundice
+schema_full_names,46,"```json
+{
+  ""age"": 30,
+  ""sex"": ""male"",
+  ""conditions"": [
+    ""TB""
+  ]
+}
+```",30.0,30,male,male,tb,tuberculosis
+schema_full_names,49,"```json
+{
+  ""age"": 12,
+  ""sex"": ""female"",
+  ""conditions"": [
+    ""Turner syndrome""
+  ]
+}
+```",12.0,12,female,female,turner syndrome,turner syndrome; obesity; intellectual disability
+schema_full_names,50,"```json
+{
+  ""age"": 5,
+  ""sex"": ""male"",
+  ""conditions"": [
+    ""abdominal undescended testis""
+  ]
+}
+```",5.0,0,male,male,abdominal undescended testis,undescended testis
+schema_full_names,52,"```json
+{
+  ""age"": 34,
+  ""sex"": ""male"",
+  ""conditions"": [
+    ""V. cholerae infection""
+  ]
+}
+```",34.0,34,male,male,v. cholerae infection,cholera
+schema_full_names,54,"```json
+{
+  ""age"": 57,
+  ""sex"": ""male"",
+  ""conditions"": [
+    ""Wegener's granulomatosis""
+  ]
+}
+```",57.0,57,male,male,wegener's granulomatosis,wegener's granulomatosis
+schema_full_names,62,"```json
+{
+  ""age"": 46,
+  ""sex"": ""male"",
+  ""conditions"": [
+    ""CAD""
+  ]
+}
+```",46.0,46,male,male,cad,carotid artery stenosis
+schema_full_names,63,"```json
+{
+  ""age"": 54,
+  ""sex"": ""female"",
+  ""conditions"": [
+    ""hypercholesterolemia"",
+    ""NVD""
+  ]
+}
+```",54.0,54,female,female,hypercholesterolemia; nvd,obesity; hypercholesterolemia; gallstones; common bile duct stones
+schema_full_names,66,"```json
 {
   ""age"": 16,
   ""sex"": ""female"",
