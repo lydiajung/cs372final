@@ -25,6 +25,7 @@ validation and early stopping.
 
 from __future__ import annotations
 
+import contextlib
 import math
 import random
 import time
@@ -36,6 +37,24 @@ from torch.utils.data import DataLoader
 from .zero_shot import LABEL_OPTIONS, build_messages
 
 IGNORE_INDEX = -100   # positions with this label are skipped by the loss
+
+
+def autocast(device: str, amp_dtype: torch.dtype | None):
+    """Run the forward pass in 16-bit where safe (matrix multiplies) and in
+    float32 where needed (softmax, loss). No-op when amp_dtype is None."""
+    if amp_dtype is None:
+        return contextlib.nullcontext()
+    return torch.autocast(device_type=device, dtype=amp_dtype)
+
+
+def make_grad_scaler(amp_dtype: torch.dtype | None):
+    """float16 gradients can underflow to 0. The scaler multiplies the loss by a
+    large factor before backward and divides it out before the optimizer step,
+    skipping steps whose gradients overflowed. bfloat16 / float32 do not need it."""
+    enabled = amp_dtype == torch.float16
+    if hasattr(torch, "amp") and hasattr(torch.amp, "GradScaler"):
+        return torch.amp.GradScaler("cuda", enabled=enabled)
+    return torch.cuda.amp.GradScaler(enabled=enabled)
 
 
 # ---------------------------------------------------------------------------
@@ -78,16 +97,31 @@ def make_collate_fn(pad_token_id: int):
 # Model
 # ---------------------------------------------------------------------------
 
+def choose_precision(device: str) -> torch.dtype | None:
+    """Which 16-bit type to use for mixed-precision training (None = plain float32).
+
+    - Newer GPUs (Ampere+) support bfloat16: same range as float32, no scaling needed.
+    - Older GPUs such as the RTX 2080 Ti only have fast float16, which needs a
+      GradScaler so small gradients do not underflow to zero.
+    - CPU / Apple MPS: plain float32 (only used for small smoke tests).
+    """
+    if device != "cuda":
+        return None
+    return torch.bfloat16 if torch.cuda.is_bf16_supported() else torch.float16
+
+
 def load_lora_model(model_name: str, r: int, alpha: int, dropout: float, device: str,
                     gradient_checkpointing: bool = True):
-    """Base model (frozen) + trainable LoRA adapters on the attention projections."""
+    """Base model (frozen) + trainable LoRA adapters on the attention projections.
+
+    Mixed precision: the frozen base weights are stored in 16-bit (half the
+    memory, fast tensor cores), while peft keeps the small trainable LoRA
+    weights in float32 so the optimizer updates stay accurate.
+    """
     from peft import LoraConfig, get_peft_model
     from transformers import AutoModelForCausalLM
 
-    # bf16 halves memory and is numerically safe for training on recent GPUs;
-    # otherwise fall back to float32 (plain fp16 training is unstable without loss scaling).
-    use_bf16 = device == "cuda" and torch.cuda.is_bf16_supported()
-    dtype = torch.bfloat16 if use_bf16 else torch.float32
+    dtype = choose_precision(device) or torch.float32
     model = AutoModelForCausalLM.from_pretrained(model_name, torch_dtype=dtype)
 
     if gradient_checkpointing:
@@ -100,9 +134,14 @@ def load_lora_model(model_name: str, r: int, alpha: int, dropout: float, device:
     config = LoraConfig(r=r, lora_alpha=alpha, lora_dropout=dropout, task_type="CAUSAL_LM",
                         target_modules=["q_proj", "k_proj", "v_proj", "o_proj"])
     model = get_peft_model(model, config).to(device)
+    # Make sure the trainable LoRA weights are float32 even if the base is 16-bit.
+    for p in model.parameters():
+        if p.requires_grad:
+            p.data = p.data.float()
     trainable = sum(p.numel() for p in model.parameters() if p.requires_grad)
     total = sum(p.numel() for p in model.parameters())
-    print(f"LoRA: training {trainable:,} of {total:,} parameters ({100 * trainable / total:.2f}%), dtype={dtype}")
+    print(f"LoRA: training {trainable:,} of {total:,} parameters ({100 * trainable / total:.2f}%); "
+          f"base weights {dtype}, LoRA weights float32")
     return model
 
 
@@ -111,13 +150,14 @@ def load_lora_model(model_name: str, r: int, alpha: int, dropout: float, device:
 # ---------------------------------------------------------------------------
 
 @torch.no_grad()
-def validation_loss(model, loader, device: str) -> float:
+def validation_loss(model, loader, device: str, amp_dtype: torch.dtype | None = None) -> float:
     """Mean loss on the label tokens of the validation set."""
     model.eval()
     total, count = 0.0, 0
     for batch in loader:
         batch = {k: v.to(device) for k, v in batch.items()}
-        loss = model(**batch).loss
+        with autocast(device, amp_dtype):
+            loss = model(**batch).loss
         n = (batch["labels"] != IGNORE_INDEX).sum().item()
         total += loss.item() * n
         count += n
@@ -126,7 +166,8 @@ def validation_loss(model, loader, device: str) -> float:
 
 
 @torch.no_grad()
-def validation_accuracy(model, tokenizer, examples: list[dict], device: str) -> float:
+def validation_accuracy(model, tokenizer, examples: list[dict], device: str,
+                        amp_dtype: torch.dtype | None = None) -> float:
     """Pick the label with the highest log-probability (as LabelScorer does) and
     compare with the true label."""
     model.eval()
@@ -136,7 +177,8 @@ def validation_accuracy(model, tokenizer, examples: list[dict], device: str) -> 
         scores = {}
         for opt, ids in option_ids.items():
             input_ids = torch.tensor([ex["prompt_ids"] + ids], device=device)
-            logits = model(input_ids=input_ids).logits[0, len(ex["prompt_ids"]) - 1:-1].float()
+            with autocast(device, amp_dtype):
+                logits = model(input_ids=input_ids).logits[0, len(ex["prompt_ids"]) - 1:-1].float()
             log_probs = torch.log_softmax(logits, dim=-1)
             scores[opt] = log_probs.gather(1, torch.tensor(ids, device=device).unsqueeze(1)).sum().item()
         correct += max(scores, key=scores.get) == ex["label"]
@@ -159,6 +201,8 @@ def train(model, tokenizer, train_examples: list[dict], val_examples: list[dict]
     """
     from transformers import get_cosine_schedule_with_warmup
 
+    amp_dtype = choose_precision(device)       # bf16 / fp16 mixed precision on GPU, else float32
+    scaler = make_grad_scaler(amp_dtype)
     torch.manual_seed(seed)
     random.seed(seed)
     collate = make_collate_fn(tokenizer.pad_token_id or tokenizer.eos_token_id)
@@ -173,7 +217,7 @@ def train(model, tokenizer, train_examples: list[dict], val_examples: list[dict]
     # Linear warm-up for the first few steps, then cosine decay to 0.
     scheduler = get_cosine_schedule_with_warmup(optimizer, int(warmup_fraction * total_steps), total_steps)
     print(f"Training: {len(train_examples)} examples, {epochs} epochs, {total_steps} optimizer steps "
-          f"(effective batch {batch_size * grad_accum})")
+          f"(effective batch {batch_size * grad_accum}), mixed precision: {amp_dtype or 'off'}")
 
     history, best_val, evals_without_improvement = [], float("inf"), 0
     step, running_loss, running_n, start = 0, 0.0, 0, time.time()
@@ -182,22 +226,25 @@ def train(model, tokenizer, train_examples: list[dict], val_examples: list[dict]
     for epoch in range(epochs):
         for i, batch in enumerate(train_loader):
             batch = {k: v.to(device) for k, v in batch.items()}
-            loss = model(**batch).loss            # cross-entropy on the label tokens only
-            (loss / grad_accum).backward()        # accumulate gradients over grad_accum batches
+            with autocast(device, amp_dtype):
+                loss = model(**batch).loss        # cross-entropy on the label tokens only
+            scaler.scale(loss / grad_accum).backward()   # accumulate gradients over grad_accum batches
             running_loss += loss.item()
             running_n += 1
 
             if (i + 1) % grad_accum != 0 and i + 1 != len(train_loader):
                 continue
+            scaler.unscale_(optimizer)            # back to true gradient size before clipping
             torch.nn.utils.clip_grad_norm_(model.parameters(), max_grad_norm)   # avoid exploding updates
-            optimizer.step()
+            scaler.step(optimizer)                # skipped automatically if fp16 gradients overflowed
+            scaler.update()
             scheduler.step()
             optimizer.zero_grad()
             step += 1
 
             if step % eval_every == 0 or step == total_steps:
-                val_loss = validation_loss(model, val_loader, device)
-                val_acc = validation_accuracy(model, tokenizer, val_examples, device)
+                val_loss = validation_loss(model, val_loader, device, amp_dtype)
+                val_acc = validation_accuracy(model, tokenizer, val_examples, device, amp_dtype)
                 record = {"step": step, "epoch": epoch + (i + 1) / len(train_loader),
                           "train_loss": running_loss / running_n, "val_loss": val_loss,
                           "val_accuracy": val_acc, "lr": scheduler.get_last_lr()[0],
