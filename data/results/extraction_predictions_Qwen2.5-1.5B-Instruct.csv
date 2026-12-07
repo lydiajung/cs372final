@@ -1,0 +1,588 @@
+design,topic_id,reply,pred_age,gold_age,pred_sex,gold_sex,pred_conditions,gold_conditions
+minimal,6,"```json
+{
+  ""age"": ""55"",
+  ""sex"": ""female"",
+  ""medical_conditions"": [
+    {
+      ""condition"": ""ESRD on HD"",
+      ""description"": ""End-stage renal disease requiring hemodialysis""
+    },
+    {
+      ""condition"": ""peritoneal dialysis"",
+      ""description"": ""Peritoneal dialysis treatment""
+    },
+    {
+      ""condition"": ""C difficile infection"",
+      ""history"": [
+        {
+          ""date"": ""just 1 month ago"",
+          ""treatment"": ""antibiotic therapy for 14 days""
+        }
+      ]
+    },
+    {
+      ""condition"": ""prior C difficile infection"",
+      ""history"": [
+        {",,55,unknown,female,,end-stage renal disease; clostridium difficile infection
+minimal,9,"```json
+{
+  ""age"": 41,
+  ""sex"": ""male"",
+  ""medical_conditions"": [
+    {
+      ""condition"": ""seizures"",
+      ""onset_age"": 13,
+      ""medication"": ""Dilantin""
+    },
+    {
+      ""condition"": ""CHF (Congestive Heart Failure)"",
+      ""onset_age"": null
+    },
+    {
+      ""condition"": ""epilepsy"",
+      ""onset_age"": 13,
+      ""medications"": [""phenobarbital""]
+    }
+  ]
+}
+```",41.0,41,male,male,"{'condition': 'seizures', 'onset_age': 13, 'medication': 'dilantin'}; {'condition': 'chf (congestive heart failure)', 'onset_age': none}; {'condition': 'epilepsy', 'onset_age': 13, 'medications': ['phenobarbital']}",intellectual disability; congestive heart failure; epilepsy; anoxic brain injury; depression
+minimal,18,"```json
+{
+  ""patient_age"": 78,
+  ""sex"": ""male"",
+  ""medical_conditions"": [
+    {
+      ""condition_name"": ""Benign Prostatic Hyperplasia (BPH)"",
+      ""surgery"": ""multiple urological procedures""
+    },
+    {
+      ""condition_name"": ""Severe 2cm Bulbar Urethral Stricture"",
+      ""treatment"": ""flexible cystoscopy followed by surgical intervention""
+    }
+  ]
+}
+```",,78,male,male,"{'condition_name': 'benign prostatic hyperplasia (bph)', 'surgery': 'multiple urological procedures'}; {'condition_name': 'severe 2cm bulbar urethral stricture', 'treatment': 'flexible cystoscopy followed by surgical intervention'}",benign prostatic hyperplasia; urethral stricture
+minimal,19,"```json
+{
+  ""age"": ""65"",
+  ""sex"": ""male"",
+  ""medical_conditions"": [
+    {
+      ""condition"": ""Coronary Artery Disease (CAD)"",
+      ""type"": ""history""
+    },
+    {
+      ""condition"": ""Prior Myocardial Infarction (MI)"",
+      ""type"": ""history""
+    },
+    {
+      ""condition"": ""Hypertension (HLD)"",
+      ""type"": ""history""
+    },
+    {
+      ""condition"": ""Ventricular Tachycardia (VT)"",
+      ""type"": ""current""
+    },
+    {
+      ""condition"": ""Syncope"",
+      ""type"": ""current""
+    }
+  ]
+}
+```",65.0,65,male,male,"{'condition': 'coronary artery disease (cad)', 'type': 'history'}; {'condition': 'prior myocardial infarction (mi)', 'type': 'history'}; {'condition': 'hypertension (hld)', 'type': 'history'}; {'condition': 'ventricular tachycardia (vt)', 'type': 'current'}; {'condition': 'syncope', 'type': 'current'}",coronary artery disease; myocardial infarction; hyperlipidemia; hypertension; ventricular tachycardia
+minimal,28,"```json
+{
+  ""age"": 60,
+  ""sex"": ""male"",
+  ""medical_conditions"": [
+    {
+      ""condition"": ""COPD (Chronic Obstructive Pulmonary Disease)"",
+      ""duration"": ""since 2 years""
+    },
+    {
+      ""condition"": ""BPH (Benign Prostatic Hyperplasia)"",
+      ""medication"": ""Flomax""
+    }
+  ]
+}
+```",60.0,60,male,male,"{'condition': 'copd (chronic obstructive pulmonary disease)', 'duration': 'since 2 years'}; {'condition': 'bph (benign prostatic hyperplasia)', 'medication': 'flomax'}",chronic obstructive pulmonary disease; benign prostatic hyperplasia; obesity
+minimal,34,"```json
+{
+  ""age"": 47,
+  ""sex"": ""female"",
+  ""medical_conditions"": [
+    {
+      ""condition"": ""Persistent feelings of sadness"",
+      ""duration"": ""Past 3 weeks""
+    },
+    {
+      ""condition"": ""Lose interest in activities she used to enjoy"",
+      ""duration"": ""Not specified but implied by 'past 3 weeks'""
+    },
+    {
+      ""condition"": ""Depressed mood"",
+      ""duration"": ""Past 3 weeks""
+    },
+    {
+      ""condition"": ""Loss of appetite"",
+      ""duration"": ""Past 3 weeks""
+    },
+    {
+      ""condition"": ""Weight loss (about 5 kg)"",
+      ""duration"": """,,47,unknown,female,,
+minimal,39,"```json
+{
+  ""patient_age"": ""3 days"",
+  ""sex"": ""female"",
+  ""medical_conditions"": [
+    {
+      ""condition_name"": ""neonatal jaundice""
+    }
+  ]
+}
+```",,0,female,female,{'condition_name': 'neonatal jaundice'},neonatal jaundice
+minimal,46,"```json
+{
+  ""age"": 30,
+  ""sex"": ""male"",
+  ""medical_conditions"": [
+    {
+      ""condition"": ""cough"",
+      ""duration"": ""10 days""
+    },
+    {
+      ""condition"": ""profuse nocturnal sweating"",
+      ""duration"": ""10 days""
+    },
+    {
+      ""condition"": ""loss of appetite"",
+      ""duration"": ""10 days""
+    },
+    {
+      ""condition"": ""traveling to India"",
+      ""date"": ""1 month ago""
+    },
+    {
+      ""condition"": ""TB vaccination negative"",
+      ""reason"": ""not vaccinated""
+    }
+  ]
+}
+```",30.0,30,male,male,"{'condition': 'cough', 'duration': '10 days'}; {'condition': 'profuse nocturnal sweating', 'duration': '10 days'}; {'condition': 'loss of appetite', 'duration': '10 days'}; {'condition': 'traveling to india', 'date': '1 month ago'}; {'condition': 'tb vaccination negative', 'reason': 'not vaccinated'}",
+minimal,49,"```json
+{
+  ""patient_age"": ""12 years"",
+  ""sex"": ""female"",
+  ""medical_conditions"": [
+    {
+      ""condition_name"": ""Turner syndrome""
+    },
+    {
+      ""condition_name"": ""Obesity""
+    },
+    {
+      ""condition_name"": ""Mental retardation""
+    }
+  ]
+}
+```",,12,female,female,{'condition_name': 'turner syndrome'}; {'condition_name': 'obesity'}; {'condition_name': 'mental retardation'},turner syndrome; obesity; intellectual disability
+minimal,50,"```json
+{
+  ""patient_age"": ""5 months"",
+  ""sex"": ""male"",
+  ""medical_conditions"": [
+    {
+      ""condition_name"": ""Abdominal Undescended Testis""
+    }
+  ]
+}
+```",,0,male,male,{'condition_name': 'abdominal undescended testis'},undescended testis
+minimal,52,"```json
+{
+  ""patient_age"": 34,
+  ""sex"": ""male"",
+  ""medical_conditions"": [
+    {
+      ""condition_name"": ""V. cholerae infection""
+    },
+    {
+      ""condition_name"": ""severe diarrhea""
+    },
+    {
+      ""condition_name"": ""abdominal pain""
+    },
+    {
+      ""condition_name"": ""bloating""
+    },
+    {
+      ""condition_name"": ""nausea""
+    },
+    {
+      ""condition_name"": ""loose bowel movements""
+    }
+  ]
+}
+```",,34,male,male,{'condition_name': 'v. cholerae infection'}; {'condition_name': 'severe diarrhea'}; {'condition_name': 'abdominal pain'}; {'condition_name': 'bloating'}; {'condition_name': 'nausea'}; {'condition_name': 'loose bowel movements'},
+minimal,54,"```json
+{
+  ""age"": 57,
+  ""sex"": ""male"",
+  ""medical_conditions"": [
+    {
+      ""condition_name"": ""Wegener's granulomatosis"",
+      ""diagnosis_date"": """",
+      ""treatment"": [
+        {
+          ""drug"": ""corticosteroids"",
+          ""start_date"": """",
+          ""end_date"": """"
+        },
+        {
+          ""drug"": ""cyclophosphamide"",
+          ""start_date"": """",
+          ""end_date"": """"
+        }
+      ]
+    },
+    {
+      ""condition_name"": ""Birmingham Vasculitis Activity Score (BVAS)"",
+      ""score"": ""above 4""
+    },
+    {
+      ""condition_name"":",,57,unknown,female,,wegener's granulomatosis
+minimal,62,"```json
+{
+  ""age"": 46,
+  ""sex"": ""male"",
+  ""medical_conditions"": [
+    {
+      ""condition"": ""CAD""
+    },
+    {
+      ""condition"": ""frequent headaches""
+    }
+  ]
+}
+```",46.0,46,male,male,{'condition': 'cad'}; {'condition': 'frequent headaches'},carotid artery stenosis
+minimal,63,"```json
+{
+  ""age"": 54,
+  ""sex"": ""female"",
+  ""medical_conditions"": [
+    {
+      ""condition"": ""hypercholesterolemia""
+    },
+    {
+      ""condition"": ""2 NVDs""
+    }
+  ]
+}
+```",54.0,54,female,female,{'condition': 'hypercholesterolemia'}; {'condition': '2 nvds'},obesity; hypercholesterolemia; gallstones; common bile duct stones
+minimal,66,"```json
+{
+  ""patient_age"": 16,
+  ""sex"": ""female"",
+  ""medical_conditions"": [
+    {
+      ""condition_name"": ""Hashimoto disease"",
+      ""details"": {
+        ""TSH level"": 15 mU/L,
+        ""free T4 level"": 0.18 ng/dl,
+        ""anti-TPO levels"": 136 IU/ml
+      }
+    }
+  ]
+}
+```",,16,unknown,female,,hashimoto disease
+schema,6,"```json
+{
+  ""age"": 55,
+  ""sex"": ""female"",
+  ""conditions"": [
+    ""C difficile infection""
+  ]
+}
+```",55.0,55,female,female,c difficile infection,end-stage renal disease; clostridium difficile infection
+schema,9,"```json
+{
+  ""age"": 41,
+  ""sex"": ""male"",
+  ""conditions"": [
+    ""severe intellectual disability"",
+    ""CHF"",
+    ""epilepsy""
+  ]
+}
+```",41.0,41,male,male,severe intellectual disability; chf; epilepsy,intellectual disability; congestive heart failure; epilepsy; anoxic brain injury; depression
+schema,18,"```json
+{
+  ""age"": 78,
+  ""sex"": ""male"",
+  ""conditions"": [
+    ""BPH""
+  ]
+}
+```",78.0,78,male,male,bph,benign prostatic hyperplasia; urethral stricture
+schema,19,"```json
+{
+  ""age"": 65,
+  ""sex"": ""male"",
+  ""conditions"": [
+    ""CAD"",
+    ""prior MI"",
+    ""HLD"",
+    ""HTN"",
+    ""ventricular tachycardia"",
+    ""syncope""
+  ]
+}
+```",65.0,65,male,male,cad; prior mi; hld; htn; ventricular tachycardia; syncope,coronary artery disease; myocardial infarction; hyperlipidemia; hypertension; ventricular tachycardia
+schema,28,"```json
+{
+  ""age"": 60,
+  ""sex"": ""male"",
+  ""conditions"": [
+    ""COPD""
+  ]
+}
+```",60.0,60,male,male,copd,chronic obstructive pulmonary disease; benign prostatic hyperplasia; obesity
+schema,34,"```json
+{
+  ""age"": 47,
+  ""sex"": ""female"",
+  ""conditions"": [
+    ""depression"",
+    ""weight loss due to lack of appetite"",
+    ""loss of energy""
+  ]
+}
+```",47.0,47,female,female,depression; weight loss due to lack of appetite; loss of energy,
+schema,39,"```json
+{
+  ""age"": 0,
+  ""sex"": ""female"",
+  ""conditions"": [""neonatal jaundice""]
+}
+```",0.0,0,female,female,neonatal jaundice,neonatal jaundice
+schema,46,"```json
+{
+  ""age"": 30,
+  ""sex"": ""male"",
+  ""conditions"": [
+    ""TB""
+  ]
+}
+```",30.0,30,male,male,tb,
+schema,49,"```json
+{
+  ""age"": 12,
+  ""sex"": ""female"",
+  ""conditions"": [
+    ""Turner syndrome""
+  ]
+}
+```",12.0,12,female,female,turner syndrome,turner syndrome; obesity; intellectual disability
+schema,50,"```json
+{
+  ""age"": 5,
+  ""sex"": ""male"",
+  ""conditions"": [
+    ""abdominal undescended testis""
+  ]
+}
+```",5.0,0,male,male,abdominal undescended testis,undescended testis
+schema,52,"```json
+{
+  ""age"": 34,
+  ""sex"": ""male"",
+  ""conditions"": [
+    ""V. cholerae infection""
+  ]
+}
+```",34.0,34,male,male,v. cholerae infection,
+schema,54,"```json
+{
+  ""age"": 57,
+  ""sex"": ""male"",
+  ""conditions"": [
+    ""Wegener's granulomatosis""
+  ]
+}
+```",57.0,57,male,female,wegener's granulomatosis,wegener's granulomatosis
+schema,62,"```json
+{
+  ""age"": 46,
+  ""sex"": ""male"",
+  ""conditions"": [
+    ""CAD""
+  ]
+}
+```",46.0,46,male,male,cad,carotid artery stenosis
+schema,63,"```json
+{
+  ""age"": 54,
+  ""sex"": ""female"",
+  ""conditions"": [
+    ""hypercholesterolemia"",
+    ""2 NVDs""
+  ]
+}
+```",54.0,54,female,female,hypercholesterolemia; 2 nvds,obesity; hypercholesterolemia; gallstones; common bile duct stones
+schema,66,"```json
+{
+  ""age"": 16,
+  ""sex"": ""female"",
+  ""conditions"": [
+    ""Hashimoto disease""
+  ]
+}
+```",16.0,16,female,female,hashimoto disease,hashimoto disease
+schema_example,6,"```json
+{
+  ""age"": 55,
+  ""sex"": ""female"",
+  ""conditions"": [
+    ""ESRD on HD"",
+    ""peritoneal dialysis"",
+    ""C difficile infection""
+  ]
+}
+```",55.0,55,female,female,esrd on hd; peritoneal dialysis; c difficile infection,end-stage renal disease; clostridium difficile infection
+schema_example,9,"```json
+{
+  ""age"": 41,
+  ""sex"": ""male"",
+  ""conditions"": [
+    ""severe intellectual disability"",
+    ""CHF"",
+    ""epilepsy""
+  ]
+}
+```",41.0,41,male,male,severe intellectual disability; chf; epilepsy,intellectual disability; congestive heart failure; epilepsy; anoxic brain injury; depression
+schema_example,18,"```json
+{
+  ""age"": 78,
+  ""sex"": ""male"",
+  ""conditions"": [
+    ""BPH""
+  ]
+}
+```",78.0,78,male,male,bph,benign prostatic hyperplasia; urethral stricture
+schema_example,19,"```json
+{
+  ""age"": 65,
+  ""sex"": ""male"",
+  ""conditions"": [
+    ""CAD"",
+    ""prior MI"",
+    ""HLD"",
+    ""HTN"",
+    ""ventricular tachycardia"",
+    ""syncope""
+  ]
+}
+```",65.0,65,male,male,cad; prior mi; hld; htn; ventricular tachycardia; syncope,coronary artery disease; myocardial infarction; hyperlipidemia; hypertension; ventricular tachycardia
+schema_example,28,"```json
+{
+  ""age"": 60,
+  ""sex"": ""male"",
+  ""conditions"": [
+    ""COPD"",
+    ""BPH""
+  ]
+}
+```",60.0,60,male,male,copd; bph,chronic obstructive pulmonary disease; benign prostatic hyperplasia; obesity
+schema_example,34,"```json
+{
+  ""age"": 47,
+  ""sex"": ""female"",
+  ""conditions"": [
+    ""depression"",
+    ""weight loss"",
+    ""loss of appetite"",
+    ""loss of energy"",
+    ""worthlessness""
+  ]
+}
+```",47.0,47,female,female,depression; weight loss; loss of appetite; loss of energy; worthlessness,
+schema_example,39,"```json
+{
+  ""age"": 0,
+  ""sex"": ""unknown"",
+  ""conditions"": [""neonatal jaundice""]
+}
+```",0.0,0,unknown,female,neonatal jaundice,neonatal jaundice
+schema_example,46,"```json
+{
+  ""age"": 30,
+  ""sex"": ""male"",
+  ""conditions"": [
+    ""TB""
+  ]
+}
+```",30.0,30,male,male,tb,
+schema_example,49,"```json
+{
+  ""age"": 12,
+  ""sex"": ""female"",
+  ""conditions"": [
+    ""Turner syndrome""
+  ]
+}
+```",12.0,12,female,female,turner syndrome,turner syndrome; obesity; intellectual disability
+schema_example,50,"```json
+{
+  ""age"": 5,
+  ""sex"": ""male"",
+  ""conditions"": [
+    ""abdominal undescended testis""
+  ]
+}
+```",5.0,0,male,male,abdominal undescended testis,undescended testis
+schema_example,52,"```json
+{
+  ""age"": 34,
+  ""sex"": ""male"",
+  ""conditions"": [
+    ""V. cholerae infection""
+  ]
+}
+```",34.0,34,male,male,v. cholerae infection,
+schema_example,54,"```json
+{
+  ""age"": 57,
+  ""sex"": ""male"",
+  ""conditions"": [
+    ""Wegener's granulomatosis""
+  ]
+}
+```",57.0,57,male,female,wegener's granulomatosis,wegener's granulomatosis
+schema_example,62,"```json
+{
+  ""age"": 46,
+  ""sex"": ""male"",
+  ""conditions"": [
+    ""CAD""
+  ]
+}
+```",46.0,46,male,male,cad,carotid artery stenosis
+schema_example,63,"```json
+{
+  ""age"": 54,
+  ""sex"": ""unknown"",
+  ""conditions"": [
+    ""hypercholesterolemia"",
+    ""2 NVDs""
+  ]
+}
+```",54.0,54,unknown,female,hypercholesterolemia; 2 nvds,obesity; hypercholesterolemia; gallstones; common bile duct stones
+schema_example,66,"```json
+{
+  ""age"": 16,
+  ""sex"": ""female"",
+  ""conditions"": [
+    ""Hashimoto disease""
+  ]
+}
+```",16.0,16,female,female,hashimoto disease,hashimoto disease
