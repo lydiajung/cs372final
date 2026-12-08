@@ -42,3 +42,13 @@ def test_results_table_rows():
     result = TrialMatchPipeline(FakeRetriever(), FakeScorer()).run("patient", k=1)
     row = results_table(result["trials"])[0]
     assert row[0] == 1 and "Likely eligible" in row[1] and row[2] == "70%" and row[3] == "NCT3"
+
+
+def test_trial_details_show_criteria_as_text_not_code():
+    from src.app.app import trial_markdown
+    trial = {"nct_id": "NCT1", "title": "T", "conditions": "",
+             "eligibility": "    Inclusion Criteria:\n\n      -  18 years of age",
+             "probs": {"eligible": 0.68, "excluded": 0.31, "not_relevant": 0.01}}
+    text = trial_markdown(trial)
+    assert "\nInclusion Criteria:" in text and "\n-  18 years of age" in text   # no leading spaces
+    assert "conditions: not listed" in text and "eligible 68%" in text
