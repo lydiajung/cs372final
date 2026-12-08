@@ -76,4 +76,4 @@ Tool: **Claude Code (Claude Opus 5.5)**, used as a pair programmer. We chose the
 - MedCPT scored far below the TREC literature at first. We tried its paper's input format (title and text as a pair), fp32 and both query lengths. It improved slightly but stayed well below MiniLM, so we report it as a negative result.
 - The off-the-shelf MS MARCO cross-encoder made rankings worse (0.528 to 0.442 nDCG@10). That's why we fine-tuned it on TREC 2021 labels, using a patient-level 60/15 train/validation split so no patient appears in both.
 - Environment issues on Duke OnDemand: notebook working directory, `torch>=2.6` for `transformers`, and a NumPy 2 / matplotlib conflict.
-- missing packages (`peft`, `jinja2`) when running the app.
+- Missing packages (`peft`, `jinja2`) when running the app.
