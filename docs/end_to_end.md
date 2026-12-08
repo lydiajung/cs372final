@@ -4,12 +4,12 @@
 
 **Setup**
 - **Patients:** all 50 TREC Clinical Trials 2022 patients (test year; nothing from 2022 was used for training or for choosing settings).
-- **Candidates:** the top 20 trials per patient from two saved retrieval runs by Partner 1:
+- **Candidates:** the top 20 trials per patient from two saved retrieval runs:
   - `hybrid`: TF-IDF + MiniLM;
   - `hybrid + cross-encoder`: the same, then re-ordered by the fine-tuned cross-encoder.
 - **Eligibility model:** the LoRA fine-tuned Qwen2.5-1.5B (`models/lora_Qwen2.5-1.5B-Instruct_r16_lr0.0002`, the best model in `eligibility_iterations.md`). It scores every (patient, trial) pair, 2,000 pairs in total.
 - **Re-ranking rule:** sort each patient's 20 trials by the *expected TREC gain*, `2·P(eligible) + 1·P(excluded)`. TREC scores an eligible trial 2, an excluded trial 1 and a not-relevant trial 0, so this order maximises the expected nDCG.
-- **Metrics:** computed with Partner 1's `src/retrieval/metrics.evaluate_run`, so they match the retrieval write-up.
+- **Metrics:** computed with `src/retrieval/metrics.evaluate_run`, so they match the retrieval write-up.
   - nDCG@10 and P@10 with the official graded labels;
   - **eligible nDCG@10 / P@10**, where only *eligible* trials count. This is what a patient cares about.
 - **Oracle:** the same top 20 re-ranked with the *true* labels. This is the best any eligibility model could do with these candidates.
