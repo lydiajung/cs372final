@@ -6,6 +6,10 @@
 
 ## Pretrained models
 - **Qwen2.5-0.5B-Instruct** and **Qwen2.5-1.5B-Instruct** (Qwen team, Alibaba; Apache 2.0) via Hugging Face `transformers`, used for zero-shot eligibility classification.
+- **all-MiniLM-L6-v2** (`sentence-transformers/all-MiniLM-L6-v2`, Apache 2.0): dense retrieval embeddings. Reimers and Gurevych, *Sentence-BERT*, EMNLP 2019; Wang et al., *MiniLM*, NeurIPS 2020.
+- **PubMedBERT** (`microsoft/BiomedNLP-BiomedBERT-base-uncased-abstract-fulltext`, MIT): compared as a medical embedding model. Gu et al., *Domain-Specific Language Model Pretraining for Biomedical Natural Language Processing*, ACM HEALTH 2021.
+- **MedCPT** (`ncbi/MedCPT-Query-Encoder`, `ncbi/MedCPT-Article-Encoder`): compared as a medical retrieval model. Jin et al., *MedCPT*, Bioinformatics 2023.
+- **ms-marco-MiniLM-L-6-v2** (`cross-encoder/ms-marco-MiniLM-L-6-v2`, Apache 2.0): starting point for our reranker, which we fine-tuned on TREC 2021 labels (`models/cross_encoder_trialmatch`).
 
 ## Methods from published work
 - **Contextual calibration**: Zhao, Wallace, Feng, Klein and Singh, *Calibrate Before Use: Improving Few-Shot Performance of Language Models*, ICML 2021. Our `src/eligibility/calibration.py` follows its idea of dividing out a model's label prior, but estimates the prior from real 2021 development pairs instead of a content-free input.
@@ -51,5 +55,17 @@ Tool: **Claude Code (Claude Opus 5.5)**, used as a pair programmer.
 
 Every AI-generated file carries an attribution comment at the top. *(To be expanded as the project progresses: what we had to debug, fix or rework.)*
 
-### Retrieval (`src/retrieval/`)
-*(Partner 1 to fill in.)*
+### Retrieval (`notebooks/01`–`05`, `src/retrieval/`, `tests/test_retrieval.py`)
+
+**Methods and references**
+- **TF-IDF:** scikit-learn `TfidfVectorizer` (English stop words, sublinear tf), tuned on 2021 only.
+- **Dense retrieval:** mean pooling with the attention mask for MiniLM and PubMedBERT, CLS pooling for MedCPT, cosine similarity. The `compute_embeddings` function is adapted from our course's Homework 6 (RAG).
+- **Hybrid search:** per-patient min-max normalization of TF-IDF and MiniLM scores, combined 50/50. The weight was picked with a grid search on 2021.
+- **Cross-encoder reranking:** reranking the top 100 with a BERT-style cross-encoder follows Nogueira and Cho, *Passage Re-ranking with BERT*, 2019. The training loop (AdamW, BCE loss, held-out validation, keep the best epoch) follows our course's Homework 5 BERT fine-tuning.
+- **Metrics:** nDCG@10 with graded gains (Järvelin and Kekäläinen, *Cumulated gain-based evaluation of IR techniques*, ACM TOIS 2002), P@10 and Recall@100, written by hand in `src/retrieval/metrics.py`. The end-to-end evaluation also uses this file.
+- **Task and data:** Roberts et al., *Overview of the TREC 2021 Clinical Trials Track* and *Overview of the TREC 2022 Clinical Trials Track*.
+
+**What we had to debug or change**
+- MedCPT scored far below the TREC literature at first. We tried its paper's input format (title and text as a pair), fp32 and both query lengths. It improved slightly but stayed well below MiniLM, so we report it as a negative result.
+- The off-the-shelf MS MARCO cross-encoder made rankings worse (0.528 to 0.442 nDCG@10). That's why we fine-tuned it on TREC 2021 labels, using a patient-level 60/15 train/validation split so no patient appears in both.
+- Environment issues on Duke OnDemand: notebook working directory, `torch>=2.6` for `transformers`, and a NumPy 2 / matplotlib conflict.

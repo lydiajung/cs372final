@@ -1,0 +1,9 @@
+system,ndcg@10,p@10,recall@100
+TF-IDF,0.4452,0.538,0.2954
+MiniLM,0.4691,0.562,0.3253
+PubMedBERT,0.1192,0.136,0.0729
+MedCPT,0.2871,0.332,0.1584
+MedCPT (title/summary pairs),0.282,0.32,0.1795
+Hybrid (TF-IDF + MiniLM),0.5283,0.632,0.3594
+Hybrid + web reranker,0.4418,0.54,0.3594
+Hybrid + fine-tuned reranker,0.5686,0.658,0.3594
