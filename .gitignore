@@ -5,9 +5,8 @@ __pycache__/
 .venv/
 data/raw/
 
-# Partner trained cross-encoder (shared by zip, too large for the repo)
+# Partner trained cross-encoder (too large for the repo)
 models/cross_encoder_trialmatch/
-*.zip
 
 # Run logs and Gradio temporary files
 *.log
