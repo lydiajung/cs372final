@@ -21,8 +21,8 @@ Full instructions are in [SETUP.md](SETUP.md). The short version, on a GPU machi
 The first command searches from the terminal and prints the top 10 trials. The second starts the web app and prints a public link. The fine-tuned cross-encoder is not in the repo because of its size; SETUP.md says where to download it.
 
 ## Video Links
-- Demo video:
-- Technical walkthrough:
+- Demo video: https://drive.google.com/file/d/1hEEOUgQ1JKrFGDiDus4dmYkJ6uBtgvsN/view?usp=sharing
+- Technical walkthrough: https://drive.google.com/file/d/1SQwRXdaQP_fQ3T5c7svcbWrDwC7kI8FT/view?usp=sharing
 
 ## Evaluation
 All tuning and training used TREC 2021. TREC 2022 (50 patients) was used only for the final numbers below. Labels are 0 not relevant, 1 excluded, 2 eligible.
