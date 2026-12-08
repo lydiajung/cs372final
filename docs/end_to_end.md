@@ -1,6 +1,6 @@
 # End-to-end evaluation: does eligibility scoring improve the ranking?
 
-**Question.** Retrieval (Partner 1) ranks trials by how *related* they are to the patient. Does re-ranking those trials with the eligibility model (Partner 2) put more trials the patient can actually join near the top?
+**Question.** Retrieval ranks trials by how *related* they are to the patient. Does re-ranking those trials with the eligibility model put more trials the patient can actually join near the top?
 
 **Setup**
 - **Patients:** all 50 TREC Clinical Trials 2022 patients (test year; nothing from 2022 was used for training or for choosing settings).
