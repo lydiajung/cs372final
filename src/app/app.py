@@ -54,6 +54,7 @@ def results_table(trials: list[dict]) -> list[list]:
 
 
 def summary_markdown(result: dict) -> str:
+    """Format the extracted patient summary and the step timings as Markdown."""
     s = result["summary"] or {}
     conditions = ", ".join(s.get("conditions") or []) or "none found"
     t = result["timings"]
@@ -63,6 +64,8 @@ def summary_markdown(result: dict) -> str:
 
 
 def trial_markdown(trial: dict) -> str:
+    """Format one trial's title, link, model probabilities and eligibility
+    criteria as Markdown for the details panel."""
     p = trial["probs"]
     # Criteria text indents its lines; Markdown would show indented lines as a code box.
     criteria = "\n".join(line.strip() for line in (trial.get("eligibility") or "").splitlines())
@@ -75,6 +78,8 @@ def trial_markdown(trial: dict) -> str:
 
 
 def build_demo(pipeline: TrialMatchPipeline):
+    """Build the Gradio interface (input box, results table, trial details,
+    explanation button) around a ready pipeline."""
     import gradio as gr
 
     with gr.Blocks(title="TrialMatch") as demo:
@@ -97,6 +102,7 @@ def build_demo(pipeline: TrialMatchPipeline):
         explanation = gr.Markdown()
 
         def on_search(text, n):
+            """Run the pipeline and fill the summary, table and trial picker."""
             try:
                 result = pipeline.run(text, k=int(n))
             except ValueError as err:
@@ -108,10 +114,12 @@ def build_demo(pipeline: TrialMatchPipeline):
                     trial_markdown(first) if first else "", "")
 
         def on_choose(result, nct_id):
+            """Show the details of the trial picked in the dropdown."""
             trial = next((t for t in result.get("trials", []) if t["nct_id"] == nct_id), None)
             return trial_markdown(trial) if trial else ""
 
         def on_explain(result, nct_id):
+            """Ask the model for a short explanation of the picked trial's label."""
             trial = next((t for t in result.get("trials", []) if t["nct_id"] == nct_id), None)
             if trial is None:
                 return "Run a search and pick a trial first."
@@ -125,6 +133,7 @@ def build_demo(pipeline: TrialMatchPipeline):
 
 
 def main():
+    """Parse command-line options, load the models and launch the app."""
     parser = argparse.ArgumentParser(description="TrialMatch Gradio demo")
     parser.add_argument("--adapter", default=ADAPTER)
     parser.add_argument("--model", default=BASE_MODEL)

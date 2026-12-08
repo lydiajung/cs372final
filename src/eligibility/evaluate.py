@@ -44,6 +44,7 @@ def majority_baseline(y_true: list[str], train_labels: list[str]) -> list[str]:
 
 
 def format_metrics(name: str, metrics: dict) -> str:
+    """Format accuracy, macro-F1, per-class F1 and the confusion matrix as text."""
     f1s = ", ".join(f"{k}={v:.2f}" for k, v in metrics["f1_per_class"].items())
     return (f"{name}: accuracy={metrics['accuracy']:.3f}  macro-F1={metrics['macro_f1']:.3f}\n"
             f"  per-class F1: {f1s}\n{metrics['confusion_matrix'].to_string()}")

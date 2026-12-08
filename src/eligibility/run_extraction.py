@@ -50,6 +50,7 @@ def load_gold() -> pd.DataFrame:
 
 
 def gold_record(row: pd.Series) -> dict:
+    """Convert one row of the hand-labelled sheet into the extraction format."""
     age = row["age"].strip().lower()
     return {"age": None if age in {"", "unknown", "none", "null"} else int(float(age)),
             "sex": row["sex"].strip().lower(),
@@ -57,6 +58,8 @@ def gold_record(row: pd.Series) -> dict:
 
 
 def main():
+    """Make the labelling sheet, or run the extraction prompts and score
+    them against the hand labels."""
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     parser.add_argument("--make-template", action="store_true", help="create the labeling sheet and exit")
     parser.add_argument("--n", type=int, default=15, help="number of notes in the labeling sheet")

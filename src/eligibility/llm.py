@@ -67,6 +67,7 @@ class LocalLLM:
         )
 
     def count_tokens(self, messages: list[dict]) -> int:
+        """Number of tokens in the prompt built from these messages."""
         return len(self.tokenizer(self.build_prompt(messages))["input_ids"])
 
     @torch.no_grad()

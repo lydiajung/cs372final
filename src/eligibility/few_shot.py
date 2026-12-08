@@ -104,6 +104,8 @@ FINAL_ANSWER_PROMPT = ("Based on your reasoning, give the final label. "
 
 
 def build_cot_messages(patient: str, trial: dict) -> list[dict]:
+    """Chat messages asking the model to reason step by step about the pair
+    before giving a label."""
     return [{"role": "system", "content": SYSTEM_PROMPT},
             {"role": "user", "content": build_user_prompt(patient, trial, template=COT_TEMPLATE)}]
 
@@ -113,6 +115,7 @@ class CoTScorer:
     answer to a follow-up question, with the reasoning in the conversation."""
 
     def __init__(self, llm, max_reasoning_tokens: int = 160):
+        """llm: a LocalLLM; max_reasoning_tokens caps the reasoning length."""
         self.llm = llm
         self.max_reasoning_tokens = max_reasoning_tokens
 

@@ -61,10 +61,13 @@ def score_pairs(scorer, topics: dict, pairs: pd.DataFrame, trials: dict, name: s
 
 
 def probs_of(row: pd.Series) -> dict[str, float]:
+    """Read the three label probabilities from one row of saved scores."""
     return {label: row[f"p_{label}"] for label in LABEL_OPTIONS}
 
 
 def main():
+    """Score test pairs with the chosen prompt, fit the calibration prior on
+    2021 pairs, and report raw and calibrated metrics."""
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     parser.add_argument("--prompt", default="zero_shot", choices=PROMPTS)
     parser.add_argument("--n-per-label", type=int, default=10, help="test pairs per label (2022)")

@@ -40,6 +40,8 @@ def split_topics(topic_ids: list[str], n_val: int, seed: int) -> tuple[set[str],
 
 
 def encode_pairs(tokenizer, pairs: pd.DataFrame, topics: dict, trials: dict, max_length: int) -> list[dict]:
+    """Turn labelled (patient, trial) pairs into training examples, skipping
+    pairs whose trial is missing or whose prompt is too long."""
     examples = []
     for _, p in pairs.iterrows():
         if p.nct_id in trials:
@@ -50,6 +52,8 @@ def encode_pairs(tokenizer, pairs: pd.DataFrame, topics: dict, trials: dict, max
 
 
 def main():
+    """Train the LoRA adapter, keep the best checkpoint by validation loss,
+    and evaluate it on the 2022 test pairs."""
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     parser.add_argument("--model", default="Qwen/Qwen2.5-1.5B-Instruct")
     parser.add_argument("--train-per-label", type=int, default=400)

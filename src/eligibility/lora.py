@@ -88,6 +88,7 @@ def make_collate_fn(pad_token_id: int):
     """Pad a batch to its longest example. Padding is masked out of both the
     attention (attention_mask = 0) and the loss (label = -100)."""
     def collate(batch: list[dict]) -> dict:
+        """Pad every example in the batch to the same length and make tensors."""
         longest = max(len(ex["input_ids"]) for ex in batch)
         input_ids, labels, attention = [], [], []
         for ex in batch:

@@ -24,6 +24,8 @@ from .zero_shot import ZeroShotClassifier
 
 
 def main():
+    """Run the zero-shot (generate-and-parse) baseline on a balanced sample
+    and print its metrics."""
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     parser.add_argument("--year", type=int, default=2022, choices=[2021, 2022])
     parser.add_argument("--n-per-label", type=int, default=10)

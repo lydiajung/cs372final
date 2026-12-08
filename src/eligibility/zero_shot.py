@@ -94,6 +94,7 @@ class ZeroShotClassifier:
     FALLBACK_LABEL = "not_relevant"
 
     def __init__(self, llm, max_new_tokens: int = 8):
+        """llm: a LocalLLM; max_new_tokens caps the length of the reply to parse."""
         self.llm = llm
         self.max_new_tokens = max_new_tokens
 
@@ -122,6 +123,7 @@ class LabelScorer:
     """
 
     def __init__(self, llm, build_messages_fn=build_messages):
+        """llm: a LocalLLM; build_messages_fn builds the prompt (zero-shot by default)."""
         self.llm = llm
         self.build_messages_fn = build_messages_fn
 

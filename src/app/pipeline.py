@@ -28,6 +28,9 @@ MAX_PATIENT_CHARS = 4000   # guard against pasting whole medical records
 
 
 class TrialMatchPipeline:
+    """The app's full pipeline: retrieve trials for a patient, score each one
+    with the eligibility model, and re-rank them by expected benefit."""
+
     def __init__(self, retriever, scorer, extractor_llm=None):
         """retriever: object with .search(text, k) -> list of trial dicts (src.retrieval.TrialRetriever)
         scorer: object with .predict(patient, trial) -> {"probs": {...}} (e.g. LabelScorer with the LoRA model)
@@ -67,6 +70,8 @@ class TrialMatchPipeline:
         return {"patient": patient, "summary": summary, "trials": results[:k], "timings": timings}
 
     def summarize_patient(self, patient: str) -> dict:
+        """Extract age, sex and named conditions from the patient text with the
+        base model and the `schema` extraction prompt."""
         from src.eligibility.extraction import build_messages, normalize, parse_json
         reply = self.extractor_llm.chat(build_messages(patient, "schema"), max_new_tokens=150)
         return normalize(parse_json(reply))

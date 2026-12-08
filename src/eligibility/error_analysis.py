@@ -78,6 +78,7 @@ def lora_errors() -> pd.DataFrame:
 
 
 def main():
+    """Save the confusion-matrix figure and the CSV of LoRA errors for review."""
     FIGURES.mkdir(parents=True, exist_ok=True)
     summary = plot_confusion_matrices(FIGURES / "confusion_matrices.png")
     print(summary.round(3).to_string(index=False))

@@ -157,6 +157,7 @@ def load_trials(nct_ids, source: str = "api", cache_path: Path | None = None) ->
 
 
 def _load_trials_ir_datasets(nct_ids: list[str]) -> dict[str, dict]:
+    """Load trial records from the ir_datasets copy of the TREC corpus."""
     import ir_datasets
 
     store = ir_datasets.load(IR_DATASETS_IDS[2021]).docs_store()
@@ -178,6 +179,8 @@ def _load_trials_ir_datasets(nct_ids: list[str]) -> dict[str, dict]:
 
 
 def _load_trials_api(nct_ids: list[str], cache_path: Path) -> dict[str, dict]:
+    """Load trial records from ClinicalTrials.gov, using and extending a
+    local JSONL cache so each trial is downloaded only once."""
     cache = _read_jsonl_cache(cache_path)
     missing = [i for i in nct_ids if i not in cache]
     if missing:
@@ -194,6 +197,7 @@ def _load_trials_api(nct_ids: list[str], cache_path: Path) -> dict[str, dict]:
 
 
 def _fetch_trial_from_api(nct_id: str) -> dict | None:
+    """Download one trial from the ClinicalTrials.gov API; None if it fails."""
     response = requests.get(CTGOV_API_URL.format(nct_id=nct_id), timeout=30)
     if response.status_code != 200:
         print(f"  warning: {nct_id} returned HTTP {response.status_code}, skipping")
@@ -213,6 +217,7 @@ def _fetch_trial_from_api(nct_id: str) -> dict | None:
 
 
 def _read_jsonl_cache(path: Path) -> dict[str, dict]:
+    """Read cached trials (one JSON object per line) keyed by NCT id."""
     if not path.exists():
         return {}
     with open(path) as f:

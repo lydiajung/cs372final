@@ -43,6 +43,7 @@ RESULTS = DATA_DIR / "results"
 
 
 def top_k(run: pd.DataFrame, k: int) -> pd.DataFrame:
+    """Keep the top k trials per patient from a ranked run."""
     return run[run["rank"] <= k].sort_values(["topic_id", "rank"]).reset_index(drop=True)
 
 
@@ -95,6 +96,8 @@ def metrics_table(runs: dict[str, pd.DataFrame], qrels: pd.DataFrame, k: int = 1
 
 
 def main():
+    """Re-rank the top retrieved trials with the eligibility model (and the
+    oracle), then compare all rankings with the retrieval metrics."""
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     parser.add_argument("--adapter", default="models/lora_Qwen2.5-1.5B-Instruct_r16_lr0.0002")
     parser.add_argument("--model", default="Qwen/Qwen2.5-1.5B-Instruct")

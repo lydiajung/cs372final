@@ -110,6 +110,7 @@ def normalize(raw: dict | None) -> dict:
 
 
 def normalize_age(value) -> int | None:
+    """Turn the model's age answer into an integer, or None if there is none."""
     if isinstance(value, bool):
         return None
     if isinstance(value, (int, float)):
@@ -119,6 +120,7 @@ def normalize_age(value) -> int | None:
 
 
 def normalize_sex(value) -> str:
+    """Map the model's sex answer to 'male', 'female' or 'unknown'."""
     text = str(value or "").strip().lower()
     if text in {"male", "m", "man", "boy"}:
         return "male"
@@ -144,6 +146,8 @@ def _condition_name(item) -> str:
 
 
 def normalize_conditions(value) -> list[str]:
+    """Turn the model's condition answer into a clean, lower-case list
+    without blanks or duplicates."""
     if isinstance(value, str):
         value = re.split(r"[;,]", value)
     if not isinstance(value, list):
