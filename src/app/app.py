@@ -64,12 +64,14 @@ def summary_markdown(result: dict) -> str:
 
 def trial_markdown(trial: dict) -> str:
     p = trial["probs"]
+    # Criteria text indents its lines; Markdown would show indented lines as a code box.
+    criteria = "\n".join(line.strip() for line in (trial.get("eligibility") or "").splitlines())
     return (f"### {trial['title']}\n"
             f"[{trial['nct_id']}](https://clinicaltrials.gov/study/{trial['nct_id']}) · "
-            f"conditions: {trial.get('conditions') or '—'}\n\n"
+            f"conditions: {trial.get('conditions') or 'not listed'}\n\n"
             f"**Model probabilities:** eligible {p['eligible']:.0%}, excluded {p['excluded']:.0%}, "
             f"not relevant {p['not_relevant']:.0%}\n\n"
-            f"**Eligibility criteria**\n\n{(trial.get('eligibility') or '')[:3000]}")
+            f"**Eligibility criteria**\n\n{criteria[:3000]}")
 
 
 def build_demo(pipeline: TrialMatchPipeline):
@@ -85,7 +87,10 @@ def build_demo(pipeline: TrialMatchPipeline):
             search = gr.Button("Find trials", variant="primary")
         summary = gr.Markdown()
         table = gr.Dataframe(headers=["rank", "eligibility", "confidence", "trial", "title", "retrieval rank"],
-                             interactive=False, wrap=True)
+                             interactive=False, wrap=True,
+                             column_widths=["7%", "17%", "11%", "12%", "41%", "12%"])
+        gr.Markdown("*Trials are ordered by expected benefit, 2 × P(eligible) + P(excluded), so a trial "
+                    "labelled excluded can sit above one labelled eligible when its chances are close.*")
         choice = gr.Dropdown(label="Show details for trial", choices=[])
         details = gr.Markdown()
         explain_btn = gr.Button("Explain this trial (step-by-step, ~10 s)")
