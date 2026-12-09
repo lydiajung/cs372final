@@ -73,5 +73,5 @@ Details: `docs/eligibility_iterations.md`, `docs/error_analysis.md`.
 Eligibility re-ranking adds about one more eligible trial to each patient's top 10. Details: `docs/end_to_end.md`.
 
 ## Individual Contributions
-- **[Lydia Jung]: retrieval.** TF-IDF baseline and tuning, dense retrieval with three embedding models, hybrid search, cross-encoder reranking and fine-tuning, retrieval error analysis, and the `src/retrieval` search module used by the app (notebooks 01–05, `src/retrieval/`, `tests/test_retrieval.py`).
-- **[Diya Jain]: eligibility and app.** Data loaders, zero-shot, calibrated, few-shot and chain-of-thought prompting, patient extraction, LoRA fine-tuning, eligibility error analysis, end-to-end evaluation and the Gradio web app (`src/eligibility/`, `src/app/`, `docs/`).
+- **Lydia Jung: retrieval.** TF-IDF baseline and tuning, dense retrieval with three embedding models, hybrid search, cross-encoder reranking and fine-tuning, retrieval error analysis, and the `src/retrieval` search module used by the app (notebooks 01–05, `src/retrieval/`, `tests/test_retrieval.py`).
+- **Diya Jain: eligibility and app.** Data loaders, zero-shot, calibrated, few-shot and chain-of-thought prompting, patient extraction, LoRA fine-tuning, eligibility error analysis, end-to-end evaluation and the Gradio web app (`src/eligibility/`, `src/app/`, `docs/`).
