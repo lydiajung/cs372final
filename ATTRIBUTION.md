@@ -68,7 +68,6 @@ Every AI-generated file carries an attribution comment at the top.
 - **Wrong numbers caught in review:**
   - a suspected scoring bug in extraction turned out not to exist (re-scoring gave the same numbers);
   - a timing claim in the end-to-end draft had not been measured and was removed.
-- *[DIYA: add anything else you remember fixing or deciding yourself]*
 
 ### Retrieval (`notebooks/01`–`05`, `src/retrieval/`, `tests/test_retrieval.py`)
 Tool: **Claude Code (Claude Opus 5.5)**, used as a pair programmer. We chose the experiments, ran everything on Duke OnDemand, and checked every result.
